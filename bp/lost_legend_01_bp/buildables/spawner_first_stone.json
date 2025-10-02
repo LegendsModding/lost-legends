@@ -1,0 +1,94 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:spawner_first_stone",
+            "runtime_identifier": "badger:buildable",
+            "is_summonable": true
+        },
+        "mushroom_data": {
+            "function": "Spawner",
+            "type": "Player"
+        },
+        "components": {
+            "badger:template": {
+                "parent": "badger:spawner_first_stone",
+                "game_mode": "lost_legend_01"
+            },
+            "badger:buildable_structure": {
+                "nbt_file": "spawner_first_stone",
+                "build_time": 20,
+                "construction_start_trigger": "on_construction_start",
+                "construction_end_trigger": "on_construction_end",
+                "buildable_placed_player_trigger": "on_building_spawner_first_stone"
+            },
+            "badger:buildable_presentation": {
+                "icon": "structure_spawner_first_stone",
+                "tooltip_title": "structures.spawner.first.stone.name",
+                "tactical_description": "structures.spawner.first.stone.tactical_description",
+                "tooltip_description": "structures.spawner.first.stone.description",
+                "buildable_category": "mobs",
+                "sort_order": 1703
+            },
+            "badger:buildable_requirement": {
+                "unlock": [
+                    {
+                        "item": "unlock_spawner_first_fallen_warrior",
+                        "amount": 1
+                    }
+                ],
+                "recipe": [
+                    {
+                        "item": "redstone",
+                        "amount": 225
+                    },
+                    {
+                        "item": "emerald",
+                        "amount": 225
+                    }
+                ],
+                "ticket_cost": [
+                    {
+                        "ticket": "build",
+                        "amount": 1
+                    }
+                ],
+                "invalid_blocks": [],
+                "invalid_block_tags": [
+                    "water",
+                    "lava",
+                    "netherrack",
+                    "gatherable_denether",
+                    "piglin_base_not_buildable",
+                    "barrier",
+                    "world_hazard"
+                ]
+            },
+            "badger:buildable_spawner": {
+                "types": [
+                    {
+                        "type": "badger:mob_fallen_warrior",
+                        "percentage": 1
+                    }
+                ],
+                "cap": 1,
+                "batch": 1,
+                "rate": 0,
+                "max_radius": 5,
+                "max_height_difference": 4,
+                "disable_wander": true,
+                "enable_recall": true,
+                "requires_input": true,
+                "has_spawn_cost": true
+            },
+            "badger:rewards": {
+                "reward": [
+                    {
+                        "item": "ui_tracking_spawner_first_stone",
+                        "amount": 1
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,132 @@
+{
+   "format_version": "1.14.0",
+   "sound_definitions": {
+      "BAE_ambience_start": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{7addf94a-50fe-407a-aafe-1ba45e24564b}",
+               "external_event_name": "event:/ambience/ambience_in_game"
+            },
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{12c51684-36c1-4812-acae-7b2e17c5ec77}",
+               "external_event_name": "event:/tu0/ambience/ll6/amb_ll6_rotters_scatter"
+            },
+            {
+               "action_type" : "mix_change",
+               "enabled" : true,
+               "name" : "snapshot:/environment/ll6_jungle"
+            }
+         ],
+         "category": "ambience"
+      },
+      "BAE_cine_ll06_c01": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{95c96839-5b10-4f5c-9371-6a7adeb1d02a}",
+               "external_event_name": "event:/cinematics/ll06/cine_ll06_c01"
+            }
+         ],
+         "category": "cinematic"
+      },
+      "BAE_cine_ll06_c01_stop": {
+         "actions": [
+            {
+               "action_type": "stop_event_on_target",
+               "name": "event:/cinematics/ll06/cine_ll06_c01",
+               "target": "global"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_cine_ll06_c01_end": {
+         "actions": [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_sfx_attractors_chest_lp": {
+         "actions": [
+         ],
+         "category": "audio_attractor"
+      },
+      "BAE_sfx_attractors_chest_lp_stop": {
+         "actions": [
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_tower_piglin_knockback_attack" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{32ff5e22-14f3-4ee6-bae9-8a5b32708313}",
+               "external_event_name" : "event:/tu0/structures/piglin/tower_piglin_knockback/tower_piglin_knockback_ll6_attack"
+            }
+         ],
+         "category" : "tower_piglin_knockback"
+      },
+      "BAE_tower_piglin_knockback_reload" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{3d199dd2-115e-4639-b3ef-7cc58ae939c6}",
+               "external_event_name" : "event:/tu0/structures/piglin/tower_piglin_knockback/tower_piglin_knockback_ll6_reload"
+            }
+         ],
+         "category" : "tower_piglin_knockback"
+      },
+      "BAE_tower_piglin_knockback_windup" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{1e4d0f2a-4cb4-4616-b8b0-76b037b973d0}",
+               "external_event_name" : "event:/tu0/structures/piglin/tower_piglin_knockback/tower_piglin_knockback_ll6_windup"
+            }
+         ],
+         "category" : "tower_piglin_knockback"
+      },
+      "BAE_mount_bird_flap_single" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{b953791c-d9a8-414d-9a2b-2c97fa698c61}",
+               "external_event_name" : "event:/tu0/player_units/mounts/mount_bird/mount_bird_ll6_flap_single"
+            }
+         ],
+         "category" : "mount_bird"
+      },
+      "BAE_piglin_netherspreader_pumpdown" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{db454d1a-2c4e-4465-b7fc-1763bc93026d}",
+               "external_event_name" : "event:/tu0/structures/piglin/nether_spreader/piglin_netherspreader_ll6_pumpdown"
+            }
+         ],
+         "category" : "piglin_netherspreader"
+      },
+      "BAE_piglin_netherspreader_pumpup" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{b877b8ca-0b06-4460-918c-8965e0adc6e4}",
+               "external_event_name" : "event:/tu0/structures/piglin/nether_spreader/piglin_netherspreader_ll6_pumpup"
+            }
+         ],
+         "category" : "piglin_netherspreader"
+      }
+   }
+}

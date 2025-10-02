@@ -1,0 +1,51 @@
+{
+  "loading_messages": {
+/*     "Some units are more resilient than others and work better against Warboars.",
+    "Ranged Piglins are a tough match for even the strongest fighting units.",
+    "Ranged units are great for keeping Runts and Bruisers at bay.",
+    "Portals are the driving force behind the Piglins invasion of the Overworld.",
+    "Remember to consult your map often.",
+    "Left on their own, villages are defensless against the Piglins and make for easy targets.",
+    "Taking the fight to the Piglins is going to require emeralds.",
+    "The Horde of the Bastion build strong and well defended walls to protect their Portals.",
+    "Once the Horde of the Bastion gains a position in the Overworld, they'll hold it down to the very last Piglin.",
+    "The Horde of the Bastion will choose to win the battle at all costs - even if it comes at the expense of their own troops.",
+    "What the Horde of the Hunt lacks in defensible walls, it more than makes up for with sheer numbers and ferocity.",
+    "The Horde of the Hunt will try to tear down any structures you build - be ready to defend them!",
+    "The Horde of the Hunt are constantly on the offensive, and will keep you on your heels if you don't push back!",
+    "The Horde of the Spore are chaos defined.",
+    "Sieging a Horde of the Spore base takes skill, nerve and an iron-coated stomach.",
+    "The Horde of the Spore's stink is noxious to nearly all of the Overworld's inhabitants.",
+    "Never underestimate the Piglins. As obstinate as each of the Hordes of the Nether can be, they'll react as needed when provoked",
+    "Despite their crude hunger for Gold, Piglins are proud and tenacious warriors, and will fight tusk and hoof to win the day.",
+    "Every victory you celebrate in the Overworld draws the attention of much fouler things closer and closer to you.",
+    "Every Piglin that invades the Overworld is a threat; even Engineers can fight back.",
+    "Not every Horde base will deal the same response. Stay on your toes and be prepared to change your plans.",
+    "Explosives come in all shapes and sizes and work wonders against Piglin walls and units.",
+    "Horde bases aren't the only threat out there. The Overworld is filled with roaming bands of Piglins spreading nether and malice.",
+    "Piglins never stray too far from their coveted treaures.",
+    "Wood and Stone are required for most Melodies.",
+    "Every new Melody you learn will go to your Songbook.",
+    "Allays communicate through song. Learning new Melodies will let them know how they can help you.",
+    "The Well of Fate is your home away from home while you're a guest of the Hosts.",
+    "You can find iron in the hills and mountains. Look for high ground!",
+    "Gold outcrops are common in the hot and dry regions of the Overworld.",
+    "Exploration will net great reward.",
+    "Diamond tends to thrive in the more inhospitable areas of the Overworld.",
+    "Certain rare resources can be found tucked away among trees and foilage.",
+    "Redstone tends to hide itself away, so keep your eyes peeled." */
+
+    "relateable narrative": [
+
+    ],
+    "campaign": [      
+
+    ],
+    "pvp": [
+     
+    ],
+    "default": [
+        "tips.lost_legend_01.description"
+    ]
+  }
+}

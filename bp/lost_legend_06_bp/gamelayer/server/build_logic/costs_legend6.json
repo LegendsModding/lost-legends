@@ -1,0 +1,1469 @@
+{
+  "zone_height_change_cards": [
+    {
+      "unique_card_id": "25Height",
+      "cost": 0,
+      "tags": [
+        "25Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 25,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "31Height",
+      "cost": 0,
+      "tags": [
+        "31Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 31,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "35Height",
+      "cost": 0,
+      "tags": [
+        "35Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 35,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "41Height",
+      "cost": 0,
+      "tags": [
+        "41Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 41,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "47Height",
+      "cost": 0,
+      "tags": [
+        "47Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 47,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "55Height",
+      "cost": 0,
+      "tags": [
+        "55Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 55,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "56Height",
+      "cost": 0,
+      "tags": [
+        "56Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 56,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "57Height",
+      "cost": 0,
+      "tags": [
+        "57Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 57,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "58Height",
+      "cost": 0,
+      "tags": [
+        "58Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 58,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "59Height",
+      "cost": 0,
+      "tags": [
+        "59Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 59,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "60Height",
+      "cost": 0,
+      "tags": [
+        "60Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 60,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "61Height",
+      "cost": 0,
+      "tags": [
+        "61Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 61,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "62Height",
+      "cost": 0,
+      "tags": [
+        "62Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 62,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "63Height",
+      "cost": 0,
+      "tags": [
+        "63Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 63,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "64Height",
+      "cost": 0,
+      "tags": [
+        "64Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 64,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "65Height",
+      "cost": 0,
+      "tags": [
+        "65Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 65,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "66Height",
+      "cost": 0,
+      "tags": [
+        "66Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 66,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "67Height",
+      "cost": 0,
+      "tags": [
+        "67Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 67,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "68Height",
+      "cost": 0,
+      "tags": [
+        "68Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 68,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "69Height",
+      "cost": 0,
+      "tags": [
+        "69Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 69,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "70Height",
+      "cost": 0,
+      "tags": [
+        "70Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 70,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "71Height",
+      "cost": 0,
+      "tags": [
+        "71Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 71,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "72Height",
+      "cost": 0,
+      "tags": [
+        "72Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 72,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "73Height",
+      "cost": 0,
+      "tags": [
+        "73Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 73,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "74Height",
+      "cost": 0,
+      "tags": [
+        "74Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 74,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "75Height",
+      "cost": 0,
+      "tags": [
+        "75Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 75,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "76Height",
+      "cost": 0,
+      "tags": [
+        "76Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 76,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "77Height",
+      "cost": 0,
+      "tags": [
+        "77Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 77,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "78Height",
+      "cost": 0,
+      "tags": [
+        "78Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 78,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "79Height",
+      "cost": 0,
+      "tags": [
+        "79Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 79,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "80Height",
+      "cost": 0,
+      "tags": [
+        "80Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 80,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "81Height",
+      "cost": 0,
+      "tags": [
+        "81Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 81,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "82Height",
+      "cost": 0,
+      "tags": [
+        "82Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 82,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "83Height",
+      "cost": 0,
+      "tags": [
+        "83Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 83,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "84Height",
+      "cost": 0,
+      "tags": [
+        "84Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 84,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "85Height",
+      "cost": 0,
+      "tags": [
+        "85Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 85,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "86Height",
+      "cost": 0,
+      "tags": [
+        "86Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 86,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "87Height",
+      "cost": 0,
+      "tags": [
+        "87Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 87,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "88Height",
+      "cost": 0,
+      "tags": [
+        "88Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 88,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "89Height",
+      "cost": 0,
+      "tags": [
+        "89Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 89,
+      "zone_height_control": "height_control_centered"
+    },
+    {
+      "unique_card_id": "90Height",
+      "cost": 0,
+      "tags": [
+        "90Height"
+      ],
+      "biome": "nether_rotters_upper",
+      "zone_height_change": 90,
+      "zone_height_control": "height_control_centered"
+    }
+  ],
+  "zone_tag_cards": [
+    {
+      "unique_card_id": "zone_tag_cards_obstacleNorthStartingZone",
+      "cost": 0,
+      "tags": [
+        "obstacleNorthStartingZone"
+      ],
+      "zone_tag": "obstacleNorthStartingZone"
+    },
+    {
+      "unique_card_id": "zone_tag_cards_obstacleEastStartingZone",
+      "cost": 0,
+      "tags": [
+        "obstacleEastStartingZone"
+      ],
+      "zone_tag": "obstacleEastStartingZone"
+    },
+    {
+      "unique_card_id": "zone_tag_cards_obstacleSouthStartingZone",
+      "cost": 0,
+      "tags": [
+        "obstacleSouthStartingZone"
+      ],
+      "zone_tag": "obstacleSouthStartingZone"
+    },
+    {
+      "unique_card_id": "zone_tag_cards_obstacleWestStartingZone",
+      "cost": 0,
+      "tags": [
+        "obstacleWestStartingZone"
+      ],
+      "zone_tag": "obstacleWestStartingZone"
+    },
+    {
+      "unique_card_id": "zone_tag_cards_outskirtsZone",
+      "cost": 0,
+      "tags": [
+        "outskirtsZone"
+      ],
+      "zone_tag": "outskirtsZone"
+    },
+    {
+      "unique_card_id": "zone_tag_cards_outskirtsCentralPillar",
+      "cost": 0,
+      "tags": [
+        "outskirtsCentralPillar"
+      ],
+      "zone_tag": "outskirtsCentralPillar"
+    }
+  ],
+  "zone_filter_cards": [
+    {
+      "unique_card_id": "zone_filter_cards_obstacleDeadZoneInclude",
+      "cost": 0,
+      "tags": [
+        "obstacleDeadZoneInclude"
+      ],
+      "zone_filter": "obstacleDeadZone",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "zone_filter_cards_obstacleNorthStartingZone",
+      "cost": 0,
+      "tags": [
+        "obstacleNorthStartingZone"
+      ],
+      "zone_filter": "obstacleNorthStartingZone",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "zone_filter_cards_obstacleEastStartingZone",
+      "cost": 0,
+      "tags": [
+        "obstacleEastStartingZone"
+      ],
+      "zone_filter": "obstacleEastStartingZone",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "zone_filter_cards_obstacleSouthStartingZone",
+      "cost": 0,
+      "tags": [
+        "obstacleSouthStartingZone"
+      ],
+      "zone_filter": "obstacleSouthStartingZone",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "zone_filter_cards_obstacleWestStartingZone",
+      "cost": 0,
+      "tags": [
+        "obstacleWestStartingZone"
+      ],
+      "zone_filter": "obstacleWestStartingZone",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "zone_filter_cards_outskirtsZone",
+      "cost": 0,
+      "tags": [
+        "outskirtsZone"
+      ],
+      "zone_filter": "outskirtsZone",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "zone_filter_cards_outskirtsCentralPillar",
+      "cost": 0,
+      "tags": [
+        "outskirtsCentralPillar"
+      ],
+      "zone_filter": "outskirtsCentralPillar",
+      "exclude": false
+    }
+  ],
+  "zones_cards": [
+    {
+      "unique_card_id": "obstacleNorthStartingZone",
+      "cost": 0,
+      "number_of_zones": 4,
+      "tags": [
+        "obstacleNorthStartingZone"
+      ]
+    },
+    {
+      "unique_card_id": "obstacleEastStartingZone",
+      "cost": 0,
+      "number_of_zones": 4,
+      "tags": [
+        "obstacleEastStartingZone"
+      ]
+    },
+    {
+      "unique_card_id": "obstacleSouthStartingZone",
+      "cost": 0,
+      "number_of_zones": 4,
+      "tags": [
+        "obstacleSouthStartingZone"
+      ]
+    },
+    {
+      "unique_card_id": "obstacleWestStartingZone",
+      "cost": 0,
+      "number_of_zones": 4,
+      "tags": [
+        "obstacleWestStartingZone"
+      ]
+    }
+  ],
+  "placement_preference_cards": [
+    {
+    ////////////////////////////////////////////
+    ////           DIRECTON WEDGES          ////
+    ////////////////////////////////////////////
+      "unique_card_id": "placeInDirectionNorthWithWedgeBrush80",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthWithWedgeBrush80"
+      ],
+      "placement_preference": "wedge_brush",
+      "direction_angle": 270,
+      "wedge_angle": 80
+    },
+    {
+      "unique_card_id": "placeInDirectionEastWithWedgeBrush80",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionEastWithWedgeBrush80"
+      ],
+      "placement_preference": "wedge_brush",
+      "direction_angle": 0,
+      "wedge_angle": 80
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthWithWedgeBrush80",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthWithWedgeBrush80"
+      ],
+      "placement_preference": "wedge_brush",
+      "direction_angle": 90,
+      "wedge_angle": 80
+    },
+    {
+      "unique_card_id": "placeInDirectionWestWithWedgeBrush80",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionWestWithWedgeBrush80"
+      ],
+      "placement_preference": "wedge_brush",
+      "direction_angle": 180,
+      "wedge_angle": 80
+    },
+    ////////////////////////////////////////////
+    ////           DIRECTON RECTS           ////
+    ////////////////////////////////////////////
+    {
+      "unique_card_id": "placeInDirectionEast10WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionEast10WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 10,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionEast20WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionEast20WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 20,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionEast30WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionEast30WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 30,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionEast40WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionEast40WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 40,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthEast10WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthEast10WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 55,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthEast20WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthEast20WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 65,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthEast30WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthEast30WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 75,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthEast40WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthEast40WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 85,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouth10WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouth10WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 100,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouth20WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouth20WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 110,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouth30WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouth30WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 120,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouth40WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouth40WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 130,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthWest10WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthWest10WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 145,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthWest20WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthWest20WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 155,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthWest30WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthWest30WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 165,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionSouthWest40WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionSouthWest40WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 175,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionWest10WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionWest10WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 190,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionWest20WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionWest20WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 200,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionWest30WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionWest30WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 210,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionWest40WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionWest40WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 220,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorthWest10WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthWest10WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 235,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorthWest20WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthWest20WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 245,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorthWest30WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthWest30WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 255,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorthWest40WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthWest40WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 265,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorth10WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorth10WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 280,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorth20WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorth20WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 290,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorth30WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorth30WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 300,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorth40WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorth40WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 310,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorthEast10WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthEast10WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 325,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorthEast20WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthEast20WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 335,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorthEast30WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthEast30WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 345,
+      "rectangle_width": 100
+    },
+    {
+      "unique_card_id": "placeInDirectionNorthEast40WithRectangleBrush",
+      "cost": 0,
+      "tags": [
+        "placeInDirectionNorthEast40WithRectangleBrush"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 355,
+      "rectangle_width": 100
+    },
+    
+    
+    ////////////////////////////////////////////
+    ////           DISTANCE RANGES          ////
+    ////////////////////////////////////////////
+    {
+      "unique_card_id": "spire_distance_range_150",
+      "cost": 0,
+      "tags": [
+        "spire_distance_range_150"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [ 
+        150,
+        150
+      ],
+      "distance_to_zero_score": [
+        20,
+        20
+      ]
+    },
+    {
+      "unique_card_id": "spire_distance_range_160",
+      "cost": 0,
+      "tags": [
+        "spire_distance_range_160"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [ 
+        160,
+        160
+      ],
+      "distance_to_zero_score": [
+        20,
+        20
+      ]
+    },
+    {
+      "unique_card_id": "spire_distance_range_170",
+      "cost": 0,
+      "tags": [
+        "spire_distance_range_170"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [ 
+        170,
+        170
+      ],
+      "distance_to_zero_score": [
+        20,
+        20
+      ]
+    },
+    {
+      "unique_card_id": "spire_distance_range_180",
+      "cost": 0,
+      "tags": [
+        "spire_distance_range_180"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [ 
+        180,
+        180
+      ],
+      "distance_to_zero_score": [
+        20,
+        20
+      ]
+    },
+    {
+      "unique_card_id": "spire_distance_range_190",
+      "cost": 0,
+      "tags": [
+        "spire_distance_range_190"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [ 
+        190,
+        190
+      ],
+      "distance_to_zero_score": [
+        20,
+        20
+      ]
+    },
+    {
+      "unique_card_id": "spire_distance_range_200",
+      "cost": 0,
+      "tags": [
+        "spire_distance_range_200"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [ 
+        200,
+        200
+      ],
+      "distance_to_zero_score": [
+        20,
+        20
+      ]
+    },
+    {
+      "unique_card_id": "spire_distance_range_210",
+      "cost": 0,
+      "tags": [
+        "spire_distance_range_210"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [ 
+        210,
+        210
+      ],
+      "distance_to_zero_score": [
+        20,
+        20
+      ]
+    },
+    {
+      "unique_card_id": "spire_distance_range_220",
+      "cost": 0,
+      "tags": [
+        "spire_distance_range_220"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [ 
+        220,
+        220
+      ],
+      "distance_to_zero_score": [
+        20,
+        20
+      ]
+    }
+  ],
+  ////////////////////////////////////////////
+  ////           DISTRICT CARDS           ////
+  ////////////////////////////////////////////
+  "district_cards": [
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict01",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict01"
+      ],
+      "district": "obstacleOutskirtDistrict01"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict02",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict02"
+      ],
+      "district": "obstacleOutskirtDistrict02"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict03",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict03"
+      ],
+      "district": "obstacleOutskirtDistrict03"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict04",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict04"
+      ],
+      "district": "obstacleOutskirtDistrict04"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict05",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict05"
+      ],
+      "district": "obstacleOutskirtDistrict05"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict06",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict06"
+      ],
+      "district": "obstacleOutskirtDistrict06"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict07",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict07"
+      ],
+      "district": "obstacleOutskirtDistrict07"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict08",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict08"
+      ],
+      "district": "obstacleOutskirtDistrict08"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict09",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict09"
+      ],
+      "district": "obstacleOutskirtDistrict09"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict10",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict10"
+      ],
+      "district": "obstacleOutskirtDistrict10"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict11",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict11"
+      ],
+      "district": "obstacleOutskirtDistrict11"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict12",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict12"
+      ],
+      "district": "obstacleOutskirtDistrict12"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict13",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict13"
+      ],
+      "district": "obstacleOutskirtDistrict13"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict14",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict14"
+      ],
+      "district": "obstacleOutskirtDistrict14"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict15",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict15"
+      ],
+      "district": "obstacleOutskirtDistrict15"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict16",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict16"
+      ],
+      "district": "obstacleOutskirtDistrict16"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict17",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict17"
+      ],
+      "district": "obstacleOutskirtDistrict17"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict18",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict18"
+      ],
+      "district": "obstacleOutskirtDistrict18"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict19",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict19"
+      ],
+      "district": "obstacleOutskirtDistrict19"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict20",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict20"
+      ],
+      "district": "obstacleOutskirtDistrict20"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict21",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict21"
+      ],
+      "district": "obstacleOutskirtDistrict21"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict22",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict22"
+      ],
+      "district": "obstacleOutskirtDistrict22"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict23",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict23"
+      ],
+      "district": "obstacleOutskirtDistrict23"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict24",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict24"
+      ],
+      "district": "obstacleOutskirtDistrict24"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict25",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict25"
+      ],
+      "district": "obstacleOutskirtDistrict25"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict26",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict26"
+      ],
+      "district": "obstacleOutskirtDistrict26"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict27",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict27"
+      ],
+      "district": "obstacleOutskirtDistrict27"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict28",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict28"
+      ],
+      "district": "obstacleOutskirtDistrict28"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict29",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict29"
+      ],
+      "district": "obstacleOutskirtDistrict29"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict30",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict30"
+      ],
+      "district": "obstacleOutskirtDistrict30"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict31",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict31"
+      ],
+      "district": "obstacleOutskirtDistrict31"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict32",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict32"
+      ],
+      "district": "obstacleOutskirtDistrict32"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict33",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict33"
+      ],
+      "district": "obstacleOutskirtDistrict33"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict34",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict34"
+      ],
+      "district": "obstacleOutskirtDistrict34"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict35",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict35"
+      ],
+      "district": "obstacleOutskirtDistrict35"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict36",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict36"
+      ],
+      "district": "obstacleOutskirtDistrict36"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict37",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict37"
+      ],
+      "district": "obstacleOutskirtDistrict37"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict38",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict38"
+      ],
+      "district": "obstacleOutskirtDistrict38"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict39",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict39"
+      ],
+      "district": "obstacleOutskirtDistrict39"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict40",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict40"
+      ],
+      "district": "obstacleOutskirtDistrict40"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict41",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict41"
+      ],
+      "district": "obstacleOutskirtDistrict41"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict42",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict42"
+      ],
+      "district": "obstacleOutskirtDistrict42"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict43",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict43"
+      ],
+      "district": "obstacleOutskirtDistrict43"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict44",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict44"
+      ],
+      "district": "obstacleOutskirtDistrict44"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict45",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict45"
+      ],
+      "district": "obstacleOutskirtDistrict45"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict46",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict46"
+      ],
+      "district": "obstacleOutskirtDistrict46"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict47",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict47"
+      ],
+      "district": "obstacleOutskirtDistrict47"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict48",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict48"
+      ],
+      "district": "obstacleOutskirtDistrict48"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict49",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict49"
+      ],
+      "district": "obstacleOutskirtDistrict49"
+    },
+    {
+      "unique_card_id": "district_cards_obstacleOutskirtDistrict50",
+      "cost": 0,
+      "tags": [
+        "obstacleOutskirtDistrict50"
+      ],
+      "district": "obstacleOutskirtDistrict50"
+    }
+  ]
+}

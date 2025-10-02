@@ -1,0 +1,47 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:finish_button",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:buildable_requirement": {
+        "invalid_blocks": [
+          "block_lava",
+          "water"
+        ]
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "mob_alliance_mob_cage"
+      },
+      "badger:buildable_destruction": {
+        "particle_effect": "badger:fx_destruction_generic"
+      },
+      "badger:tags": {
+        "tags": [
+          "finish_button",
+          "donotattack"
+        ]
+      },
+      "badger:interactable": {
+        "interactions": [
+          {
+            "name": "interaction_zone",
+            "range": 8,
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly",
+            "input_layout_override": "overlay_gameplay_interaction_piglin_cage"
+          }
+        ]
+      },
+      "badger:template": [
+        "badger:component_block_damage_default"
+      ]
+    }
+  }
+}

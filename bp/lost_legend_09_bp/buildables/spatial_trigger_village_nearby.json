@@ -1,0 +1,33 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:spatial_trigger_village_nearby",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": false
+    },
+    "components": {
+      "badger:buildable_requirement": {},
+      "badger:aabb": {
+        "width": 140.0,
+        "height": 30.0
+      },
+      "badger:trigger_criteria": {
+        "filters": [
+          {
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "enemy"
+          }
+        ]
+      },
+      "badger:tags": {
+        "tags": [
+          "triggerVolume"
+        ]
+      }
+    }
+  }
+}

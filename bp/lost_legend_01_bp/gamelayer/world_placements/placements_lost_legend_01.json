@@ -1,0 +1,357 @@
+{
+  "settings": {
+    "seconds_per_played_faction_card": 0.25
+  },
+  "factions": [
+    {
+      "unique_card_id": "lost_legend_01_center_leg_1_center",
+      "placement_name": "center",
+      "placement_type": "special",
+      "spawn_entity": "badger:world_center_locator",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_1",
+        "center"
+      ],
+      "placement_rules": [
+        {
+          "game_start": {}
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_center_village_leg_1_center_village",
+      "map_data": "badger:villager_culture_001",
+      "village_data": "badger:villager_village_001",
+      "placement_name": "center_village",
+      "placement_type": "village",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": true,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "utopia_biome_village_stamp",
+          "manual_height": true,
+          "manual_height_range": [
+            20,
+            26
+          ]
+        }
+      ],
+      "tags": [
+        "leg_1",
+        "center_village"
+      ],
+      "biome": {
+        "biome": "drylands",
+        "total_pixels": 20,
+        "starting_pixels": 15
+      },
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              0
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 100
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_piglin_bases_leg_1_piglin_bases",
+      "map_data": "badger:piglin_defend_faction",
+      "village_data": "badger:piglin_defend",
+      "placement_name": "piglin_bases",
+      "placement_type": "base",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 3,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_defend_outpost_01",
+          "manual_height": true,
+          "manual_height_range": [
+            20,
+            26
+          ]
+        }
+      ],
+      "tags": [
+        "leg_1",
+        "piglin_bases"
+      ],
+      "placement_rules": [
+        {
+          "precise_distance": {
+            "chunk_distance_from_parent": [
+              11,
+              11
+            ],
+            "jitter_angle": 0,
+            "tag_parent": "center_village"
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_wetlands_leg_1_wetlands",
+      "placement_name": "wetlands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_1",
+        "wetlands"
+      ],
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 9,
+        "starting_pixels": 9,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              10,
+              20
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_grasslands_leg_1_grasslands",
+      "placement_name": "grasslands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_1",
+        "grasslands"
+      ],
+      "biome": {
+        "biome": "grasslands",
+        "total_pixels": 9,
+        "starting_pixels": 9,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              10,
+              20
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_jungle_leg_1_jungle",
+      "placement_name": "jungle",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_1",
+        "jungle"
+      ],
+      "biome": {
+        "biome": "jungle",
+        "total_pixels": 9,
+        "starting_pixels": 9,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              10,
+              20
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_brokenlands_leg_1_brokenlands",
+      "placement_name": "brokenlands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_1",
+        "brokenlands"
+      ],
+      "biome": {
+        "biome": "brokenlands",
+        "total_pixels": 9,
+        "starting_pixels": 9,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              10,
+              20
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_mountains_leg_1_mountains",
+      "placement_name": "mountains",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_1",
+        "mountains"
+      ],
+      "biome": {
+        "biome": "mountain_parent_valleys",
+        "total_pixels": 9,
+        "starting_pixels": 9,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              10,
+              20
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_forest_leg_1_forest",
+      "placement_name": "forest",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_1",
+        "forest"
+      ],
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 9,
+        "starting_pixels": 9,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              10,
+              30
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lost_legend_01_frostlands_leg_1_frostlands",
+      "placement_name": "frostlands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_1",
+        "frostlands"
+      ],
+      "biome": {
+        "biome": "frostlands",
+        "total_pixels": 9,
+        "starting_pixels": 9,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              10,
+              30
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 3
+          }
+        }
+      ]
+    }
+  ]
+}

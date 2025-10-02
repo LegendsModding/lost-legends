@@ -1,0 +1,18 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:buff_health_regen_07",
+      "runtime_identifier": "badger:buff",
+      "is_summonable": false
+    },
+    "components": {
+      "badger:buff": {},
+      "badger:badger:modifier_health_regen": {
+        "attack_cooldown_seconds": 3.75,
+        "regen_cooldown_seconds": 1,
+        "health_regen_amount": 3.75
+      }
+    }
+  }
+}

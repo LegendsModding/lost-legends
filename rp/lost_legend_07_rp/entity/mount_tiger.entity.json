@@ -1,0 +1,106 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "components": {
+      "badger:point_lights": {
+        "lights":  [
+          {
+            "color": [1.0, 0.95, 0.25],
+            "enabled": true,
+            "falloff_power": 1.25,
+            "intensity": "query.fbm_noise(4, 1.0, 40, 1.0)",
+            "locator": "loc_fx_land",
+            "offset": [0,1.5, 2.5],
+            "radius": 15
+          }
+        ]
+      },
+      "badger:template": ["badger:template_status_effects_mount"]
+    },
+    "description": {
+      "animations": {
+        "ascending_run": "animation.mount_tiger.ascending_run",
+        "audio": "controller.animation.mount_tiger.audio",
+        "cheer_a": "animation.mount_tiger.cheer_a",
+        "climb": "controller.animation.mount_tiger.climb",
+        "climb_a": "animation.mount_tiger.climb_a",
+        "climb_additive": "animation.mount_tiger.climb_additive",
+        "climb_additive_b": "animation.mount_tiger.climb_additive_b",
+        "climb_additive_down": "animation.mount_tiger.climb_additive_down",
+        "default": "controller.animation.mount_tiger.default",
+        "fe_anim": "controller.animation.mount_tiger.tiger_fe",
+        "fe_anim_alt": "controller.animation.mount_tiger.tiger_fe_alt",
+        "fe_idle_a": "animation.mount_tiger.fe_idle_a",
+        "fe_new_skin_a": "animation.mount_tiger.fe_new_skin_a",
+        "fe_select_a": "animation.mount_tiger.fe_select_a",
+        "feed_a": "animation.mount_tiger.feed_a",
+        "feed_react": "animation.mount_tiger.feed_react",
+        "hit_react": "controller.animation.mount_tiger.hit_react",
+        "hit_react_b": "animation.animal_tiger.hit_react_b",
+        "idle_b": "animation.mount_tiger.idle_b",
+        "jump_down": "animation.mount_tiger.jump_down",
+        "jump_end": "animation.mount_tiger.jump_end",
+        "jump_enter": "animation.mount_tiger.jump_enter",
+        "jump_loop": "animation.mount_tiger.jump_loop",
+        "jump_up": "animation.mount_tiger.jump_up",
+        "knockback": "animation.mount_tiger.knockback",
+        "knockback_end": "animation.mount_tiger.knockback_end",
+        "locomotion": "controller.animation.mount_tiger.locomotion",
+        "roar": "animation.mount_tiger.roar",
+        "run_a": "animation.mount_tiger.run_a",
+        "run_b": "animation.mount_tiger.run_b",
+        "run_c": "animation.mount_tiger.run_c",
+        "start": "animation.mount_tiger.start",
+        "stop": "animation.mount_tiger.stop",
+        "stop_b": "animation.mount_tiger.stop_b",
+        "swim_a": "animation.mount_tiger.swim_a",
+        "swimidle_a": "animation.mount_tiger.swimidle_a"
+      },
+      "enable_attachables": false,
+      "face_poses": ["Neutral","Neutral Blink","Roar"],
+      "geometry": {
+        "default": "geometry.mount_tiger"
+      },
+      "identifier": "badger:mount_tiger",
+      "materials": {
+        "mat_mount_tiger": "mat_mount_tiger",
+        "mat_mount_tiger_face": "mat_mount_tiger_face"
+      },
+      "particle_effects": {
+        "fx_land": "badger:fx_mount_tiger_land"
+      },
+      "render_controllers": ["controller.render.mount_tiger"],
+      "scripts": {
+        "animate":  [
+          {
+            "default": "1"
+          },
+          {
+            "audio": "1"
+          },
+          {
+            "climb": "1"
+          },
+          {
+            "hit_react": "1"
+          }
+        ],
+        "initialize": ["variable.mount_width = 1;"]
+      },
+      "sound_effects": {
+        "dx_idle": "BAE_mount_tiger_dx_idle",
+        "fall_loop": "BAE_mount_tiger_fall_loop",
+        "footstep": "BAE_mount_tiger_footsteps",
+        "jump": "BAE_mount_tiger_jump",
+        "land": "BAE_mount_tiger_land",
+        "roar": "BAE_mount_tiger_roar",
+        "run_loop": "BAE_mount_tiger_run_loop",
+        "run_stop": "BAE_mount_tiger_run_stop",
+        "swim_os": "BAE_mount_tiger_swim_oneshot"
+      },
+      "textures": {
+        "default": "textures/entity/tex_mount_tiger_d"
+      }
+    }
+  }
+}

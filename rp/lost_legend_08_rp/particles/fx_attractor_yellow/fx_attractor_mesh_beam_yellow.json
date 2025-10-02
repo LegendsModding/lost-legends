@@ -1,0 +1,51 @@
+{
+   "format_version" : "1.10.0",
+   "particle_effect" : {
+      "description" : {
+         "identifier" : "badger:fx_attractor_mesh_beam_yellow",
+         "basic_render_parameters" : {
+            "materials_list" : [ "mat_badger_fx_blend_e_hq_beam" ]
+         },
+         "optimizations" : {
+            "do_not_spawn_distance" : 20000000.0,
+            "suspend_distance" : 200000000.0
+         }
+      },
+      "components" : {
+         "badger:particle_appearance_billboard" : {
+            "size" : [ 4.8, 14.0 ],
+            "facing_camera_mode" : "rotate_y",
+            "flipbook" : {
+               "layout" : {
+                  "frame_end" : 0
+               },
+               "time_integration" : {
+                  "frames_per_second" : 0.0,
+                  "mode" : "fps"
+               }
+            },
+            "pivot" : [ 0.0, -1.0 ]
+         },
+         "minecraft:emitter_lifetime_expression" : {},
+         "minecraft:emitter_local_space" : {
+            "transform" : true
+         },
+         "minecraft:emitter_rate_instant" : {
+            "num_particles" : 1.0
+         },
+         "minecraft:emitter_shape_point" : {
+            "direction" : [ 0.0, 1.0, 0.0 ]
+         },
+         "minecraft:particle_appearance_tinting" : {
+            "base_color" : [ 1.0, 1.0, 1.0, 0.2 ],
+            "gradient" : {
+               "0.000000" : [ 0.976, 0.39, 0.189, 2.0 ]
+            }
+         },
+         "minecraft:particle_initial_speed" : 0.0,
+         "minecraft:particle_initial_spin" : {},
+         "minecraft:particle_lifetime_expression" : {},
+         "minecraft:particle_motion_dynamic" : {}
+      }
+   }
+}

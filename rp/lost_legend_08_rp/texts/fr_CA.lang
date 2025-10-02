@@ -1,0 +1,107 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #		- add them in alphabetical order to minimize merge conflicts
+## 03 #		- use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #		- when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #			resources.wood.name=Wood	### The name of the Wood resource the player harvests from trees.
+## 06 #		- if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #		- if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #		- if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # 	Arguments:
+## 11 #		- %1$s will be replaced by arguments passed contextually by the system.
+## 12 #		- %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #		- $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #		-|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #		-|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #		- Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #		- Always have three ### after strings. Also only use a 'TAB' not spaces.
+## 19 #		- String Lengths
+## 20 #		- Tiny/Title string: 0-30 characters.
+## 21 #		- Short string: 20-40 characters.
+## 22 #		- Moderate string: 40-60 characters.
+## 23 #		- Long string: 60-250 characters.
+## 24 #- Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_08.title=Quand les cochons volent	### Tiny/Title string: 0-30 characters. Title of the lost legend. When pigs fly, this is similar to being able to achieve the impossible.
+lost_legend_08.marketplaceDescription=Dans cette légende, vous affronterez dix vagues de Piglins lancés dans des tonneaux. Tenez bon jusqu'au bout pour remporter la skin de monture Guépard émeraude.	### Long string: 60-250 characters. Marketplace description describing battle against piglins that are thrown into an colosseum. The reward is called the Emerald Cheetah.
+lost_legend_08.objective=Battez dix vagues de Piglins pour vous échapper du Colisée.	### Moderate string: 40-60 characters. Playes must defeat wave 10 in order to win.
+lost_legend_08.reward.title=Guépard émeraude	### Tiny/Title string: 0-30 characters.  Name of the reward, Emerald Cheetah
+lost_legend_08.objective.title=Survivez au Colisée	### Tiny/Title string: 0-30 characters. Title text.
+lost_legend_08.objective.message=Battez dix vagues de Piglins pour vous échapper du Colisée.	### Moderate string: 40-60 characters. Playes must defeat wave 10 in order to win.
+lost_legend_08.victory.title=Victoire héroïque	### Tiny/Title string: 0-30 characters. Title text for winning
+lost_legend_08.victory.message=Le Colisée n'a pas pu vous contenir! 	### Short string: 20-40 characters.  The colosseum is the location of battle. The player was able to defeat it.
+lost_legend_08.defeat.title=Un effort héroïque, mais...	### Tiny/Title string: 0-30 characters. Title string for failure message
+lost_legend_08.defeat.message=Le Colisée a eu raison de vous, mais les légendes peuvent être réécrites. Réessayez! 	### Long string: 60-250 characters. The player has been defeated, they can try again.
+lost_legend_08.soft_failure.title=Un bel effort	### Tiny/Title string: 0-30 characters. Title text. Means to have a good attempt.
+lost_legend_08.soft_failure.message=Vous avez atteint la vague %1$d avant que le Colisée ne vous emporte.	### Moderate string: 40-60 characters. The players managed to survive up to a certain wave before being defeated. 
+lost_legend_08.completion.title=Dix vagues éliminées!	### Tiny/Title string: 0-30 characters. Title for success message, 10 waves defeated.
+lost_legend_08.completion.message=Vous avez survécu aux dix vagues! Continuez à repousser vos limites pour voir jusqu'où vous pouvez aller. |[space]||[space]|Ouvrez le coffre au centre du Colisée pour sortir à tout moment et récupérer votre récompense.	### Long string: 60-250 characters. 
+lost_legend_08.instructions.title=Bienvenue au Colisée	### Tiny/Title string: 0-30 characters. Title for welcome message upon entering the colosseum.
+lost_legend_08.instructions.message=Affrontez les vagues de Piglins.|[space]||[space]|Après chaque vague, choisissez une récompense, après quoi la vague suivante commencera.|[space]||[space]|Si vous parvenez à survivre à la dixième vague, vous aurez le choix de quitter le Colisée ou de continuer à affronter d'autres vagues.	### Long string: 60-250 characters. Instructions and description of what the player is going to experience in the lost legend.
+lost_legend_08.chest.title=Bonus reçus	### Tiny/Title string: 0-30 characters. Title for when player has selected a buff.
+lost_legend_08.chest.message=%1$s niveau %2$s : %3$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.combatChestProximity.title=Coffre de combat	### Tiny/Title string: 0-30 characters. Title for when the player is beside the Combat Chest. The chest contains buffs that aid in offense.
+lost_legend_08.combatChestProximity.message=%1$s niveau %2$s : %3$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.combatChestOpened.title=Coffre de combat ouvert	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Combat Chest.
+lost_legend_08.defenseChestProximity.title=Coffre de défense	### Tiny/Title string: 0-30 characters.  Title for when the player is beside the Defense Chest. The chest contains buffs that aid in defense.
+lost_legend_08.defenseChestProximity.message=%1$s niveau %2$s : %3$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.defenseChestOpened.title=Coffre de défense ouvert	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Defense Chest.
+lost_legend_08.utilityChestProximity.title=Coffre pratique	### Tiny/Title string: 0-30 characters. Title for when the player is beside the Utility Chest. The chest contains useful buffs that cannot be categorized in either the defense or combat chests.
+lost_legend_08.utilityChestProximity.message=%1$s niveau %2$s : %3$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.utilityChestOpened.title=Coffre pratique ouvert	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Utility Chest.
+lost_legend_08.wavecounter.title=Nombre de vagues	### Tiny/Title string: 0-30 characters. Title message for which wave is currently active.
+lost_legend_08.wavecounter.message=%1$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.all_stats_output.title=Bonus actifs	### Tiny/Title string: 0-30 characters. Title message for window that shows active buffs.
+lost_legend_08.all_stats_output.message=%1$s %2$s %3$s |[newline]|%4$s %5$s %6$s |[newline]|%7$s %8$s %9$s |[newline]|%10$s %11$s %12$s |[newline]|%13$s %14$s %15$s |[newline]|%16$s %17$s %18$s |[newline]|%19$s %20$s %21$s |[newline]|%22$s %23$s %24$s |[newline]|%25$s %26$s %27$s |[newline]|%28$s %29$s %30$s |[space]|Vagues vaincues %31$s/10	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.all_stats_endless_output.message=%1$s %2$s %3$s |[newline]|%4$s %5$s %6$s |[newline]|%7$s %8$s %9$s |[newline]|%10$s %11$s %12$s |[newline]|%13$s %14$s %15$s |[newline]|%16$s %17$s %18$s |[newline]|%19$s %20$s %21$s |[newline]|%22$s %23$s %24$s |[newline]|%25$s %26$s %27$s |[newline]|%28$s %29$s %30$s |[space]|Vagues vaincues %31$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.victoryChestProximity.title=Coffre de victoire	### Tiny/Title string: 0-30 characters. Title name for the Victory Chest
+lost_legend_08.victoryChestProximity.message=Se déverrouille après avoir vaincu la dixième vague.	### Short string: 20-40 characters. Message that appears when the player is near the exit chest, but it's still locked.
+lost_legend_08.victoryChestUnlocked.message=Félicitations! Interagissez avec ce coffre pour mettre fin à la Légende perdue.	### Long string: 60-250 characters. Message that appears when the player can interact with the exit chest and can end the legend.
+lost_legend_08.marketplaceReward.title=Félicitations!	### Tiny/Title string: 0-30 characters. Victory message title.
+lost_legend_08.marketplaceReward.message=Vous pouvez récupérer votre récompense au magasin.	### Moderate string: 40-60 characters. Victory message saying the player can get their reward from the marketplace.
+lost_legend_08.first_wave_defeated.title=Vague vaincue	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_wave_defeated.message=Choisissez UN coffre de récompense.	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.pick_first_buff.title=Choisissez UN bonus.	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.pick_first_buff.message=Chaque vague vaincue vous permettra d'obtenir une récompense. Choisissez l'un des trois coffres :|[space]||+[key.item.chestAttack]| Coffre d'attaque|[space]||+[key.item.chestDefend]| Coffre de défense|[space]||+[key.item.chestUtility]| Coffre pratique	### Long string: 60-250 characters. 
+lost_legend_08.buff_level_count=Niveau	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_death.title=Mort du joueur	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_death.message=Attention, si le compteur de vie atteint zéro, vous perdez!	### Moderate string: 40-60 characters. 
+
+tips.lost_legend_08.description=Vous êtes à court de lapis-lazuli? Essayez d'éliminer certains des générateurs dans le Colisée!	### Long string: 60-250 characters. Loading message tooltip, appears while the lost legend is loading. Short tip about if they're short on resources, they can remove spawners and these will provide more resources.
+
+## Buffs
+
+lost_legend_08.buff.speed_level_player.name=Pieds agiles	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the player's movement speed.
+lost_legend_08.buff.speed_level_player.description=Augmente la vitesse de déplacement de manière significative	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This buff increases the player's movement speed.
+lost_legend_08.buff.damage_level_player.name=Super épée	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage the player's sword does.
+lost_legend_08.buff.damage_level_player.description=Augmente considérablement les dégâts de l'épée	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This buff increases the damage the player's sword does.
+lost_legend_08.buff.damage_level_unit.name=L'union fait la force	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, but only for mobs that are already spawned.
+lost_legend_08.buff.damage_level_unit.description=Augmente considérablement les dégâts des créatures déjà apparues	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, but only for mobs that are already spawned.
+lost_legend_08.buff.damage_level_unit_all.name=Petit mais puissant	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, for all mobs already spawned and for any new mobs spawned.
+lost_legend_08.buff.damage_level_unit_all.description=Augmente légèrement les dégâts infligés par les créatures	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, for all mobs already spawned and for any new mobs spawned.
+lost_legend_08.buff.arrow_tower.name=Tour de flèches	### Tiny/Title string: 0-30 characters. Unused.
+lost_legend_08.buff.arrow_tower.description=Octroie une fois 5 tours à flèches que le joueur peut placer où il le souhaite.	### Long string: 60-250 characters. Unused.
+lost_legend_08.buff.spawn_cap.name=Plus de flammes!	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the number of mobs players can spawn.
+lost_legend_08.buff.spawn_cap.description=La limite des flammes de création est augmentée de +5	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This increases the number of mobs players can spawn.
+lost_legend_08.buff.rally_cap.name=Augmentation du ralliement	### Tiny/Title string: 0-30 characters. Unused.
+lost_legend_08.buff.rally_cap.description=Augmente de +10 le nombre d'unités que le joueur peut rallier en même temps.	### Long string: 60-250 characters. Unused.
+lost_legend_08.buff.extra_life.name=Vie supplémentaire	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the maximum number of lives by 1
+lost_legend_08.buff.extra_life.description=Ajoute une vie supplémentaire à votre total de vies	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This increases the maximum number of lives by 1
+lost_legend_08.buff.resistance_player.name=Peau dure	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This decreases the amount of damage the player takes from piglins by a small percentage.
+lost_legend_08.buff.resistance_player.description=Réduit légèrement les dégâts infligés aux joueurs par les Piglins	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This decreases the amount of damage the player takes from piglins by a small percentage.
+lost_legend_08.buff.max_health_player.name=Grand cœur	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the player's max health.
+lost_legend_08.buff.max_health_player.description=Augmente légèrement la santé max	### Tiny/Title string: 0-30 characters. The description of a buff that the player can choose and equip.  This increases the player's max health.
+lost_legend_08.buff.health_regen_player.name=Régénération rapide	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This slightly increases the amount of health that regenerates.
+lost_legend_08.buff.health_regen_player.description=Augmente légèrement le taux de régénération de la santé	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This slightly increases the amount of health that regenerates.
+lost_legend_08.buff.thorns_damage_player.name=Renvoi des dégâts	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This damages piglins around any player when they get hit.
+lost_legend_08.buff.thorns_damage_player.description=Inflige des dégâts à tous les Piglins autour de vous lorsque vous subissez des dégâts de leur attaque	### Long string: 60-250 characters. The description of a buff that the player can choose and equip. This damages piglins around any player when they get hit.
+lost_legend_08.buff.thorns_damage_player.description_more=Inflige davantage de dégâts aux Piglins autour de vous lorsque vous subissez des dégâts de leur attaque	### Long string: 60-250 characters. The description of a buff that the player can choose and equip, this description only shows up when the player has already taken this buff previously and wants to improve it. This damages piglins around any player when they get hit.
+lost_legend_08.buff.life_leech_player.name=Sangsue	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff heals the player slightly when they defeat a piglin.
+lost_legend_08.buff.life_leech_player.description=Chaque fois qu'un Piglin est vaincu, vous regagnez un peu de santé	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff heals the player slightly when they defeat a piglin.
+lost_legend_08.buff.knockback_aoe_player.name=Attaque chargée	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This knocks piglins back
+lost_legend_08.buff.knockback_aoe_player.description=Repoussez les Piglins tel un golem de meule en les chargeant	### Long string: 60-250 characters. The description of a buff that the player can choose and equip.
+lost_legend_08.buff.knockback_aoe_player.description_more=Augmente le recul et les dégâts infligés aux Piglins lors de la charge	### Long string: 60-250 characters. The description of a buff that the player can choose and equip, this description only shows up when the player has already taken this buff previously and wants to improve it.

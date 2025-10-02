@@ -1,0 +1,373 @@
+{
+   "format_version": "1.14.0",
+   "sound_definitions": {
+      "BAE_cine_ll09_c01": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{99ee2553-532d-4faa-89cd-e4a706efd025}",
+               "external_event_name": "event:/cinematics/ll09/cine_ll09_c01"
+            }
+         ],
+         "category": "cinematic"
+      },
+      "BAE_cine_ll09_c01_stop": {
+         "actions": [
+            {
+               "action_type": "stop_event_on_target",
+               "name": "event:/cinematics/ll09/cine_ll09_c01",
+               "target": "global"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_cine_ll09_c01_end": {
+         "actions": [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_ambience_start": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{7addf94a-50fe-407a-aafe-1ba45e24564b}",
+               "external_event_name": "event:/ambience/ambience_in_game"
+            },
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{28521a6e-3686-4aa1-9173-e88b0b9fd992}",
+               "external_event_name": "event:/ambience/ll9/amb_ll9_winter_scatter"
+            }
+         ],
+         "category": "ambience"
+      },
+      "BAE_redstone_launcher_aim_selected" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{c61f7a38-f360-4f03-8929-2000589ca624}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_aim_selected"
+            },
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/structures/player/redstone_launcher/redstone_launcher_rotate_start"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_redstone_launcher_ammo_final_shot" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{71e71b7b-7b35-4377-9f27-762c052cfc21}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_ammo_final_shot"
+            }
+         ],
+         "category" : "redstone_launcher"
+      },
+      "BAE_redstone_launcher_ammo_out" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{7aea03d5-c314-432a-84fe-d492ef728884}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_ammo_out"
+            }
+         ],
+         "category" : "redstone_launcher"
+      },
+      "BAE_redstone_launcher_cannon_ready" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{7f0f57c7-6a93-4d01-9376-691ad7c6054c}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_cannon_ready"
+            },
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_cooldown"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_redstone_launcher_cannon_reload" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{d49292ca-62c9-4a7f-a26e-1e52c7cefd8d}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_cannon_reload"
+            }
+         ],
+         "category" : "redstone_launcher"
+      },
+      "BAE_redstone_launcher_cooldown" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{7318f44e-5b6c-4907-b8a2-4772955c90ef}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_cooldown"
+            }
+         ],
+         "category" : "redstone_launcher"
+      },
+      "BAE_redstone_launcher_cooldown_loop" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{112966b8-3d6c-40d1-b180-cace2dd2aa8b}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_cooldown_loop"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_redstone_launcher_cooldown_loop_buffed" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{73d17125-a342-4727-b7da-bb9190ac76d9}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_cooldown_loop_buffed"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_redstone_launcher_cannon_fire" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{95132f61-9f0b-4ff4-8846-01ee64c4d00f}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_cannon_fire"
+            }
+         ],
+         "category" : "redstone_launcher_attack"
+      },
+      "BAE_redstone_launcher_damage_state_1" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{d3d36922-71c7-48ae-9a26-0645c04e346d}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_damage_state_1"
+            }
+         ],
+         "category" : "redstone_launcher"
+      },
+      "BAE_redstone_launcher_damage_state_2" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{002c1d67-0373-4fe7-91e7-ca882ac45dfe}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_damage_state_2"
+            }
+         ],
+         "category" : "redstone_launcher"
+      },
+      "BAE_redstone_launcher_damage_state_3" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{32e1d497-efda-425d-9e31-7635c488ce76}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_damage_state_3"
+            }
+         ],
+         "category" : "redstone_launcher"
+      },
+      "BAE_redstone_launcher_destroyed" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{4ffe4754-52aa-4293-94d9-f3bb6bb11542}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_destroyed"
+            },
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/structures/player/redstone_launcher/redstone_launcher_rotate_start"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_redstone_launcher_idle" : {
+         "actions" : [
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/structures/player/redstone_launcher/redstone_launcher_cooldown_loop"
+            },
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/structures/player/redstone_launcher/redstone_launcher_cooldown_loop_buffed"
+            }
+         ],
+         "category" : "structure_idle_loop"
+      },
+      "BAE_redstone_launcher_projectile" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{9997f3a8-ee1b-4dc9-b0fb-b5f7501c0ad0}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile"
+            }
+         ],
+         "category" : "projectile_large"
+      },
+      "BAE_redstone_launcher_projectile_impact_world" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{c6ba38c0-c585-446e-936a-bdb00c2daaae}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_world"
+            }
+         ],
+         "category" : "projectile_large"
+      },
+      "BAE_redstone_launcher_projectile_impact_entity" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{1f930204-93eb-4015-8240-7889afa2f3ee}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_entity"
+            }
+         ],
+         "category" : "projectile_large"
+      },
+      
+      "BAE_impact_unique_netherite_goopy_alert_low_explosion" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{854b9fff-872b-4949-9d3d-6fc8a28838cd}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_structure"
+            }
+         ],
+         "category" : "impacts_priority"
+      },
+      "BAE_impact_flesh_explosion" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{854b9fff-872b-4949-9d3d-6fc8a28838cd}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_structure"
+            }
+         ],
+         "category" : "impacts_generic"
+      },
+      "BAE_impact_unique_netherite_alert_low_explosion" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{854b9fff-872b-4949-9d3d-6fc8a28838cd}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_structure"
+            }
+         ],
+         "category" : "impacts_priority"
+      },
+      "BAE_impact_unique_netherite_bone_alert_low_explosion" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{854b9fff-872b-4949-9d3d-6fc8a28838cd}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_structure"
+            }
+         ],
+         "category" : "impacts_priority"
+      },
+      "BAE_impact_unique_netherite_alert_med_explosion" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{854b9fff-872b-4949-9d3d-6fc8a28838cd}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_structure"
+            }
+         ],
+         "category" : "impacts_priority"
+      },
+      "BAE_impact_magic_portal_alert_hi_explosion" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{854b9fff-872b-4949-9d3d-6fc8a28838cd}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_structure"
+            }
+         ],
+         "category" : "impacts_priority"
+      },
+      "BAE_impact_netherite_explosion" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{854b9fff-872b-4949-9d3d-6fc8a28838cd}",
+               "external_event_name" : "event:/structures/player/redstone_launcher/redstone_launcher_ll9_projectile_impact_structure"
+            }
+         ],
+         "category" : "impacts_generic"
+      },
+      "BAE_mus_stinger_ll9_buff_batch_increase" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{fea519b6-ec10-4ebf-a590-8193b91fe925}",
+               "external_event_name" : "event:/music/stingers/general/mus_stinger_campaign_general_pos_large"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_mus_stinger_ll9_buff_rsl_range" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{fea519b6-ec10-4ebf-a590-8193b91fe925}",
+               "external_event_name" : "event:/music/stingers/general/mus_stinger_campaign_general_pos_large"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_mus_stinger_ll9_buff_spawn_increase" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{fea519b6-ec10-4ebf-a590-8193b91fe925}",
+               "external_event_name" : "event:/music/stingers/general/mus_stinger_campaign_general_pos_large"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_mus_stinger_ll9_rsl_destroyed" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{c81abce5-b6d2-4e42-bb97-c34ecf62b47d}",
+               "external_event_name" : "event:/music/stingers/campaign/invasion/mus_campaign_invasion_start"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_mus_stinger_ll9_redstone_replenished" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{fea519b6-ec10-4ebf-a590-8193b91fe925}",
+               "external_event_name" : "event:/music/stingers/general/mus_stinger_campaign_general_pos_large"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_mus_stinger_ll9_boss_arrives" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{3a7dc48c-c22f-4ea5-bbc1-afc5da86c83a}",
+               "external_event_name" : "event:/music/stingers/campaign/nis_placeholder/mus_stinger_generic_boss"
+            }
+         ],
+         "category" : "music"
+      }
+   }
+}

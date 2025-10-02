@@ -1,0 +1,132 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:tower_piglin_thrower",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Military",
+      "type": "Piglin"
+    },
+    "components": {
+      "badger:buildable_requirement": {},
+      "badger:buildable_structure": {
+        "nbt_file": "tower_piglin_thrower",
+        "build_time": 20,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end"
+      },
+      "badger:telemetry_category": {
+        "category_name": "Piglin Structure"
+      },
+      "badger:generate_ruins": {
+        "max": 8,
+        "min": -1
+      },
+      "badger:health": {
+        "max_health": 200
+      },
+      "capped_spawner": {
+        "cap_type": "piglin_crates_launched_runts",
+        "individual_cap": 15,
+        "toggled_actions": [
+          "turret"
+        ]
+      },
+      "badger:ranged_target": {
+        "target_positions": [
+          [
+            0, 
+            15, 
+            0
+          ]
+        ]
+      },
+      "badger:targeting": {
+        "targeting_priorities": [
+          {
+            "name": "piglin_thrower_wave_turret",
+            "max_range": 500,
+            "include_tags": [
+              "NorthPiglins",
+              "WaveTarget"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly",
+            "actions": [
+              "turret"
+            ]
+          }
+        ]
+      },
+      "badger:target_actions": {
+        "actions": [
+          {
+            "name": "turret",
+            "trigger": "on_projectile_shoot",
+            "range": {
+              "min_range": 0,
+              "max_range": 400
+            },
+            "state_machine": {
+              "wind_up": 8.15,
+              "cooldown_time": 10,
+              "deactivates_on_cooldown": true
+            },
+            "shoot": {
+              "projectile": "badger:proj_piglin_barrel",
+              "position_offsets_from_center": [
+                [
+                  0,
+                  31,
+                  0
+                ]
+              ],
+              "collision": {
+                "include_tags": [
+                  "nothing"
+                ],
+                "exclude_tags": [],
+                "alliance_rule_filter": "any_team"
+              },
+              "damage": {
+                "damage_amount": 2.1,
+                "damage_types": [
+                  "neutral"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "badger:buildable_destruction": {
+        "particle_effect": "badger:fx_destruction_neather_medium"
+      },
+      "badger:loot": {
+        "table": "piglin_super_tower"
+      },
+      "badger:template": [
+        "badger:component_block_damage_default",
+        "badger:component_generate_ruins_default",
+        "badger:component_health_generation_default",
+        "badger:component_offline_construction_default",
+        "badger:template_tower_with_foundation",
+        "badger:template_structure_piglin"
+      ],
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "buffable-crows_nest",
+          "piglinStructure",
+          "pigThrowerTower",
+          "piglin",
+          "noHealthBar"
+        ]
+      }
+    }
+  }
+}

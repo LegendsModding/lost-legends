@@ -1,0 +1,110 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Hout	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths:
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_05.title=De smeltkroes	### Tiny/Title string: 0-30 characters. Title of the Lost Legend. Similar words for Crucible are Challenge, Test, Gauntlet, Trial.   {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.marketplaceDescription=Vecht je een weg door negen kamers vol overweldigend Piglin-gevaar om de Smeltkroeskampioen-heldenskin te verdienen.	###Long string: 60-250 characters. This is a description for the Lost Legend pack in the the marketplace. 
+lost_legend_05.objective=Vecht je een weg door negen kamers vol Piglins om het Grote Zwijn in het midden van de smeltkroes te bereiken voordat de tijd om is.	###Long string: 60-250 characters. This is the objective of the legend. Players must make their way through several areas and make it to the center to defeat the boss before time runs out.
+lost_legend_05.reward.title=Smeltkroeskampioen-heldenskin	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+
+lost_legend_05.timerAnnounceMins.title=Timerupdate	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.timerAnnounceMins=%1$d minuten resterend	###Tiny/Title string: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+lost_legend_05.timerAnnounceSecs.title=Timerupdate	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.timerAnnounceSecs=%1$d seconden resterend	###Tiny/Title string: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+
+lost_legend_05.objective.title=Vernietig de smeltkroes	###Tiny/Title string: 0-30 characters. Title that says to defeat the challenge or trial.
+lost_legend_05.objective.message=Vecht je een weg door negen kamers vol Piglins om het |+[key.item.greatHog]|Grote Zwijn in het midden van de smeltkroes te bereiken voordat de tijd om is.|[space]||+[key.item.piglinChamber]|Ga de eerste kamer binnen.|[space]||+[key.item.piglinRunt]|Versla Piglins die uit de putten spawnen.	###Long string: 60-250 characters. Gives instructions and the objective about what to do and that the player sword has been enhanced.
+
+lost_legend_05.spawnReminder=Bouw een spawner in het gebied zonder Nether-corruptie om meer vrienden te spawnen en je strijd voort te zetten.	###Long string: 60-250 characters. Reminder to build a spawner before moving into the next chamber.
+
+lost_legend_05.swordReminder.title=Een zwaard der legenden	###Tiny/Title string: 0-30 characters. Title that says the player sword is a powerful legendary sword.
+lost_legend_05.swordReminder=|+[key.item.toolbarOffense]|In deze legende kun je een extra krachtig zwaard gebruiken om je te helpen die nare Nether-indringers neer te sabelen.	###Long string: 60-250 characters. Reminder that the sword is more powerful in this lost legend. It deals more damage and has knockback.
+
+lost_legend_05.noSpawnsWarning.title=Spawn bondgenoten	###Tiny/Title string: 0-30 characters. Title that says to create more friends
+lost_legend_05.noSpawnsWarning=|+[key.item.warningIcon]|Je hebt geen vrienden gespawnd. Het is gevaarlijk om alleen te gaan.	###Moderate string: 40-60 characters. Warning message if a player moves to the next chamber without spawning units. 
+
+lost_legend_05.respawnResourcesReminder.title=De smeltkroes brandt...	###Tiny/Title string: 0-30 characters. Title for message window that appears when player dies.
+lost_legend_05.respawnResourcesReminder=Maar dat vuur maakt je alleen maar sterker. Gebruik deze grondstoffen om nieuwe krachten te verzamelen en door te vechten!	###Long string: 60-250 characters. A note for the player when they die that they get some resources to help out.
+
+lost_legend_05.instructions.title=Spawn je bondgenoten	###Tiny/Title string: 0-30 characters. Short title saying to spawn more friends.
+lost_legend_05.instructions.message=Gebruik prismarien|+[key.item.prismarine]|om spawners te bouwen in een gebied zonder Nether-corruptie (zoek naar de lichtpilaar).|[space]|Gebruik lapis|+[key.item.lapis]|om vrienden te spawnen.|[space]||+[key.item.warningIcon]|Elke spawner kan slechts een beperkt aantal vrienden spawnen. Bouw meer spawners om extra vrienden te op te roepen.	###Long string: 60-250 characters. Instructions on how to spawn more mobs and how to manipulate the spawners. Costs for mobs and spawners are also different from Campaign.
+
+lost_legend_05.trouble.title=Mocht je 'tegen een probleem aanlopen'...	###Tiny/Title string: 0-30 characters. Title that implies that if anything bad happens to the player, like if they die or fall into lava...
+lost_legend_05.trouble.message=Je zult dan respawnen met voldoende grondstoffen om je weer in het gevecht te krijgen.	###Moderate string: 40-60 characters. The players will receive resources after respawning.
+
+lost_legend_05.currentChamber.title=Kamer	###Tiny/Title string: 0-30 characters. Title for current chamber or area
+lost_legend_05.currentChamber.message=%1$s/9	###Tiny/Title string: 0-30 characters. This just shows a number fraction. No translation needed
+
+lost_legend_05.resourcesReceived.title=Kamerbeloning verdiend	###Tiny/Title string: 0-30 characters. Title for the resource reward earned by clearing a chamber
+lost_legend_05.resourcesReceived.message=|*[style.bold]|%1$s |+[key.item.lapis]||*[style]| en |*[style.bold]|%2$s |+[key.item.prismarine]||*[style]|	###Tiny/Title string: 0-30 characters. Shows two resource rewards, translation needed for the word "and"
+
+lost_legend_05.respawnResourcesReceived.title=Noodvoorraden	###Tiny/Title string: 0-30 characters. Title for resource window that shows up when a player respawns.
+lost_legend_05.respawnResourcesReceived.message=|*[style.bold]|%1$s |+[key.item.lapis]||*[style]|	###Tiny/Title string: 0-30 characters. Text for the resource given after a respawn. No translation needed, this is just an icon and a number.
+
+lost_legend_05.boss.title=Eindkamer	###Tiny/Title string: 0-30 characters. This is the last chamber/area
+lost_legend_05.boss.message=Versla het Grote Zwijn	###Tiny/Title string: 0-30 characters. Player being told to defeat the boss.
+
+lost_legend_05.victory.title=Smeltkroes veroverd	###Tiny/Title string: 0-30 characters. Short title for successfully defeating the lost legend
+lost_legend_05.victory.message=Gefeliciteerd! Je hebt goed gevochten vandaag, claim nu je beloning en draag hem met trots.	###Long string: 60-250 characters. Congratulatory note and reminder to collect their reward.
+
+lost_legend_05.defeat.title=Smeltkroescatastrofe	###Tiny/Title string: 0-30 characters. Failed to defeat the Lost Legend title
+lost_legend_05.defeat.message=Vandaag zegevierden de Piglins, maar legendes kunnen opnieuw worden verteld...	###Long string: 60-250 characters. Piglins won, but the player can try again.
+
+lost_legend_05.spawner.cavalryGolem.description=Gebruik het gebouw om ze te spawnen, elke mob vereist de volgende grondstofkosten:|[newline]||*[style.bold]|- 6 lapis|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|- 1 Vlam der Creatie|+[key.item.allegianceFlame]||*[style]|	### Songbook + Placement Preview string. Long string: 60-250 characters. Description text in the songbook and Placement Preview for this structure. A player built structure that is used to spawn grindstone golems, fast charging and disruptive melee mobs. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once. Placement Preview is the mode the player enters when trying to construct structures.
+lost_legend_05.spawner.creeper.description=Gebruik het gebouw om ze te spawnen, elke mob vereist de volgende grondstofkosten:|[newline]||*[style.bold]|- 10 lapis|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|- 1 Vlam der Creatie|+[key.item.allegianceFlame]||*[style]|	### Songbookstring. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn creepers, mobs from original minecraft that run up to enemies/structures and explode. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.skeleton.description=Gebruik het gebouw om ze te spawnen, elke mob vereist de volgende grondstofkosten:|[newline]||*[style.bold]|- 10 lapis|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|- 1 Vlam der Creatie|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn skeletons, mobs from original minecraft armed with a bow and arrow that excel at long range attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.stoneGolem.description=Gebruik het gebouw om ze te spawnen, elke mob vereist de volgende grondstofkosten:|[newline]||*[style.bold]|- 6 lapis|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|- 1 Vlam der Creatie|+[key.item.allegianceFlame]||*[style]|	### Songbookstring. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn cobblestone golems, melee mobs that are excellent at dealing damage to structures. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.supportGolem.description=Gebruik het gebouw om ze te spawnen, elke mob vereist de volgende grondstofkosten:|[newline]||*[style.bold]|- 6 lapis|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|- 1 Vlam der Creatie|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn mossy golems, support oriented mobs that heal your other units. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.woodGolem.description=Gebruik het gebouw om ze te spawnen, elke mob vereist de volgende grondstofkosten:|[newline]||*[style.bold]|- 6 lapis|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|- 1 Vlam der Creatie|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn plank golems, ranged mobs with short range but high rate of fire. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.zombie.description=Gebruik het gebouw om ze te spawnen, elke mob vereist de volgende grondstofkosten:|[newline]||*[style.bold]|- 10 lapis|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|- 1 Vlam der Creatie|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn zombies, melee mobs from original minecraft that are very resilient to most attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.vindicator.pvp.description=Gebruik de krijgershut om krijgers te spawnen. Elke krijger vereist:|[newline]||*[style.bold]|- 15 lapis|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|- 1 Vlam der Creatie|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn zombies, melee mobs from original minecraft that are very resilient to most attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.vindicator.pvp.tactical_description=Spawnt een krijger|+[key.item.vindicatorSpawner]|, een krachtige mob die uitblinkt in het verslaan van binnenvallende Piglins.	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn warriors, mobs that excel at destroying other mobs. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+
+
+###BIOME NAME OVERRIDES
+biome.nether_piglin_chamber_00=Voorkamer	###Tiny/Title string: 0-30 characters. Title for starting chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_01=Kamer één	###Tiny/Title string: 0-30 characters. Title for Chamber 1  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_02=Kamer twee	###Tiny/Title string: 0-30 characters. Title for Chamber 2  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_chamber_03=Kamer drie	###Tiny/Title string: 0-30 characters. Title for Chamber 3  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_04=Kamer vier	###Tiny/Title string: 0-30 characters. Title for Chamber 4  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_05=Kamer vijf	###Tiny/Title string: 0-30 characters. Title for Chamber 5  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_chamber_06=Kamer zes	###Tiny/Title string: 0-30 characters. Title for Chamber 6  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_07=Kamer zeven	###Tiny/Title string: 0-30 characters. Title for Chamber 7  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_08=Kamer acht	###Tiny/Title string: 0-30 characters. Title for Chamber 8  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_final_chamber=Baaskamer	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_final_chamber=Baaskamer	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_final_chamber=Baaskamer	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+
+###MAIN GAME STRING OVERRIDES
+resources.emerald.description=Lapis voedt de Vlammen van Creatie, waardoor je golems en mobs kunt spawnen. In dit verloren legende is lapis beperkt en kan alleen tussen kamers door worden uitgegeven.	### In-Game string. Journal Description String: Up to 400 characters. The description text of a unique resource that can be found in village chests or dropped from piglins. Lapis is required in order to spawn mobs at spawners, making it a pre-requisite for effective combat. This string appears as an entry in the journal.
+resources.xp_common.description=In deze verloren legende wordt prismarien gebruikt om spawners te bouwen die meer vrienden spawnen om je te helpen door de kamers te komen. Je kunt alleen spawners bouwen tussen de gevechten door en je kunt spawners vernietigen om andere te bouwen als dat nodig is.	### In-Game string. Journal String: Up to 400 characters. The description text of a unique resource that can be found from destroying piglin structures, in some chests and as a reward for destroying their bases. Prismarine is required to construct Well of Fate improvements, which grant the player and their army unique bonuses that increase their power. E.g. You can gather new resources, spawn more mobs, etc. This string appears in the Journal. 
+messages.spawner_cap_limit_reached=Deze spawner kan geen extra mobs ondersteunen.	###Moderate string: 40-60 characters. This is an error message that appears when a spawner cannot spawn additional mobs and the player is still trying to spawn more.
+
+tips.lost_legend_05.description=Om je beloning te verdienen moet je het Grote Zwijn in het midden van de smeltkroes verslaan voordat de tijd om is.	###Long string: 60-250 characters. Loading screen tip to defeat the boss before time runs out in order to earn a reward.

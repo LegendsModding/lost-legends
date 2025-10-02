@@ -1,0 +1,121 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:stairs_wood_panel",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:buildable_presentation": {
+        "icon": "",
+        "tooltip_title": "",
+        "tooltip_description": "",
+        "buildable_category": "",
+        "height_offset": 1
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "stairs_wood",
+        "build_time": 0.1,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end"
+      },
+      "badger:buildable_requirement": {
+        "recipe": [
+          {
+            "item": "wood",
+            "amount": 1
+          }
+        ],
+        "invalid_blocks": [
+          "block_prismarine_wof_stone_var01",
+          "block_prismarine_wof_stone_var02",
+          "block_prismarine_wof_stone_carved_var01",
+          "block_prismarine_wof_stone_var01_dark",          
+          "block_prismarine_wof_stone_var01_light",
+          "block_prismarine_wof_stone_carved_var02",
+          "block_prismarine_wof_stone_carved_var03",
+          "block_prismarine_wof_stone_carved_var04",
+          "block_prismarine_wof_stone_carved_var05",
+          "block_prismarine_wof_stone_carved_var06",
+          "block_prismarine_wof_stone_carved_var07",
+          "block_prismarine_wof_stone_carved_var08",
+          "block_prismarine_wof_stone_carved_var09",
+          "block_prismarine_wof_stone_carved_var10",
+          "block_prismarine_wof_stone_carved_var11",
+          "block_prismarine_wof_stone_cracked",          
+          "block_prismarine_wof_stone",          
+          "block_lava",
+          "flowing_lava",
+          "water",
+          "flowing_water"
+        ],
+        "invalid_block_tags": [
+          "water",
+          "lava",
+          "barrier",
+          "world_hazard",
+          "wof"
+        ]
+      },
+      "badger:culture": {
+        "base_culture_a": 2
+      },
+      "badger:action_tickets": {
+        "action_tickets": {
+          "cc": 4,
+          "sc": 0,
+          "rc": 4
+        }
+      },
+      "badger:tags": {
+        "tags": [
+          "buffable-mason",
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "structure",
+          "stairs",
+          "playerBridge",
+          "donotattack"
+        ]
+      },
+      "badger:buildable_snap_point": {},
+      "badger:offline_traits": {
+        "offline_disabled_components": [],
+        "construction_disabled_components": [
+          "badger:damage_receiver",
+          "badger:culture"
+        ]
+      },
+      "badger:interactable": {
+        "interactions": [
+          {
+            "name": "interaction_zone",
+            "range": 6,
+            "delay": 1,
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly",
+            "input_layout_override": "overlay_gameplay_interaction"
+          }
+        ]
+      },
+      "badger:deconstruction": {
+        "clear_siblings": true
+      },
+      "badger:village_influence": {
+        "amount": 10
+      },
+      "badger:template": [
+        "badger:template_stairs",
+        "badger:template_structure_player"
+      ],
+      "badger:zone_visualization": {
+        "group": "mason_and_carpenter"
+      }
+    }
+  }
+}

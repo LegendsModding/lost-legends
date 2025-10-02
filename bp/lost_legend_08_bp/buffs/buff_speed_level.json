@@ -1,0 +1,16 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:buff_speed_level",
+      "runtime_identifier": "badger:buff",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:buff": {},
+      "badger:modifier_movement_speed": {
+        "post_multiply": 1.1
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:gate_piglin_inner",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Military",
+      "type": "Piglin"
+    },
+    "components": {
+      "badger:health": {
+        "max_health": 50
+      },
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "pigGateInner",
+          "piglinStructure",
+          "piglin",
+          "piglin_wall_inner",
+          "generic_piglin_gate"
+        ]
+      },
+      "badger:template": [
+        "badger:gate_piglin",
+        "badger:template_structure_piglin"
+      ]
+    }
+  }
+}

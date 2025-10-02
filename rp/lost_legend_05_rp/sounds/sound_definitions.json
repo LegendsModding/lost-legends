@@ -1,0 +1,142 @@
+{
+   "format_version" : "1.14.0",
+   "sound_definitions" : {   
+      "BAE_cine_ll05_c01" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{a481991e-1a8b-4914-bccb-0fcf63814782}",
+               "external_event_name" : "event:/cinematics/ll05/cine_ll05_c01"
+            }
+         ],
+         "category" : "cinematic"
+      },
+      "BAE_cine_ll05_c01_end" : {
+         "actions" : [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_cine_ll05_c01_stop" : {
+         "actions" : [
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/cinematics/ll05/cine_ll05_c01",
+               "target" : "global"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_ll05_amb_liquid_lava" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{0fccafde-601a-4f64-affb-6037cd96ed5b}",
+               "external_event_name" : "event:/ambience/amb_liquid/amb_liquid_moat_lava"
+            }
+         ],
+         "category" : "ambience_liquid"
+      },  
+      "BAE_mob_spawn_ll05_creeper" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{33569039-63b7-48f3-9195-d2d453f7ab97}",
+               "external_event_name" : "event:/spawn/mob_spawn_ll5_creeper"
+            }
+         ],
+         "category" : "mob_generic_spawn"
+      }, 
+      "BAE_mob_spawn_ll05_golem_cavalry" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{ef72500a-5dac-4897-87ef-928b37cace88}",
+               "external_event_name" : "event:/spawn/mob_spawn_ll5_golem_cavalry"
+            }
+         ],
+         "category" : "mob_generic_spawn"
+      },  
+      "BAE_mob_spawn_ll05_golem_stone" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{71bab2af-01ab-473e-9811-c442631e59b4}",
+               "external_event_name" : "event:/spawn/mob_spawn_ll5_golem_stone"
+            }
+         ],
+         "category" : "mob_generic_spawn"
+      }, 
+      "BAE_mob_spawn_ll05_golem_support" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{0f5b279a-a803-40d7-9410-e73b4e886c3d}",
+               "external_event_name" : "event:/spawn/mob_spawn_ll5_golem_support"
+            }
+         ],
+         "category" : "mob_generic_spawn"
+      }, 
+      "BAE_mob_spawn_ll05_golem_wood" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{64e981ed-f47e-466d-be24-22fc969e3711}",
+               "external_event_name" : "event:/spawn/mob_spawn_ll5_golem_wood"
+            }
+         ],
+         "category" : "mob_generic_spawn"
+      }, 
+      "BAE_mob_spawn_ll05_illager_axe" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{9bed5c01-0d69-49c6-8560-e0447c1a3994}",
+               "external_event_name" : "event:/spawn/mob_spawn_ll5_illager_axe"
+            }
+         ],
+         "category" : "mob_generic_spawn"
+      },
+      "BAE_mob_spawn_ll05_skeleton" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{a67ccf55-f636-4fa7-8127-fcc2d3bf73cb}",
+               "external_event_name" : "event:/spawn/mob_spawn_ll5_skeleton"
+            }
+         ],
+         "category" : "mob_generic_spawn"
+      }, 
+      "BAE_mob_spawn_ll05_zombie" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{ab619539-d026-4a1a-b390-5209707c0300}",
+               "external_event_name" : "event:/spawn/mob_spawn_ll5_zombie"
+            }
+         ],
+         "category" : "mob_generic_spawn"
+      }, 
+      "BAE_piglin_structure_ll05_invulnerable_lp" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{977d4536-62c1-4025-9610-e1edf7edcca7}",
+               "external_event_name" : "event:/tu0/structures/piglin/piglin_structure_ll5_invulnerable_lp"
+            }
+         ],
+         "category" : "piglin_ll5_invuln"
+      }      
+   }
+}

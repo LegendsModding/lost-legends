@@ -1,0 +1,15 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:ll07_piglin_defend_large",
+            "is_summonable": true
+        },
+        "components": {
+            "badger:village": {
+                "name": "Piglin Defend Player Spawn"
+            },
+            "badger:template": "badger:piglin_defend"
+        }
+    }
+}

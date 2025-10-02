@@ -1,0 +1,184 @@
+{
+  "badger:loot_table": {
+    "badger:template": {
+      "parent": "badger:loot_table",
+      "game_mode": "campaign"
+    },
+    "definitions": [
+      {
+        "id": "act1_piglins",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 25.0,
+              "min": 1,
+              "max": 1
+            },
+            { //Don't drop any piglin keys in act 1, since there are no chests there and it would just be noise/confusing
+              "resource_type": "piglin_key",
+              "percent_chance": 0,
+              "min": 0,
+              "max": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "common_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 1,
+              "max": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "uncommon_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 10,
+              "max": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "piglin_super_tower",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 20,
+              "max": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "piglin_gate",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 10,
+              "max": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "rare_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 20,
+              "max": 30
+            }
+          ]
+        }
+      },
+      {
+        "id": "roaming_common_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 1,
+              "max": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "roaming_uncommon_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 5,
+              "max": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "roaming_rare_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 10,
+              "max": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "outpost_common_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 1,
+              "max": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "outpost_uncommon_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 5,
+              "max": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "outpost_rare_piglin_loot",
+        "table": {
+          "drop_force": 7.5,
+          "loot": [
+            {
+              "resource_type": "emerald",
+              "percent_chance": 100.0,
+              "min": 10,
+              "max": 15
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

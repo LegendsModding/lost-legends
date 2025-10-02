@@ -1,0 +1,82 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Kayu	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_04.title=Musim Berburu	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+hbui.lobby.lost_legend_04.title=Musim Berburu	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_04.marketplaceDescription=Hewan Buas sedang berkeliaran di luar, mengamuk di seluruh Overworld, dan memburu desa untuk olahraga. Bisakah kamu memburu pemburu sebelum terlambat? Kemenangan akan memberimu skin Pahlawan Musim Berburu.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_04.objective=Dalam legenda ini, kamu harus menghentikan Hewan Buas yang mengamuk dan akan menghancurkan semua 5 desa. Setelah hancur, air mancur tidak dapat diperbaiki, jadi pertahankan semampu kamu. Semoga berhasil.	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_04.description=Hewan Buas sedang berkeliaran, mengamuk di seluruh Overworld, dan memburu desa untuk bersenang-senang. Bisakah kamu memburu pemburu ini sebelum terlambat? Kemenangan akan memberimu skin Pahlawan Pengejar Piglin. 	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_04.reward.title=Pahlawan Pengejar Piglin	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+
+
+lost_legend_04.introMessage.title=Perburuan sedang berlangsung	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.introMessage=|[space]|Dalam legenda ini, kamu harus menghentikan Hewan yang mengamuk dan akan menghancurkan semua 5 desa. |[space]|Setelah dihancurkan, air mancur tidak dapat diperbaiki, jadi pertahankan semampu kamu. |[space]|Semoga sukses.	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+
+lost_legend_04.monsterSighted.title=Hewan buas terlihat	###Tiny/Title String: 0-30 characters. Title of the message when the action starts. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.monsterSighted=Hewan Buas telah terlihat di dekat desa ini. Dapatkan keunggulan dengan mengatur pertahanan.	###Long string: 60-250 characters. Message telling the player that the action has started. The Beast is a large Piglin that can destroy villages.
+
+lost_legend_04.villageDestroyed.title=Sebuah desa kalah	###Tiny/Title String: 0-30 characters. Title of the message for when one of the villages is destroyed. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.villageDestroyed=Hanya %1$d tersisa.	###Long string: 60-250 characters. Message for when one of the villages is destroyed. %1$d represents where the player will see the number of villages remaining.
+
+lost_legend_04.objective.4_remaining_villages.title=Perburuan berlanjut	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.4_remaining_villages=|[space]|Hentikan Hewan Buas yang akan menghancurkan 4 desa yang tersisa. |[space]|Lakukan perjalanan cepat ke desa target berikutnya untuk membangun pertahanan.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.3_remaining_villages.title=Perburuan berlanjut	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.3_remaining_villages=|[space]|Hentikan Hewan Buas agar tidak menghancurkan 3 desa yang tersisa.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.2_remaining_villages.title=Perburuan berlanjut	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.2_remaining_villages=|[space]|Hentikan Hewan Buas yang akan menghancurkan 2 desa yang tersisa. |[space]| Kamu dapat meminta bantuan Yang Pertama dan menara kekuatan jika kamu menjelajahi Overworld.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.1_remaining_villages.title=Perburuan berlanjut	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.1_remaining_villages=|[space]|Hentikan Hewan Buas agar tidak menghancurkan desa terakhir. |[space]|Penduduk desa mengandalkanmu!	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+
+
+lost_legend_04.poi_tower_01_title=Menara letusan terbuka	###Tiny/Title String: 0-30 characters. Title announcement for collecting Blast Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_01_resource=Menembakkan proyektil yang mendorong mundur musuh yang kena. Hilang secara permanen jika dihancurkan.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.poi_tower_02_title=Menara embun beku terbuka	###Tiny/Title String: 0-30 characters. Title announcement for collecting Frost Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_02_resource=Menembakkan kubus es yang memperlambat musuh dari waktu ke waktu. Hilang secara permanen jika dihancurkan.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.poi_tower_04_title=Menara kejut terbuka	###Tiny/Title String: 0-30 characters. Title announcement for collecting Stun Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_04_resource=Memancarkan serangan sonik yang akan mengejutkan musuh mana pun dalam jangkauan. Hilang secara permanen jika dihancurkan.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.victory.title=Menang	###Tiny/Title String: 0-30 characters. Title of the victory message.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.victory=Musim berburu sudah berakhir. Hewan Buas telah dihancurkan. Selamat atas hadiah yang pantas kamu terima.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_04.failure.title=Hewan buas telah melarikan diri	###Tiny/Title String: 0-30 characters. Title of the failure message. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.failure=Semua desa dihancurkan dan Hewan Buas telah melarikan diri kembali ke Nether, tetapi legenda dapat diceritakan kembali. Coba lagi!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+lost_legend_04.chest.collect.title=Hadiah peti	###Tiny/Title String: 0-30 characters. Title of the message showing the resources earned after opening a village chest. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.chest.collect=|[newline]|Kamu menemukan |*[style.bold]|%1$d lapis|+[key.item.lapis]||*[style]| di peti.	###Tiny/Title String: 0-30 characters. Message showing the resources earned after opening a village chest.
+
+lost_legend_04.wmap.default=Desa ini aman untuk saat ini, tetapi Hewan Buas akan segera mengarahkan pandangan mereka padanya. Bangun pertahanan selagi masih ada waktu.	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that is peaceful and currently neither under attack or destroyed by "The Beast" boss. This appears as a status update to the regular base tooltip.
+lost_legend_04.wmap.under_attack=Hewan Buas menyerang desa ini. Mereka membutuhkan bantuanmu!	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that is currently being attacked by "The Beast" boss.
+lost_legend_04.wmap.destroyed=Hewan Buas telah menghancurkan desa ini.	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that has been destroyed by "The Beast" boss.
+
+
+tips.lost_legend_04.description=Kalahkan Hewan Buas sebelum dia menghancurkan semua desa untuk mendapatkan hadiahmu.	### Description as seen from the loading screen. Long string: 60-250 characters

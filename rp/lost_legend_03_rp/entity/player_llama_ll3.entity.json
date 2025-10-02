@@ -1,0 +1,209 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "components": {
+      "badger:face_animation": {
+        "anim_columns": 2,
+        "anim_rows": 1,
+        "blink_frame": 1,
+        "default_frame": 0
+      },
+      "badger:interpolation": {
+        "orientation_interpolation_steps": 1,
+        "position_interpolation_steps": 2.25,
+        "position_interpolation_steps_y_down": 1.25
+      },
+      "badger:keep_alive_timer": {
+        "time": 3
+      },
+      "badger:presentation_event": {
+        "intense_knockback": {
+          "audio": "BAE_player_llama_dx_knockback_intense"
+        },
+        "normal_knockback": {
+          "audio": "BAE_player_llama_dx_knockback_normal"
+        },
+        "on_advanced_direct_charge_all": {
+          "rumble": {
+            "duration": 0.5,
+            "override": false,
+            "priority": 3,
+            "strength": 25
+          }
+        },
+        "on_advanced_direct_charge_single": {
+          "rumble": {
+            "duration": 0.25,
+            "override": false,
+            "priority": 3,
+            "strength": 15
+          }
+        },
+        "on_advanced_direct_force_all": {
+          "rumble": {
+            "duration": 0.5,
+            "override": false,
+            "priority": 3,
+            "strength": 25
+          }
+        },
+        "on_advanced_direct_force_single": {
+          "rumble": {
+            "duration": 0.25,
+            "override": false,
+            "priority": 3,
+            "strength": 15
+          }
+        },
+        "on_building_stairs_wood": {
+          "audio": "BAE_UI_sb_build_utility_stairs_wood"
+        },
+        "on_building_terraform_gather_surface_wood": {
+          "audio": "BAE_UI_sb_build_resourcing_terraform_gather_surface_wood"
+        },
+        "on_direct": {
+          "rumble": {
+            "duration": 0.25,
+            "override": false,
+            "priority": 3,
+            "strength": 20
+          }
+        },
+        "on_interaction_cancel_badger:mob_alliance_mob_cage_bsharp": {
+          "audio": "BAE_player_llama_dx_scream_long_cancel"
+        },
+        "on_interaction_complete_badger:mob_alliance_mob_cage_bsharp": {
+          "audio": "BAE_player_llama_dx_scream_long_interrupt"
+        },
+        "on_interaction_interrupt_badger:mob_alliance_mob_cage_bsharp": {
+          "audio": "BAE_player_llama_dx_scream_long_interrupt"
+        },
+        "on_interaction_start_badger:mob_alliance_mob_cage_bsharp": {
+          "audio": "BAE_player_llama_dx_scream_long"
+        },
+        "on_liquid_deep_enter": {
+          "audio": "BAE_mount_generic_swim_liquid"
+        },
+        "on_liquid_deep_exit": {
+          "audio": "BAE_mount_generic_swim_liquid_stop"
+        },
+        "on_lure": {
+          "rumble": {
+            "duration": 0.25,
+            "override": false,
+            "priority": 3,
+            "strength": 15
+          },
+          "spawn_entity": {
+            "entities":  [
+              {
+                "entity": "badger:mob_lure_instant_visual",
+                "should_parent_transform": true
+              }
+            ]
+          }
+        },
+        "on_throwable_landed": {
+          "audio": "BAE_player_llama_knockback_land"
+        },
+        "sfx_llama_death": {
+          "audio": "BAE_player_llama_death"
+        },
+        "sprint_start": {
+          "audio": "BAE_player_llama_sprint_start"
+        },
+        "sprint_stop": {
+          "audio": "BAE_player_llama_sprint_stop"
+        }
+      },
+      "badger:rendering": {
+        "definition": "badger:player_llama_ll3",
+        "limit": 64
+      },
+      "badger:template": ["badger:template_animal","badger:template_status_effects","badger:template_status_effects_mount"]
+    },
+    "description": {
+      "animations": {
+        "actions": "controller.animation.player_llama_ll3.actions",
+        "attack_a": "animation.player_llama_ll3.attack_a",
+        "audio": "controller.animation.player_llama_ll3.audio",
+        "death_a": "animation.player_llama_ll3.death_a",
+        "default": "controller.animation.player_llama_ll3.default",
+        "hit_reaction": "controller.animation.player_llama_ll3.hit_reaction",
+        "hitreact_a": "animation.player_llama_ll3.hitreact_a",
+        "idle_a": "animation.player_llama_ll3.idle_a",
+        "idles": "controller.animation.player_llama_ll3.idles",
+        "jump_down": "animation.player_llama_ll3.jump_down",
+        "jump_end": "animation.player_llama_ll3.jump_end",
+        "jump_enter": "animation.player_llama_ll3.jump_enter",
+        "jump_up": "animation.player_llama_ll3.jump_up",
+        "knockback_a": "animation.player_llama_ll3.knockback_a",
+        "locomotion": "controller.animation.player_llama_ll3.locomotion",
+        "lute_end_a": "animation.player_llama_ll3.lute_end_a",
+        "lute_loop_a": "animation.player_llama_ll3.lute_loop_a",
+        "lute_lure_direct_a": "animation.player_llama_ll3.lute_lure_direct_a",
+        "lute_lure_direct_cine": "animation.player_llama_ll3.lute_lure_direct_cine",
+        "lute_start_a": "animation.player_llama_ll3.lute_start_a",
+        "sprint_a": "animation.player_llama_ll3.sprint_a",
+        "stop_a": "animation.player_llama_ll3.stop_a",
+        "swim_a": "animation.player_llama_ll3.swim_a",
+        "swim_idle_a": "animation.player_llama_ll3.swim_idle_a",
+        "up_a": "animation.player_llama_ll3.up_a",
+        "victory_a": "animation.player_llama_ll3.victory_a",
+        "walk_a": "animation.player_llama_ll3.walk_a"
+      },
+      "enable_attachables": false,
+      "face_poses": ["Neutral","Neutral Blink"],
+      "geometry": {
+        "default": "geometry.player_llama_ll3"
+      },
+      "identifier": "badger:player_llama_ll3",
+      "materials": {
+        "default": "entity_model",
+        "mat_animal_llama": "mat_animal_llama",
+        "mat_animal_llama_face": "mat_animal_llama_face",
+        "mat_fx_frozen_128": "mat_fx_frozen_128",
+        "mat_fx_frozen_129": "mat_fx_frozen_129",
+        "mat_player_llama_ll3": "mat_player_llama_ll3",
+        "mat_player_llama_ll3_face": "mat_player_llama_ll3_face"
+      },
+      "render_controllers": ["controller.render.player_llama_ll3"],
+      "scripts": {
+        "animate":  [
+          {
+            "default": "1"
+          },
+          {
+            "actions": "1"
+          },
+          {
+            "hit_reaction": "1"
+          }
+        ],
+        "initialize": ["variable.second_skin_vis = 0;","variable.skin_mat = 0;","variable.cheeks_geo_vis = 0;"]
+      },
+      "sound_effects": {
+        "attack_a_spit": "BAE_player_llama_attack_a_spit",
+        "attack_a_windup": "BAE_player_llama_attack_a_windup",
+        "cheer": "BAE_player_llama_cheer",
+        "death": "BAE_player_llama_death",
+        "dx_cheer": "BAE_player_llama_dx_cheer",
+        "dx_lured": "BAE_player_llama_dx_lured",
+        "dx_scream": "BAE_player_llama_dx_scream",
+        "dx_scream_long": "BAE_player_llama_dx_scream_long",
+        "dx_scream_long_interrupt": "BAE_player_llama_dx_scream_long_interrupt",
+        "hurt": "BAE_player_llama_hurt",
+        "idle": "BAE_player_llama_idle",
+        "jump": "BAE_player_llama_jump",
+        "jump_land": "BAE_player_llama_jump_land",
+        "sprint_start": "BAE_player_llama_sprint_start",
+        "sprint_stop": "BAE_player_llama_sprint_stop",
+        "step": "BAE_player_llama_step",
+        "step_sprint": "BAE_player_llama_step_sprint",
+        "stop": "BAE_player_llama_stop",
+        "stun": "BAE_player_llama_stun",
+        "swim": "BAE_player_llama_swim_oneshot"
+      }
+    }
+  }
+}

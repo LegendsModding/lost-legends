@@ -1,0 +1,13 @@
+{
+  "format_version": "1.13.0",
+  "code:place_aggregated": {
+    "description": {
+      "identifier": "badger:feature_forest_trees_autumn_aggregate_ll07"
+    },
+    "early_out": "first_failure",
+    "features": [
+      "badger:feature_forest_trees_autumn_weighted_ll07",
+      "badger:feature_forest_trees_autumn_leaves_scatter"
+    ]
+  }
+}

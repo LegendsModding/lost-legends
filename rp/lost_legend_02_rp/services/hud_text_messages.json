@@ -1,0 +1,406 @@
+   /* Priority values (see TextPacket::DisplayPriority in C++)
+        -3 = CHAT (ie. message log -- middle left)
+        -2 = HIDDEN
+        0 = low (top left)
+        1 = medium (top left)
+        2 = high (center screen)
+        3 = compass (ie. biome names - used only in C++)
+        4 = tutorial (bottom right)
+        5 = error (center screen)
+        6 = onboarding (middle right)
+        7 = songbook (attached to songbook icon top left)
+        8 = map (attached to map icon top left)
+  */
+{
+    "badger:hud_text_messages": {
+        "badger:template": {
+            "parent": "badger:hud_text_messages",
+            "game_mode": "lost_legend_02"
+        },
+        "messages": {
+            "timer_announcement_attempt_boss": {
+                "message": "lost_legend_02.timerAnnounceAttemptBoss",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.timerAnnounceAttemptBoss.title",
+                "icon_path": "messages/notif_piglin_boss_unbreakables.gif",  
+                "audio_event": "BAE_mus_stinger_ll2_time_popup"
+            },
+            "timer_announcement_minutes": {
+                "message": "lost_legend_02.timerAnnounceMins",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.timerAnnounceMins.title",
+                "icon_path": "messages/notif_piglin_boss_unbreakables.gif",  
+                "audio_event": "BAE_mus_stinger_ll2_time_popup"   
+            },
+            "timer_announcement_minutes_low": {
+                "message": "lost_legend_02.timerAnnounceMins",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.timerAnnounceMins.title",
+                "is_alert": true,
+                "icon_path": "messages/notif_piglin_boss_unbreakables.gif",  
+                "audio_event": "BAE_mus_stinger_ll2_time_popup"   
+            },
+            "timer_announcement_seconds": {
+                "message": "lost_legend_02.timerAnnounceSecs",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.timerAnnounceSecs.title",
+                "is_alert": true,
+                "icon_path": "messages/notif_piglin_boss_unbreakables.gif",  
+                "audio_event": "BAE_mus_stinger_ll2_time_popup"   
+            },
+            "timer_announcement_start": {
+                "message": "lost_legend_02.timerAnnounceStart",
+                "priority": -2,
+                "display_time": 10,
+                "icon_path": "messages/notif_piglin_boss_unbreakables.gif"   
+            },
+            "timer_announcement_end": {
+                "message": "lost_legend_02.timerAnnounceEnd",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.timerAnnounceEnd.title",
+                "is_alert": true,
+                "icon_path": "messages/notif_legends_fail.gif"   
+            },
+            "lost_legend_02_intro": {
+                "message": "lost_legend_02.startAnnounce",
+                "priority": 6,
+                "display_time": 15,
+                "title": "lost_legend_02.startAnnounce.title"
+            },
+            "lost_legend_02_victory": {
+                "message": "lost_legend_02.victory",
+                "priority": 2,
+                "display_time": 10,
+                "persist": true,
+                "title": "lost_legend_02.victory.title",
+                "is_celebratory": true,
+                "icon_path": "messages/notif_legends_success.gif",  
+                "audio_event": "BAE_mus_stinger_ll2_win_banner" 
+            },
+            "lost_legend_02_chest_open": {
+                "message": "lost_legend_02.village.chest.collect",
+                "priority": 6,
+                "title": "lost_legend_02.village.chest.collect.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_creeper": {
+                "message": "lost_legend_02.creeper.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.creeper.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_zombie": {
+                "message": "lost_legend_02.zombie.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.zombie.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_skeleton": {
+                "message": "lost_legend_02.skeleton.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.skeleton.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_support": {
+                "message": "lost_legend_02.mossy.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.mossy.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_cavalry": {
+                "message": "lost_legend_02.grindstone.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.grindstone.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_brick": {
+                "message": "lost_legend_02.foBrick.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.foBrick.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_oak": {
+                "message": "lost_legend_02.foOak.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.foOak.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_diorite": {
+                "message": "lost_legend_02.foDiorite.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.foDiorite.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_02_cage_open_stone": {
+                "message": "lost_legend_02.foStone.cage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_02.foStone.cage.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true
+            },
+            "resource_discovered": {
+                "message": "messages.resource_discovered.description",
+                "title": "messages.resource_discovered.title",
+                "priority": 2,
+                "display_time": 5.0,
+                "audio_event": "BAE_ui_hud_biggest_banner_pos"
+            },
+            "unlock_recipe": {
+                "message": "messages.recipe_unlocked.description",
+                "icon_path": "messages/notif_songbook.png",
+                "priority": -2,
+                "display_time": 0.0
+            },
+            "piglin_attack_portal_destroyed": {
+                "message": "faction.piglin_attack_faction.messages.portalDestroyed",
+                "priority": 0,
+                "display_time": 0,
+                "audio_event": "BAE_ui_hud_small_banner_pos"
+            },            
+            "boss_base_proximity": {
+                "message": "lost_legend_02.bossBase",
+                "priority": 6,
+                "display_time": 5.0,
+                "title": "lost_legend_02.bossBase.title",
+                "icon_path": "messages/notif_piglin_alert_01.gif",
+                "audio_event": "BAE_ui_hud_tutorial_nudge"
+            },
+            "invasion_small_base_destroyed_attack": {
+                "message": "invasion.notif.small_base_destroyed.attack",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_small_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_horderunners.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_small_base_destroyed_defend": {
+                "message": "invasion.notif.small_base_destroyed.defend",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_small_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_unbreakables.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_small_base_destroyed_obstacle": {
+                "message": "invasion.notif.small_base_destroyed.obstacle",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_small_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_rotters.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_medium_base_destroyed_attack": {
+                "message": "invasion.notif.medium_base_destroyed.attack",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_medium_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_horderunners.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_medium_base_destroyed_defend": {
+                "message": "invasion.notif.medium_base_destroyed.defend",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_medium_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_unbreakables.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_medium_base_destroyed_obstacle": {
+                "message": "invasion.notif.medium_base_destroyed.obstacle",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_medium_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_rotters.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_large_base_destroyed_attack": {
+                "message": "invasion.notif.large_base_destroyed.attack",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_large_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_horderunners.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_large_base_destroyed_defend": {
+                "message": "invasion.notif.large_base_destroyed.defend",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_large_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_unbreakables.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_large_base_destroyed_obstacle": {
+                "message": "invasion.notif.large_base_destroyed.obstacle",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_large_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_rotters.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_boss_base_destroyed_attack": {
+                "message": "invasion.notif.boss_base_destroyed.attack",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_boss_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_horderunners.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_boss_base_destroyed_defend": {
+                "message": "invasion.notif.boss_base_destroyed.defend",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_boss_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_unbreakables.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            "invasion_boss_base_destroyed_obstacle": {
+                "message": "invasion.notif.boss_base_destroyed.obstacle",
+                "priority": 2,
+                "display_time": 0,
+                "title": "invasion.notif_boss_base_destroyed.title",
+                "icon_path": "messages/notif_piglin_boss_rotters.png",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg",
+                "is_celebratory": true
+            },
+            //rewards
+            "reward_creeper": {
+                "message": "lost_legend_02.creeper",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.creeper.title",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            },
+            "reward_zombie": {
+                "message": "lost_legend_02.zombie",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.zombie.title",
+                "icon_path": "messages/notif_mob_zombie.gif",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            },
+            "reward_skeleton": {
+                "message": "lost_legend_02.skeleton",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.skeleton.title",
+                "icon_path": "messages/notif_mob_skeleton.gif",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            },
+            "reward_support": {
+                "message": "lost_legend_02.mossy",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.mossy.title",
+                "icon_path": "mob_categories/support.png",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            },
+            "reward_cavalry": {
+                "message": "lost_legend_02.grindstone",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.grindstone.title",
+                "icon_path": "mob_categories/cavalry_golem.png",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            },
+            "reward_shield": {
+                "message": "lost_legend_02.foBrick",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.foBrick.title",
+                "icon_path": "messages/notif_poi_golem_01_unlock.gif",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            },
+            "reward_sniper": {
+                "message": "lost_legend_02.foOak",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.foOak.title",
+                "icon_path": "messages/notif_poi_golem_03_unlock.gif",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            },
+            "reward_carrier": {
+                "message": "lost_legend_02.foDiorite",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.foDiorite.title",
+                "icon_path": "messages/notif_poi_golem_04_unlock.gif",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            },
+            "reward_fallen_warrior": {
+                "message": "lost_legend_02.foStone",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_02.foStone.title",
+                "icon_path": "messages/notif_poi_golem_02_unlock.gif",
+                "audio_event": "BAE_ui_hud_small_banner_pos",
+                "is_celebratory": true
+            }
+        },
+        "hud_event_sequences": {
+            // id: If notification, must match message name from above data,
+            // type: 0 = notification, 1 = animation, 2 = subtitle
+            // duration: Time in seconds to display notif or play animation
+            // If no duration provided for notification, display_time from message data will be used
+            "resource_first_discovered": [
+                {
+                    "id": "resource_discovered",
+                    "type": 0,
+                    "duration": 0.1
+                },
+                {
+                    "id": "resource_reveal",
+                    "type": 1,
+                    "duration": 0.1
+                },
+                {
+                    "id": "unlock_recipe",
+                    "type": 0,
+                    "duration": 0.1
+                }
+            ]
+        }
+    }
+}

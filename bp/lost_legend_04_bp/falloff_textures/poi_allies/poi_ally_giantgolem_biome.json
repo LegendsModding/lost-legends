@@ -1,0 +1,24 @@
+{
+  "id": "poi_ally_giantgolem_home_biome",
+  "textures": [
+    {
+      "texture": "poi_allies/heightmap_poi_ally_giantgolem_home",
+      "channels": {
+        "r": "blend",
+        "g": "terrain_height",
+        "b": "biome"
+      }
+    }
+  ],
+  "additional_data" : {
+    "height_range" : [0,1]
+  },  
+  "biome_map": [
+    {
+      "biome": "burnt_grass",
+      "value": 255
+    }
+  ]
+}
+
+  

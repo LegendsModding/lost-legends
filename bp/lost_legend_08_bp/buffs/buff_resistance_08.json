@@ -1,0 +1,29 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+      "description": {
+        "identifier": "badger:buff_resistance_08",
+        "runtime_identifier": "badger:buff",
+        "is_summonable": true
+      },
+      "components": {
+        "badger:buff": {
+        },
+        "badger:modifier_resistance": {
+            "resistances": {
+              "melee": 0.6,
+              "ranged": 0.6,
+              "explosion": 0.6,
+              "piercing": 0.6,
+              "cavalry": 0.6,
+              "fire": 0.6,
+              "spore": 0.6,
+              "crush": 0.6,
+              "fall_damage": 0.6,
+              "player": 0.6,
+              "neutral": 0.6
+            }
+          }
+      }
+    }
+  }

@@ -1,0 +1,82 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Træ	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_04.title=Jagtsæsonen	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+hbui.lobby.lost_legend_04.title=Jagtsæsonen	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_04.marketplaceDescription=Bæstet er på fri fod og hærger hele Oververdenen og jager landsbyer for sjov. Kan du jage jægeren, før det er for sent? Hvis du sejrer, får du jagtsæsonhelte-skinnet.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_04.objective=I denne legende skal du stoppe det hærgende bæst fra at ødelægge alle 5 landsbyer. Når de først er ødelagt, kan springvandene ikke repareres, så forsvar dem bedst muligt. Held og lykke.	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_04.description=Bæstet er på fri fod og hærger hele Oververdenen og jager landsbyer for sjov. Kan du jage jægeren, før det er for sent? Hvis du sejrer, får du piglinforfølger-helte-skinnet. 	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_04.reward.title=Piglinforfølger-helt	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+
+
+lost_legend_04.introMessage.title=Jagten er i gang	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.introMessage=|[space]|I denne legende skal du stoppe det hærgende bæst fra at ødelægge alle 5 landsbyer. |[space]|Når de først er ødelagt, kan springvandene ikke repareres, så forsvar dem bedst muligt. |[space]|Held og lykke.	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+
+lost_legend_04.monsterSighted.title=Bæst spottet	###Tiny/Title String: 0-30 characters. Title of the message when the action starts. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.monsterSighted=Bæstet er blevet set i nærheden af denne landsby. Få overtaget ved at etablere forsvar.	###Long string: 60-250 characters. Message telling the player that the action has started. The Beast is a large Piglin that can destroy villages.
+
+lost_legend_04.villageDestroyed.title=En landsby er gået tabt	###Tiny/Title String: 0-30 characters. Title of the message for when one of the villages is destroyed. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.villageDestroyed=Kun %1$d tilbage.	###Long string: 60-250 characters. Message for when one of the villages is destroyed. %1$d represents where the player will see the number of villages remaining.
+
+lost_legend_04.objective.4_remaining_villages.title=Jagten fortsætter	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.4_remaining_villages=|[space]|Stop bæstet fra at ødelægge de 4 resterende landsbyer. |[space]|Lynrejs til den landsby, der er bæstets næste mål, for at bygge forsvar.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.3_remaining_villages.title=Jagten fortsætter	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.3_remaining_villages=|[space]|Stop bæstet fra at ødelægge de 3 resterende landsbyer.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.2_remaining_villages.title=Jagten fortsætter	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.2_remaining_villages=|[space]|Stop bæstet fra at ødelægge de 2 resterende landsbyer. |[space]|Du kan få hjælp fra Førster og krafttårne, hvis du udforsker Oververdenen.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.1_remaining_villages.title=Jagten fortsætter	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.1_remaining_villages=|[space]|Stop bæstet fra at ødelægge den sidste landsby. |[space]|Landsbyboerne regner med dig!	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+
+
+lost_legend_04.poi_tower_01_title=Kanontårn oplåst	###Tiny/Title String: 0-30 characters. Title announcement for collecting Blast Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_01_resource=Affyrer projektiler, der slår fjender tilbage, når de rammer. Mistet permanent, hvis de ødelægges.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.poi_tower_02_title=Frosttårn oplåst	###Tiny/Title String: 0-30 characters. Title announcement for collecting Frost Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_02_resource=Affyrer frostterninger, der bremser fjender over tid. Mistes permanent, hvis det ødelægges.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.poi_tower_04_title=Choktårn oplåst	###Tiny/Title String: 0-30 characters. Title announcement for collecting Stun Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_04_resource=Udsender et sonisk angreb, der lammer enhver fjende inden for rækkevidde. Mistet permanent, hvis det ødelægges.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.victory.title=Sejr	###Tiny/Title String: 0-30 characters. Title of the victory message.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.victory=Jagtsæsonen er forbi. Bæstet er blevet tilintetgjort. Tillykke med en velfortjent belønning.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_04.failure.title=Bæstet er undsluppet	###Tiny/Title String: 0-30 characters. Title of the failure message. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.failure=Alle landsbyer blev ødelagt, og bæstet er flygtet tilbage til Nether, men legender kan genfortælles. Prøv igen!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+lost_legend_04.chest.collect.title=Kistebelønning	###Tiny/Title String: 0-30 characters. Title of the message showing the resources earned after opening a village chest. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.chest.collect=|[newline]|Du fandt |*[style.bold]|%1$d lapis|+[key.item.lapis]||*[style]| i kisten.	###Tiny/Title String: 0-30 characters. Message showing the resources earned after opening a village chest.
+
+lost_legend_04.wmap.default=Denne landsby er sikker indtil videre, men bæstet retter snart blikket mod den. Byg forsvar, mens der stadig er tid.	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that is peaceful and currently neither under attack or destroyed by "The Beast" boss. This appears as a status update to the regular base tooltip.
+lost_legend_04.wmap.under_attack=Bæstet angriber denne landsby. De har brug for din hjælp!	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that is currently being attacked by "The Beast" boss.
+lost_legend_04.wmap.destroyed=Bæstet har ødelagt denne landsby.	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that has been destroyed by "The Beast" boss.
+
+
+tips.lost_legend_04.description=Besejr bæstet, før det ødelægger alle landsbyerne, for at få din belønning.	### Description as seen from the loading screen. Long string: 60-250 characters

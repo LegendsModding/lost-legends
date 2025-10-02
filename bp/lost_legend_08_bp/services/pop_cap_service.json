@@ -1,0 +1,29 @@
+{
+  "badger:pop_cap_service": {
+    "badger:template": {
+      "parent": "badger:pop_cap_service",
+      "game_mode": "lost_legend_00_RENAME_ME_TO_MATCH_YOUR_GAME_MODE"
+    },
+    "configurations": [
+      {
+        "teams": [
+          "team_one",
+          "team_two"
+        ],
+        "pop_cap": 100
+      },
+      {
+        "teams": [
+          "piglin_team"
+        ],
+        "pop_cap": 400
+      },
+      {
+        "teams": [
+          "wild_team"
+        ],
+        "pop_cap": 150
+      }
+    ]
+  }
+}

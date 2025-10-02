@@ -1,0 +1,62 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:piglin_obstacle_outpost",
+            "is_summonable": true
+        },
+        "components": {
+            "badger:background_loading": {
+                "priority": 1
+            },
+            "badger:claimed_area_excluded" : {},
+            "badger:waypoint_marker_visibility": {
+                "waypoint_min_range": 20,
+                "waypoint_max_range": 20,
+                "compass_max_range": "medium",
+                "filter_tagsets": [
+                    {
+                        "include_tags": [],
+                        "exclude_tags": ["base_assault", "village_attack"]
+                    }
+                ]
+            },
+            "badger:waypoint_marker": {
+                "path": "waypoint_piglinbase_rotters_outpost",
+                "label": "messages.map_marker_ping.selected.piglin.obstacle.outpost",
+                "world_position_offset": [0, 3, 0]
+            },
+            "badger:village_zone": {
+                "expansion_distance": 100.0,
+                "zone_jitter_min": 0.0,
+                "zone_jitter_max": 3.0,
+                "is_zone_jitter_bell_curve": false,
+                "zone_spacing": 25.0,
+                "water_search_resolution": 20.0,
+                "is_hexagonal_grid_enabled": false
+            },
+            "badger:village_district_path": {
+              "path_blocks": [],
+              "path_width": 6,
+              "path_noise_scale_factor": 0.0,
+              "path_noise_amplitude": 0.0,
+              "diagonal_path_degree_tolerance": 60,
+              "can_place_bridge_for_height_changes": true,
+              "height_change_needs_bridge": 3,
+              "prevent_buildable_placement": false,
+              "can_plan_under_buildables": true,
+              "can_place_under_buildables": false,
+              "can_reuse_existing_paths": false
+            },
+            "badger:village_bridge": {
+              "bridge_id": "badger:chunk_piglin_bridge",
+              "bridge_cost_per_meter": 0,
+              "bridge_horizontal_distance_min": 1.0,
+              "bridge_horizontal_distance_max": 50.0,
+              "bridge_vertical_distance_max": 10,
+              "diagonal_bridge_degree_tolerance": 180
+            },
+            "badger:template": "badger:piglin_obstacle"
+        }
+    }
+}

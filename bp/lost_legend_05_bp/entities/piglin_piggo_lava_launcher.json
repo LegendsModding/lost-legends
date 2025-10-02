@@ -1,0 +1,29 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:piglin_piggo_lava_launcher",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "role": "Ranged",
+      "type": "LL5"
+    },
+    "components": {
+      "badger:template": {
+        "parent": "badger:piglin_piggo_lava_launcher",
+        "game_mode": "lost_legend_05"
+      },
+      "badger:damage_receiver": {
+        "auto_generate_shape": "cylinder",
+        "damage_resistances": {
+          "explosion": 5.0,
+          "ranged": 0.25,
+          "lava": 12.0,
+          "player": 0.5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "format_version": "1.13.0",
+  "code:place_nbt": {
+    "description": {
+      "identifier": "badger:feature_tree_reservoir_01"
+    },
+    "structure_name": "nature/tree_reservoir_01",
+    "placement_range": {
+      "x": [
+        0,
+        16
+      ],
+      "z": [
+        0,
+        16
+      ],
+      "y": [
+        -6,
+        0
+      ]
+    },
+    "facing_direction": "south",
+    "constraints": {
+      "grounded": {
+        "block_deny_list": [
+          "badger:block_burning_edge_var01",
+          "badger:block_burning_edge_var02",
+          "badger:block_netherrack",
+          "badger:block_nylium_grass",
+          "badger:block_nylium_grass_var01",
+          "badger:block_nylium"
+        ]
+      }
+      
+    }
+  }
+}

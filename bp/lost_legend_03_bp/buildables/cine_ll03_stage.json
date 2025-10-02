@@ -1,0 +1,31 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:cine_ll03_stage",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:buildable_structure": {
+        "nbt_file": "cine_ll03_stage"
+      },
+      "badger:omit_blocks_outline": {},
+      "badger:buildable_foundation": {
+        "style": "generic"
+      },
+      "badger:template": "badger:template_poi",
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "cine",
+          "marmot",
+          "lost_legend",
+          "stage"
+        ]
+      }
+    }
+  }
+}

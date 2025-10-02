@@ -1,0 +1,32 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:template_stairs",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": false
+    },
+    "mushroom_data": {
+      "function": "Military",
+      "type": "Player"
+    },
+    "components": {
+      "badger:buildable_requirement": {
+        "recipe": [],
+        "ticket_cost": [
+          {
+            "ticket": "build",
+            "amount": 1
+          }
+        ],
+		    "invalid_blocks": [],
+        "invalid_block_tags": [
+          "water",
+          "lava",
+          "world_hazard"
+        ],
+        "multistep_ground_intersect_depth": 0
+      }
+    }
+  }
+}

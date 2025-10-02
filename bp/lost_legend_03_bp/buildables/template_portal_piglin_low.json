@@ -1,0 +1,37 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:template_portal_piglin_low",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": false
+    },
+    "mushroom_data": {
+      "function": "Military",
+      "type": "Piglin"
+    },
+    "components": {
+      "badger:health": {
+        "max_health": 200
+      },
+      "badger:loot": {
+        "table": "no_loot"
+      },
+      "badger:hurtbox_tags": {
+        "tags": [
+          "buildable_combat",
+          "donotattack"
+        ]
+      },
+      "badger:pop_cap_anchor": {
+        "min_pop_cap": 50,
+        "min_pop_cap_range": 100,
+        "alliance_rule_filter": "friendly",
+        "greedy": false
+      },
+      "badger:template": [
+        "badger:template_portal_piglin"
+      ]
+    }
+  }
+}

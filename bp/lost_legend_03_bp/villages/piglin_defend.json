@@ -1,0 +1,137 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:piglin_defend",
+            "is_summonable": true
+        },
+        "components": {
+            "badger:village": {
+                "name": "Piglin Defend"
+            },
+            "badger:village_building_placement": {},
+            "badger:village_zone": {
+                "expansion_distance": 250.0,
+                "zone_jitter_min": 0.0,
+                "zone_jitter_max": 3.0,
+                "is_zone_jitter_bell_curve_enabled": false,
+                "zone_spacing": 18.0,
+                "water_search_resolution": 6.0
+            },
+            "badger:village_wall": {
+                "wall_offset": 3.0
+            },
+            "badger:waypoint_marker": {
+              "path": "",
+              "label": "faction.piglin_pvp_faction.defend.name"
+            },
+            "badger:waypoint_marker_visibility": {
+              "waypoint_min_range": 20.0,
+              "waypoint_max_range": 20.0,
+              "compass_max_range": "long",
+              "filter_tagsets": [
+                {
+                  "include_tags":[],
+                  "exclude_tags":[]
+                },
+                {
+                  "include_tags":["base_assault"],
+                  "exclude_tags":[]
+                }
+              ]
+            },
+            "badger:village_zone_scoring": {
+                "close_to_easing": "linear",
+                "far_from_easing": "linear",
+                "direction_easing": "linear",
+                "close_to_wall_easing": "linear",
+                "spacing_easing": "linear",
+                "elevation_easing": "linear",
+                "close_to_weight": 1.0,
+                "far_from_weight": 1.0,
+                "direction_weight": 1.0,
+                "close_to_wall_weight": 1.5,
+                "random_weight": 0.7,
+                "elevation_weight": 1.0,
+                "distance_from_weight": 1.0
+            },
+            "badger:village_height_change": {
+                "clamp_size": 2.0
+            },
+            "badger:village_bridge": {
+                "bridge_id": "badger:chunk_piglin_bridge",
+                "bridge_horizontal_distance_min": 3.0,
+                "bridge_horizontal_distance_max": 100.0,
+                "bridge_vertical_distance_max": 50.0,
+                "bridge_cost_per_meter": 1,
+                "diagonal_bridge_degree_tolerance": 35
+            },
+            "badger:village_district_path": {
+                "height_change_needs_bridge": 3.0,
+                "diagonal_path_degree_tolerance": 40,
+                "prevent_buildable_placement": false,
+                "can_plan_under_buildables": true,
+                "can_place_under_buildables": false,
+                "can_place_bridge_for_height_changes": true,
+                "can_reuse_existing_paths": true,
+                "path_blocks": [],
+                "path_width": 6.0,
+                "path_noise_scale_factor": 0.15,
+                "path_noise_amplitude": 0.8,
+                "edge_blocks": [],
+                "edge_decoration_blocks": [],
+                "edge_width": 2.0,
+                "edge_noise_amplitude": 0.8
+            },
+            "badger:village_building_path": {
+                "height_change_needs_bridge": 3.0,
+                "diagonal_path_degree_tolerance": 40,
+                "prevent_buildable_placement": false,
+                "can_plan_under_buildables": true,
+                "can_place_under_buildables": false,
+                "can_place_bridge_for_height_changes": true,
+                "can_reuse_existing_paths": true,
+                "path_blocks": [],
+                "path_width": 6.0,
+                "path_noise_scale_factor": 0.15,
+                "path_noise_amplitude": 0.8,
+                "edge_blocks": [],
+                "edge_decoration_blocks": [],
+                "edge_width": 2.0,
+                "edge_noise_amplitude": 0.8
+            },
+            "badger:village_hanging_decoration_placement": {
+                "minimum_edge_width": 3.0,
+                "minimum_height_delta": 3.0
+            },
+            "badger:village_weathering": {
+                "is_overhanging_edge": false,
+                "position_noise_scale": 0.6,
+                "wave_depth_max": 3,
+                "wave_depth_min": 0.2,
+                "wave_period_scale": 0.4,
+                "wave_noise_scale": 0.6,
+                "gradient_passes": [
+                    {
+                        "gradient_depths": [3.0, 2.5, 2.0, 0.8],
+                        "gradient_weight_heights": [0.8, 0.6, 0.3, 0.1],
+                        "gradient_2d_noise_scale": 2.8,
+                        "gradient_3d_noise_scale": 1.0,
+                        "gradient_affected_by_wave": true
+                    },
+                    {
+                        "gradient_depths": [1.2, 1.0, 0.5],
+                        "gradient_weight_heights": [0.7, 0.3, 0.2],
+                        "gradient_2d_noise_scale": 1.8,
+                        "gradient_3d_noise_scale": 1.0,
+                        "gradient_affected_by_wave": false
+                    }
+                ]
+            },
+            "badger:village_bounds_trigger_volume_size": {
+                "padding": 0
+            },
+            "badger:template": "badger:template_village_piglin"
+        }
+    }
+}

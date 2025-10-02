@@ -1,0 +1,58 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Madeira	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_03.title=A Lenda da Lhama	###Tiny/Title string: 0-30 characters. Title string.
+lost_legend_03.marketplaceDescription=Às vezes, o herói que precisamos não é o que esperamos. Liberte seus amigos e ganhe o visual de montaria ''Honorário'' de Lhama.	###Marketplace Blurb: 0-375 characters
+lost_legend_03.objective=DESTRUA OS PORTÕES... COM LHAMAS	###Moderate string: 40-60 characters.
+lost_legend_03.reward.title=Cavalo Camelídeo ''Honorário''	###Tiny/Title string: 0-30 characters. The name of the reward (horse mount skin) for completing this Lost Legend.
+
+lost_legend_03.introMessage=Nesta lenda, você deve libertar seus irmãos camelídeos dos piglins gananciosos e destruir os portais dos piglins (com muuuito cuspe). Destrua os portais antes que o tempo acabe para ganhar sua recompensa.	###Long string: 60-250 characters. Description string that informs the player of the goals they must complete. They need to sneak into piglin bases, free captured friendly llamas, and then destroy the portal in the base.
+lost_legend_03.introMessage.title=Destrua os portais|[newline]|...com lhamas!	###Tiny/Title string: 0-30 characters. A playful and silly way of expressing the main objective of the Lost Legend.
+
+lost_legend_03.Llamageddon.hudObjectiveText=Destrua os portais dos piglins	###A reminder of the player's objective shown in the top-right corner of the screen. Tiny/Title string:0-30 characters
+
+lost_legend_03.map.piglinBaseDescription=Infiltre-se na base dos piglins e liberte seus amigos.	###Text shown on the world map when the player's cursor hovers over a Piglin Base. Tiny/Title string:0-30 characters
+
+lost_legend_03.victory.title=VITÓRIA	###Tiny/Title string: 0-30 characters. Shown when the player wins the game.
+lost_legend_03.victory.victory=Você salvou seus amigos, mandou os piglins de volta pro Nether e provou que bravura vem em todas as formas e tamanhos de um corpo peludo. Parabéns pela recompensa merecida.	###Long string: 60-250 characters. Text explaining the players victory
+
+lost_legend_03.fail.title=ARREPENDIMENTO DA LHAMA	###Tiny/Title string: 0-30 characters. Shown when the player loses the game.
+lost_legend_03.fail.fail=Você ficou sem tempo e não conseguiu salvar todos os seus amigos, mas as lendas podem ser recontadas. Tente novamente!	###Short string: 20-40 characters. Success message for beating Lost Legend 3.
+
+lost_legend_03.remaining.title=PORTAL DOS PIGLINS DESTRUÍDO	###Tiny/Title string: 0-30 characters. Shown when the player defeats a Piglin Base.
+lost_legend_03.remaining.bases=Existem %1$d portais restantes.|[newline]| Vai lhamas!	###Short string: 20-40 characters. Informs the player how many piglin bases they still have to defeat to win. Also gives the Llamas a word of encouragement.
+
+lost_legend_03.lure=Pressione|$[key.heroLure]|para atrair as lhamas	###Short string: 20-40 characters. Reminds the player to lure the llamas.
+lost_legend_03.lava.coil=Você precisa destruir as Bobinas de Lava primeiro antes de destruir o portal.	###Short string: 20-40 characters. Reminds the player to destroy the lava coils before attacking the portal.
+
+
+tutorial.lost_legend_03_spitting.hint_text=Pressione em |$[key.hero_attack]| para cuspir.	###Tiny/Title string: 0-30 characters. Shown if the player does not attempt to attack for 30 seconds of playtime.
+tutorial.lost_legend_03_spitting.paragraph_description=Pressione |$[key.hero_attack]| para cuspir. Isso causa pequenas quantidades de dano aos inimigos, mas não causa dano a estruturas.	###Long string: 60-250 characters. Text explaining what the player's spitting attack does.
+tutorial.lost_legend_03_spitting.title=ATAQUE DE CUSPE DE LHAMA	###Tiny/Title string: 0-30 characters. 
+
+tips.lost_legend_03.description=Nenhuma lhama fica sozinha. Liberte seus amigos e destrua os portais antes que seja tarde demais para ganhar sua recompensa.	### Description as seen from the loading screen. Long string: 60-250 characters

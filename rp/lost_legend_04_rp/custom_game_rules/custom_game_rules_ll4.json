@@ -1,0 +1,15 @@
+{
+  "custom_game_rules": {
+    "rules": {
+      "prevent_obstacles_on_poi_graph": true,
+      "resourcescaling_peaceful": 0.2,
+      "resourcescaling_easy": 0.2,
+      "resourcescaling_medium": 0.2,
+      "resourcescaling_hard": 0.2
+    },
+    "badger:template": {
+      "parent": "custom_game_rules",
+      "game_mode": "lost_legend_04"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Dřevo	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_04.title=LOVECKÁ SEZÓNA	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+hbui.lobby.lost_legend_04.title=LOVECKÁ SEZÓNA	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_04.marketplaceDescription=Bestie je na útěku, řádí po celém světě a jen tak pro zábavu loví ve vesnicích. Dokážete lovce ulovit dřív, než bude pozdě? Vítězství vám vynese skin hrdiny lovecké sezóny.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_04.objective=V této legendě musíte zabránit řádění bestie, aby nezničila všech 5 vesnic. Jakmile jsou kašny zničeny, nelze je opravit, proto je braňte, jak jen můžete. Hodně štěstí.	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_04.description=Bestie je na útěku, řádí po celém světě a jen tak pro zábavu loví ve vesnicích. Dokážete lovce ulovit dřív, než bude pozdě? Vítězství vám vynese skin hrdiny lovecké sezóny. 	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_04.reward.title=Hrdina Pronásledovatel Piglinů	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+
+
+lost_legend_04.introMessage.title=LOV JE V PLNÉM PROUDU	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.introMessage=|[space]|V této legendě musíte zabránit řádění bestie, aby nezničila všech 5 vesnic. |[space]|Jakmile jsou kašny zničeny, nelze je opravit, proto je braňte, jak jen můžete. |[space]|Hodně štěstí.	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+
+lost_legend_04.monsterSighted.title=BESTIE SPATŘENA	###Tiny/Title String: 0-30 characters. Title of the message when the action starts. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.monsterSighted=Bestie byla spatřena poblíž této vesnice. Získejte výhodu a vybudujte obranu.	###Long string: 60-250 characters. Message telling the player that the action has started. The Beast is a large Piglin that can destroy villages.
+
+lost_legend_04.villageDestroyed.title=VESNICE BYLA ZTRACENA	###Tiny/Title String: 0-30 characters. Title of the message for when one of the villages is destroyed. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.villageDestroyed=Zbývajících vesnic: už jen %1$d.	###Long string: 60-250 characters. Message for when one of the villages is destroyed. %1$d represents where the player will see the number of villages remaining.
+
+lost_legend_04.objective.4_remaining_villages.title=LOV POKRAČUJE	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.4_remaining_villages=|[space]|Zastavte bestii před zničením zbývajících 4 vesnic. |[space]|Rychle cestujte do další cílové vesnice a vybudujte obranu.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.3_remaining_villages.title=LOV POKRAČUJE	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.3_remaining_villages=|[space]|Zastavte bestii před zničením zbývajících 3 vesnic.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.2_remaining_villages.title=LOV POKRAČUJE	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.2_remaining_villages=|[space]|Zastavte bestii před zničením zbývajících 2 vesnic. |[space]|Pokud prozkoumáte běžný svět, můžete si vyžádat pomoc Prvních a mocných věží.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.1_remaining_villages.title=LOV POKRAČUJE	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.1_remaining_villages=|[space]|Zastavte bestii před zničením poslední vesnice. |[space]|Vesničané na vás spoléhají!	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+
+
+lost_legend_04.poi_tower_01_title=RAKETOVÁ VĚŽ ODEMČENA	###Tiny/Title String: 0-30 characters. Title announcement for collecting Blast Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_01_resource=Střílí projektily, které při nárazu srazí nepřátele na zem. Po zničení je trvale ztracena.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.poi_tower_02_title=LEDOVÁ VĚŽ ODEMČENA	###Tiny/Title String: 0-30 characters. Title announcement for collecting Frost Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_02_resource=Vystřeluje ledové kostky, které časem zpomalují nepřátele. Po zničení je trvale ztracena.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.poi_tower_04_title=OMRAČUJÍCÍ VĚŽ ODEMČENA	###Tiny/Title String: 0-30 characters. Title announcement for collecting Stun Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_04_resource=Produkuje zvukový útok, který omráčí každého nepřítele v dosahu. Po zničení je trvale ztracena.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.victory.title=Vítězství	###Tiny/Title String: 0-30 characters. Title of the victory message.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.victory=Lovecká sezóna skončila. Bestie byla zabita. Gratulujeme k zasloužené odměně.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_04.failure.title=BESTIE UNIKLA	###Tiny/Title String: 0-30 characters. Title of the failure message. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.failure=Všechny vesnice byly zničeny a Bestie unikla zpět do Netheru, ale legendy se dají vyprávět znovu. Zkuste to ještě jednou!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+lost_legend_04.chest.collect.title=ODMĚNA Z TRUHLY	###Tiny/Title String: 0-30 characters. Title of the message showing the resources earned after opening a village chest. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.chest.collect=|[newline]|V truhle jste našli |*[style.bold]|%1$d lazuritu|+[key.item.lapis]||*[style]|.	###Tiny/Title String: 0-30 characters. Message showing the resources earned after opening a village chest.
+
+lost_legend_04.wmap.default=Tato vesnice je zatím v bezpečí, ale Bestie se na ni brzy zaměří. Vybudujte obranu, dokud je čas.	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that is peaceful and currently neither under attack or destroyed by "The Beast" boss. This appears as a status update to the regular base tooltip.
+lost_legend_04.wmap.under_attack=Bestie útočí na tuto vesnici. Potřebují vaši pomoc!	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that is currently being attacked by "The Beast" boss.
+lost_legend_04.wmap.destroyed=Bestie zničila tuto vesnici.	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that has been destroyed by "The Beast" boss.
+
+
+tips.lost_legend_04.description=Porazte bestii dříve, než zničí všechny vesnice, a získejte odměnu.	### Description as seen from the loading screen. Long string: 60-250 characters

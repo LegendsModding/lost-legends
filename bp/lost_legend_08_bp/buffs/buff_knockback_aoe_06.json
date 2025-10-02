@@ -1,0 +1,55 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:buff_knockback_aoe_06",
+      "runtime_identifier": "badger:buff",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:buff": {},
+      "badger:granted_actions": {
+        "actions": [
+          {
+            "name": "knockback_aoe",
+            "self_trigger": true,
+            "state_machine": {
+              "wind_up": 0.0
+            },
+            "shape_area_damage": {
+              "shape": {
+                "type": "sphere",
+                "radius": 2,
+                "position": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "collision": {
+                "include_tags": [
+                  "piglin"
+                ],
+                "exclude_tags": [
+                  // Don't apply to tier 3 piglins since they don't take knockback
+                  "buildable_combat", "pigmadilo", "piggo_lava_launcher", "portalguard"
+                ],
+                "alliance_rule_filter": "enemy"
+              },
+              "knockback": {
+                "angle": 35,
+                "force": 20
+              },
+              "damage": {
+                "damage_amount": 1.50,
+                "damage_types": [
+                    "explosion"
+                  ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

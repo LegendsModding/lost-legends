@@ -1,0 +1,27 @@
+{
+  "format_version": "1.13.0",
+  "code:place_nbt": {
+    "description": {
+      "identifier": "badger:feature_nether_horderunners_prop_piglin_attack_bones_debris"
+    },
+    "structure_name": "prop_piglin_attack_bones_debris",
+
+    "placement_range": {
+      "x": [0,1],
+      "z": [0,1],
+      "y": [0,1]
+    },
+    "facing_direction": "random",
+    "constraints": {
+      "grounded": {
+
+      },
+      "block_intersection": {
+        "block_allow_list": [
+          "minecraft:air"
+        ]
+      },
+      "unburied": {}
+    }
+  }
+}

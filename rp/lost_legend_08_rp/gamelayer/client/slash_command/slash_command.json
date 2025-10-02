@@ -1,0 +1,150 @@
+{
+  "folders": [
+    {
+      "folder_name": "General",
+      "commands": [
+        {
+          "name": "Explorer Mode",
+          "command": ["/sprint 10", "/gm", "/map_reveal"]
+        },
+        {
+          "name": "Switch to red",
+          "command": "/assignteam @p red_team"
+        },
+        {
+          "name": "Switch to blue",
+          "command": "/assignteam @p blue_team"
+        },
+        {
+          "name": "Move Fast x2",
+          "command": "/sprint 2"
+        },
+        {
+          "name": "Move Fast x3",
+          "command": "/sprint 3"
+        },
+        {
+          "name": "Move REALLY Fast x10",
+          "command": "/sprint 10"
+        },
+        {
+          "name": "Move Normal",
+          "command": "/sprint 1"
+        },
+        {
+          "name": "Invincibility Toggle",
+          "command": "/gm"
+        }
+      ]
+    },
+    {
+      "folder_name": "LL8",
+      "commands": [
+        {
+          "name": "Grant Maxed Stats",
+          "command": ["/bsharp event grant_maxed_stats"]
+        },
+        {
+          "name": "Set Lives to 1",
+          "command": ["/bsharp event set_lives 1"]
+        },
+        {
+          "name": "Set Lives to 3 (default)",
+          "command": ["/bsharp event set_lives 3"]
+        },
+        {
+          "name": "Set Lives to 999",
+          "command": ["/bsharp event set_lives 999"]
+        },
+        {
+          "name": "Set Wave Horde Theme to Attack",
+          "command": ["/bsharp event set_horde_theme 0"]
+        },
+        {
+          "name": "Set Wave Horde Theme to Defend",
+          "command": ["/bsharp event set_horde_theme 1"]
+        },
+        {
+          "name": "Set Wave Horde Theme to Obstacle",
+          "command": ["/bsharp event set_horde_theme 2"]
+        },
+        {
+          "name": "Skip to Wave 3 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 2"]
+        },
+        {
+          "name": "Skip to Wave 6 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 5"]
+        },
+        {
+          "name": "Skip to Wave 10 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 9"]
+        },
+        {
+          "name": "Skip to Wave 13 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 12"]
+        },
+        {
+          "name": "Skip to Wave 16 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 15"]
+        },
+        {
+          "name": "Skip to Wave 20 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 19"]
+        },
+        {
+          "name": "Skip to Wave 25 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 24"]
+        },
+        {
+          "name": "Skip to Wave 50 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 49"]
+        },
+        {
+          "name": "Skip to Wave 75 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 74"]
+        },
+        {
+          "name": "Skip to Wave 100 (Only activate during stat selection)",
+          "command": ["/bsharp event skip_to_wave 99"]
+        }
+      ]
+    },
+    {
+      "folder_name": "Mob Clearing",
+      "commands": [
+        {
+          "name": "Clear All Piglins",
+          "command": "/bsharp event remove_all_piglins"
+        },
+        {
+          "name": "Clear All Piglins AND Disable Spawners",
+          "command": [
+            "/bsharp event disable_barracks",
+            "/bsharp event remove_all_piglins"
+          ]
+        },
+        {
+          "name": "Clear All Piglins AND Auto-Kill on Spawn",
+          "command": [
+            "/bsharp event set_piglins false"
+          ]
+        },
+        {
+          "name": "Undo Auto-Kill Piglins On Spawn",
+          "command": [
+            "/bsharp event set_piglins true"
+          ]
+        },
+        {
+          "name": "Clear All Player Mobs",
+          "command": "/bsharp event remove_all_player_mobs"
+        },
+        {
+          "name": "Clear All Animals",
+          "command": "/bsharp event remove_all_animals"
+        }
+      ]
+    }
+  ]
+}

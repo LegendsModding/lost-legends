@@ -1,0 +1,16 @@
+# Lines starting with '#' are comments.
+# Each line is a file pattern followed by one or more owners.
+
+# Order is important: the last matching pattern takes precedence.
+
+# All files in the repository are owned by Microsoft and Mojang and open-sourced by the Legends Modding organization.
+* @Microsoft
+* @Mojang
+* @LegendsModding
+
+# Documentation files are also owned by the documentation team (example)
+# docs/ @LegendsModding/docs-team
+
+# Specific Lost Legends can have individual owners (example)
+# bp/lost_legend_01_bp/ @LegendsModding/ll01-maintainers
+# rp/lost_legend_01_rp/ @LegendsModding/ll01-maintainers

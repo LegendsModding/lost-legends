@@ -1,0 +1,43 @@
+{
+  "buildable_cards": [
+    {
+      "unique_card_id": "lost_legend_07_buildable_unique_card_id",
+      "cost": 0,
+      "tags": [
+        "thisIsTheTagYouPassTo_BuildableCard()"
+      ],
+      "buildable": "badger:buildable_archetype"
+    }
+  ],
+  "tag_cards": [
+    {
+      "unique_card_id": "legend_00_tag_unique_card_id",
+      "cost": 0,
+      "tags": [
+        "thisIsTheTagYouPassTo_TagCard()"
+      ],
+      "tag": "thisIsTheActualTagThatGetsAddedToTheBuildable_GoodPractic:MakeItIdenticalToTheOneInsideTags"
+    }
+  ],
+  "zone_tag_cards": [
+    {
+      "unique_card_id": "lost_legend_07_zoneTag_unique_card_id",
+      "cost": 0,
+      "tags": [
+        "thisIsTheTagYouPassTo_ZoneTagCard()"
+      ],
+      "zone_tag": "thisIsTheActualTagThatGetsAddedToTheZone_GoodPractic:MakeItIdenticalToTheOneInsideTags"
+    }
+  ],
+  "zone_filter_cards": [
+    {
+      "unique_card_id": "lost_legend_07_zoneFilter_unique_card_id",
+      "cost": 0,
+      "tags": [
+        "thisIsTheTagYouPassTo_ZoneFilterCard()"
+      ],
+      "zone_filter": "thisIsTheActualFilter_MustMatchOneOfTheTagsInsideA_zone_tag_card",
+      "exclude": false
+    }
+  ]
+}

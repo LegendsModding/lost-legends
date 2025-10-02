@@ -1,0 +1,64 @@
+{
+  "settings": {
+    "seconds_per_played_faction_card": 0.25
+  },
+  "factions": [
+    {
+      "unique_card_id": "lg8_center",
+      "placement_name": "center",
+      "placement_type": "special",
+      "spawn_entity": "badger:world_center_locator",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg8",
+        "center"
+      ],
+      "placement_rules": [
+        {
+          "game_start": {}
+        }
+      ]
+    },
+    // Attack horde
+    {
+      "unique_card_id": "lg8_colosseum",
+      "map_data": "badger:dbb_faction_piglin",
+      "village_data": "badger:piglin_dbb_three_outposts",
+      "placement_name": "colosseum",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "large": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "nether_piglin",
+        "total_pixels": 20,
+        "starting_pixels": 9,
+        "spread_priority": 1
+      },
+      "tags": [
+        "lg8",
+        "colosseum"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              1
+            ],
+            "distance_to_zero_score": 10,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        }
+      ]
+    }
+  ]
+}

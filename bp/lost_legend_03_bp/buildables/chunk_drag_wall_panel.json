@@ -1,0 +1,104 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:chunk_drag_wall_panel",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Military",
+      "type": "Player"
+    },
+    "components": {
+      "badger:buildable_structure": {
+        "nbt_file": "chunk_drag_wall_panel",
+        "build_time": 0.5,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end"
+      },
+      "badger:buildable_requirement": {
+        "recipe": [
+          {
+            "item": "wood",
+            "amount": 3
+          },
+          {
+            "item": "iron",
+            "amount": 3
+          }
+        ],
+        "ticket_cost": [
+          {
+            "ticket": "build",
+            "amount": 1
+          }
+        ],
+        "invalid_blocks": [],
+        "invalid_block_tags": [
+          "water",
+          "lava",
+          "netherrack",
+          "gatherable_denether", 
+          "piglin_base_not_buildable",
+          "barrier",
+          "world_hazard" 
+        ]
+      },
+      "badger:tags": {
+        "tags": [
+          "buffable-mason",
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "structure",
+          "wall", 
+          "defense-target"
+        ]
+      },
+      "badger:invasion_defense_value": {
+        "defense_value": 0
+      },
+      "badger:culture": {
+        "base_culture_a": 2
+      },
+      "badger:buildable_foundation": {
+        "nbt_file": "drag_wall_foundation",
+        "style": "pillar"
+      },
+      "badger:buildable_snap_point": {},
+      "badger:offline_traits": {
+        "offline_disabled_components": [],
+        "construction_disabled_components": [
+          "badger:culture"
+        ]
+      },
+      "badger:interactable": {
+        "interactions": [
+          {
+            "name": "interaction_zone",
+            "range": 1.5,
+            "delay": 1,
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly",
+            "input_layout_override": "overlay_gameplay_interaction"
+          }
+        ]
+      },
+      "badger:village_influence": {
+        "amount": 1
+      },
+      "badger:template": [
+        "badger:template_wall",
+        "badger:component_generate_ruins_default",
+        "badger:template_structure_player"
+      ],
+      "badger:zone_visualization": {
+        "group": "mason_and_carpenter"
+      }
+    }
+  }
+}

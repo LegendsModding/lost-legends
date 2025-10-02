@@ -1,0 +1,95 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Dřevo	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_09.title=Sníh proti čenichu	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+hbui.lobby.lost_legend_04.title=Sníh proti čenichu	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_09.marketplaceDescription=V této legendě je nejcennějším dárkem na každém piglinském seznamu ruditomet. Šiřte čirou zkázu a zlovolnou destrukci, abyste si zasloužili skin Sněžného strážce.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_09.objective=Zničte základnu portálu	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_09.description=Probijte si cestu přes piglinskou základnu, zničte portál a vyhrajte.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_09.reward.title=Skin Sněžného hrdinného strážce	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend.
+
+
+lost_legend_09.introMessage.title=Palte!	###Tiny/Title String: 0-30 characters. Title for the Intro message.
+lost_legend_09.introMessage=|[space]|Vše, co máte, je ruditomet. Ať to stojí za to! |[space]||+[key.item.piglinPortal]| Zničte portál, abyste vyhráli |[space]||+[key.item.village]| Chraňte fontánu |[space]||+[key.item.error]| Žádné shromažďování stvoření |[space]||+[key.item.shieldTower]| Zničte obrněné věže pro vylepšení 	### Details the objectives from a narrative and gameplay perspective. Long string: 60-250 characters
+
+lost_legend_09.rsl_destroyed.title=Ruditomet je zničen	###Tiny/Title String: 0-30 characters. Title of the notification  for losing the redstone launcher
+lost_legend_09.rsl_destroyed=Posbírejte další rudit ve vesnici a vybudujte další.	###Moderate string: 40-60 characters. Notification  for losing the redstone launcher
+
+lost_legend_09.rsl_destroyed_village_chest_pending.title=Dostupný rudit	###Tiny/Title String: 0-30 characters. Title of the notification for missing the village chest for more than 5 minutes
+lost_legend_09.rsl_destroyed_village_chest_pending=|[space]||+[key.item.redstoneLauncher]|Ztráta ruditometu vás připraví o rudit. Další najdete v truhle ve vesnici.	###Long string: 60-250 characters. Body of the notification for missing the village chest for more than 5 minutes
+
+lost_legend_09.redstone_replenished.title=Rudit doplněn	###Tiny/Title String: 0-30 characters. Title of the message informing players they can build redstone launchers again.
+lost_legend_09.redstone_replenished=Znovu můžete postavit ruditomet.	###Tiny/Title String: 0-30 characters. Informs players they can build redstone launchers again. 
+
+lost_legend_09.buff_batch_size_2.title=Opevněná věž zničena	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_2=Líhně teď budou tvořit dvě stvoření najednou.	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_rsl_range.title=Opevněná věž zničena	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_rsl_range=Dostřel ruditometu se zvýšil o 40 %	###Tiny/Title String: 0-30 characters. Title of the global buff.
+
+lost_legend_09.buff_spawn_rate.title=Opevněná věž zničena	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_spawn_rate=Posily se rodí o 30 % rychleji	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_batch_size_3.title=Opevněná věž zničena	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_3=Líhně teď budou tvořit tři stvoření najednou.	###Moderate string: 40-60 characters. Description of the global buff.
+
+lost_legend_09.spawners_under_attack.title=Vesnice čelí útoku	###Tiny/Title String: 0-30 characters. Title of the warning for when the spawners are being attacked
+lost_legend_09.spawners_under_attack=|[space]|Za každou cenu chraňte vesnické líhně a fontánu.	###Moderate string: 40-60 characters. Description of the warning for thwen the spawners are being attacked
+
+lost_legend_09.lava_coil_destroyed_1.title=Nové piglinské jámy	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_1=|[space]||+[key.item.warningIcon]| Piglini staví pět piglinských jam, aby čelili vaší ofenzívě.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_2.title=Na cestě jsou vylepšení základny...	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_2=|[space]||+[key.item.warningIcon]|Pigliní stavebníci usilovně pracují na vylepšení základny, aby vás zastavili.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_3.title=Byla spatřena bestie!	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_3=|[space]||+[key.item.warningIcon]|Bestie je tady. Nepouštějte ji k vesnické kašně.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_4.title=Poslední bašta	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_4=|[space]||+[key.item.warningIcon]|Piglini se valí z portálu! |[space]|Vaše líhně byly vylepšeny na maximální kapacitu.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.invulnerable_portal_nudge.title=Nezničitelný portál	### Warning popup title. Tiny/Title String: 0-30 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+lost_legend_09.invulnerable_portal_nudge=|[space]||+[key.item.lavaCoil]|Nejprve musíte zničit lávové cívky, než zničíte portál.	### Suggestion popup message body. Long string: 60-250 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+
+lost_legend_09.RSL_nudge.title=Postavit ruditomet	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+lost_legend_09.RSL_nudge=|[space]||+[key.item.redstoneLauncher]|K útoku na pigliny použijte ruditomet.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+
+lost_legend_09.ll9_power_up_nudge.title=Vylepšení	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player to destroy shield towers to get powerups.
+lost_legend_09.ll9_power_up_nudge=Zničte opevněné věže a vylepšete vesnické líhně a váš ruditomet.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player to destroy shield towers to get powerups.
+
+lost_legend_09.victory.title=Vítězství	###Tiny/Title String: 0-30 characters. Title of the victory message. 
+lost_legend_09.victory=Vaše schopnosti zaměřovat rudit jsou působivé. Gratulujeme k zasloužené odměně.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_09.failure.title=Fontána padla...	###Tiny/Title String: 0-30 characters. Title of the failure message.
+lost_legend_09.failure=Váš ruditomet se nemohl vyrovnat hladu piglinů, ale legendy se dají převyprávět. Zkuste to znovu!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+
+tips.lost_legend_09.description=Tato legenda je celá o ruditometu. Nemůžete stavět líhně nebo svolávat stvoření pro pomoc.	### Description as seen from the loading screen. Long string: 60-250 characters

@@ -1,0 +1,129 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=עץ	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_02.title=הפריצה	###Tiny/Title string: 0-30 characters. Title, to release from prison
+lost_legend_02.marketplaceDescription=זה הזמן להציל את חבריך ולהביס את הבלתי שביר לפני שיהיה מאוחר מדי. הצלחה תזכה אותך בסקין חיית הרכיבה 'הפורץ המקורי'.	### Moderate string: 40-60 characters. This is a description for the marketplace. Player must create an army and defeat the Unbreakable before they are able to imprison others from the Overworld
+lost_legend_02.objective=יש להרכיב צוות על ידי השמדת הפורטלים וחיסול הבלתי שביר.	### Moderate string: 40-60 characters. This is the objective of the legend. The player must put together their army and defeat the Unbreakable.
+lost_legend_02.reward.title=הפורץ המקורי	###Tiny/Title string: 0-30 characters. The name of the reward (bird mount skin) for completing this Lost Legend.
+
+lost_legend_02.objectiveMessage=באגדה זו עליכם להציל את חבריכם חסרי הישע ולהביס את הבלתי שביר לפני שנגמר הזמן. המפה שלך תגיד לך איזה בסיס מחזיק מי מבעלי בריתך, ולעולם לא תשכח את מגבלת הזמן.	###Long string: 60-250 characters. Appears when the player first starts this Lost Legend.
+lost_legend_02.timerStart.title=הספירה לאחור החלה	### Short string: 20-40 characters. Title of a UI element that informs the player that a clock has started on screen. This clock informs them of how much time they have left.
+
+lost_legend_02.timerAnnounceMins.title=עדכון טיימר	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceMins=%1$d דקות נותרו כדי להביס את הבלתי שביר ולזכות בפרס שלך.	### Tiny String: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+
+lost_legend_02.timerAnnounceSecs.title=עדכון טיימר	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceSecs=%1$d שניות נותרו כדי להביס את הבלתי שביר ולזכות בפרס שלך.	### Tiny String: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+lost_legend_02.bossBase.title=הבלתי שביר ממתין	###Tiny/Title string: 0-30 characters. The unbreakable is a named Piglin Boss character
+lost_legend_02.bossBase=צריך לחסל אותם לפני שיהיה מאוחר מדי.	### Short string: 20-40 characters. Message that appears when player is near the boss base. Reminds player to defeat the boss before time expires.
+
+lost_legend_02.timerAnnounceAttemptBoss.title=נותרו 30 דקות	### Tiny String: 0-20 characters. Title message showing 30 minutes left
+lost_legend_02.timerAnnounceAttemptBoss=הזמן הולך ואוזל כדי להביס את הבלתי שביר.	### Short string: 20-40 characters. Reminder that time is running out to beat the boss
+
+lost_legend_02.timerAnnounceEnd.title=הבלתי שביר נמלט	###Tiny/Title string: 0-30 characters. The Unbreakable boss has escaped, player has lost
+lost_legend_02.timerAnnounceEnd=נגמר לך הזמן להביס את הבלתי שביר, אבל אגדות אפשר לספר מחדש. אפשר לנסות שוב!	### Long string: 60-250 characters. Informs the player that they did not earn the reward, but can continue playing because the boss is still alive.
+
+lost_legend_02.startAnnounce.title=יש להביס את הבלתי שביר	###Tiny/Title string: 0-30 characters. Defeat the boss named Unbreakable
+lost_legend_02.startAnnounce=|[space]|הפיגלינים לכדו את החברים שלך וכלאו אותם בבסיסים שונים ברחבי עולם-העל.|[space]|עליך להציל אותם ולהרכיב את הצוות שלך כדי לחסל את הבלתי שביר.|[space]|לרשותך 60 דקות.	### Long string: 60-250 characters. Objectives for the player to rescue frieds from around the map and defeat the Unbreakable within 60 minutes.{Placeholder="|[space]|","|[space]|","|[space]|"}
+
+lost_legend_02.creeper.title=הפורטל הושמד	###Tiny/Title string: 0-30 characters. Title: Portal Destroyed. Portals are a piglin structure key to piglin bases
+lost_legend_02.creeper=פתחת את נעילת היכולת לייצר קריפרים.	### Moderate string: 40-60 characters. Informs the player they can create creepers
+lost_legend_02.creeper.cage.title=קריפרים ניצלו, עכשיו...	### Short string: 20-40 characters. Title indicates that the player has unlocked creepers
+lost_legend_02.creeper.cage=הריסת הפורטל תעניק יכולת לאיסוף פחם ולייצר קריפרים נוספים.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock creepers and coal gathering.
+
+lost_legend_02.zombie.title=הפורטל הושמד	###Tiny/Title string: 0-30 characters. Title string. Portal Destroyed
+lost_legend_02.zombie=פתחת את נעילת היכולת לייצר זומבים.	### Moderate string: 40-60 characters. Informs the player that they can create zombies
+lost_legend_02.zombie.cage.title=זומבים ניצלו, עכשיו...	### Short string: 20-40 characters. Title string.
+lost_legend_02.zombie.cage=הריסת הפורטל תעניק יכולת לאיסוף רדסטון ולייצר זומבים נוספים.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock zombies and redstone gathering.
+
+lost_legend_02.skeleton.title=הפורטל הושמד	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.skeleton=פתחת את נעילת היכולת לייצר שלדים.	### Moderate string: 40-60 characters. Informs the player that they can create skeletons
+lost_legend_02.skeleton.cage.title=שלדים ניצלו, עכשיו...	### Short string: 20-40 characters. Title string.
+lost_legend_02.skeleton.cage=הריסת הפורטל תעניק יכולת לאיסוף יהלומים ולייצר שלדים נוספים.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock skeletons and diamond gathering.
+
+lost_legend_02.mossy.title=הפורטל הושמד	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.mossy=פתחת את נעילת היכולת לייצר גולמי טחב.	### Moderate string: 40-60 characters. Informs the player that they can create mossy golems
+lost_legend_02.mossy.cage.title=גולמי טחב ניצלו, עכשיו...	### Short string: 20-40 characters. Title string.
+lost_legend_02.mossy.cage=הריסת הפורטל תעניק יכולת לאיסוף ברזל ולייצר גולמי טחב נוספים.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock mossy golems and iron gathering.
+
+lost_legend_02.grindstone.title=הפורטל הושמד	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.grindstone=פתחת את נעילת היכולת לייצר גולמי גרינדסטון.	### Moderate string: 40-60 characters Informs the player that they can create grindstone golems
+lost_legend_02.grindstone.cage.title=גולמי גרינדסטון ניצלו, עכשיו...	### Short string: 20-40 characters. Title string.
+lost_legend_02.grindstone.cage=הריסת הפורטל תעניק יכולת לאיסוף ברזל ולייצר גולמי גרינדסטון נוספים.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock grindstone golems and iron gathering.
+
+lost_legend_02.foBrick.title=הפורטל הושמד	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foBrick=כעת יש לך יכולת לפתות ולכוון את הלבנה הראשונה.	### Short string: 20-40 characters. Informs the player that they can now control the First of Brick
+lost_legend_02.foBrick.cage.title=הלבנה הראשונה שוחררה, אבל...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foBrick.cage=החברה החדשה והגדולה שלך לא תוכל להצטרף אליך באופן מלא עד שהפורטל הסמוך יושמד. יש לזכור לחזור ל'ראשונה' ברגע שהפורטל איננו עוד.	### Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foOak.title=הפורטל הושמד	###Tiny/Title string: 0-30 characters.	Portal Destroyed. Title string.
+lost_legend_02.foOak=כעת יש לך יכולת לפתות ולכוון את האלון הראשון.	### Short string: 20-40 characters. Informs the player that they can now control the First of Oak
+lost_legend_02.foOak.cage.title=האלון הראשון שוחרר, אבל...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foOak.cage=החבר החדש והגדול שלך לא יוכל להצטרף אליך באופן מלא עד שהפורטל הסמוך יושמד. יש לזכור לחזור ל'ראשון' ברגע שהפורטל איננו עוד.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foDiorite.title=הפורטל הושמד	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foDiorite=כעת יש לך יכולת לפתות ולכוון את הדיוריט הראשון.	### Short string: 20-40 characters. Informs the player that they can now control the First of Diorite
+lost_legend_02.foDiorite.cage.title=הדיוריט הראשון שוחרר, אבל...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foDiorite.cage=החבר החדש והגדול שלך לא יוכל להצטרף אליך באופן מלא עד שהפורטל הסמוך יושמד. יש לזכור לחזור ל'ראשון' ברגע שהפורטל איננו עוד.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foStone.title=הפורטל הושמד	###Tiny/Title string: 20-40 characters. Portal Destroyed. Title string.
+lost_legend_02.foStone=כעת יש לך יכולת לפתות ולכוון את האבן הראשונה.	### Short string: 20-40 characters. Informs the player that they can now control the First of Stone
+lost_legend_02.foStone.cage.title=האבן הראשונה שוחררה, אבל...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foStone.cage=החברה החדשה והגדולה שלך לא תוכל להצטרף אליך באופן מלא עד שהפורטל הסמוך יושמד. יש לזכור לחזור ל'ראשונה' ברגע שהפורטל איננו עוד.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.creeperBase=בסיס קטן|[divider]||[newline]||*[style.centered]||+[key.item.creeperSpawner]||*[style]||[divider]||[newline]|קריפרים כלואים בכלוב בבסיס זה. יש לשחרר אותם ולהשמיד את הפורטל כדי לייצר חברים נוספים.	### Moderate string: 40-60 characters. Informs the player that the creeper is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.creeperSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.zombieBase=בסיס קטן|[divider]||[newline]||*[style.centered]||+[key.item.zombieSpawner]||*[style]||[divider]||[newline]|זומבים כלואים בכלוב בבסיס הזה. יש לשחרר אותם ולהשמיד את הפורטל כדי לייצר חברים נוספים.	### Moderate string: 40-60 characters. Informs the player that the zombie is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][]|","|*[style.centered]|","|+[key.item.zombieSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.skeletonBase=בסיס קטן|[divider]||[newline]||*[style.centered]||+[key.item.skeletonSpawner]||*[style]||[divider]||[newline]|שלדים כלואים בכלוב בבסיס זה. יש לשחרר אותם ולהשמיד את הפורטל כדי לייצר חברים נוספים.	### Moderate string: 40-60 characters. Informs the player that the skeleton is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.skeletonSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.mossyBase=בסיס בינוני|[divider]||[newline]||*[style.centered]||+[key.item.supportGolemSpawner]||*[style]||[divider]||[newline]|גולמי טחב כלואים בכלוב בבסיס זה. יש לשחרר אותם ולהשמיד את הפורטל כדי לייצר חברים נוספים.	### Moderate string: 40-60 characters. Informs the player that the mossy golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.supportGolemSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.grindstoneBase=בסיס בינוני|[divider]||[newline]||*[style.centered]||+[key.item.cavalryGolemSpawner]||*[style]||[divider]||[newline]|גולמי גרינדסטון כלואים בכלוב בבסיס זה. יש לשחרר אותם ולהשמיד את הפורטל כדי לייצר חברים נוספים.	### Moderate string: 40-60 characters. Informs the player that the grindstone golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.cavalryGolemSpawner]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foBrickBase.title=ראשונים כלואים	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foBrickBase.message=הלבנה הראשונה כלואה בכלוב בבסיס זה. יש לשחרר אותה ולהשמיד את הפורטל, רק אז היא תוכל להצטרף למאבק.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foBrickBase=בסיס גדול|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstBrick]||*[style]||[divider]||[newline]|הלבנה הראשונה כלואה בכלוב בבסיס זה. יש לשחרר אותה ולהשמיד את הפורטל, רק אז היא תוכל להצטרף למאבק.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstBrick]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foOakBase.title=ראשונים כלואים	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foOakBase.message=האלון הראשון כלוא בכלוב בבסיס זה. יש לשחרר אותו ולהשמיד את הפורטל, רק אז הוא יוכל להצטרף למאבק.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foOakBase=בסיס גדול|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstOak]||*[style]||[divider]||[newline]|האלון הראשון כלוא בכלוב בבסיס זה. יש לשחרר אותו ולהשמיד את הפורטל, רק אז הוא יוכל להצטרף למאבק.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstOak]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foDioriteBase.title=ראשונים כלואים	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foDioriteBase.message=הדיוריט הראשון כלוא בכלוב בבסיס זה. יש לשחרר אותו ולהשמיד את הפורטל, רק אז הוא יוכל להצטרף למאבק.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foDioriteBase=בסיס גדול|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstDiorite]||*[style]||[divider]||[newline]|הדיוריט הראשון כלוא בכלוב בבסיס זה. יש לשחרר אותו ולהשמיד את הפורטל, רק אז הוא יוכל להצטרף למאבק.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstDiorite]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foStoneBase.title=ראשונים כלואים	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foStoneBase.message=האבן הראשונה כלואה בכלוב בבסיס זה. יש לשחרר אותה ולהשמיד את הפורטל, רק אז היא תוכל להצטרף למאבק.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foStoneBase=בסיס בינוני|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstStone]||*[style]||[divider]||[newline]|האבן הראשונה כלואה בכלוב בבסיס זה. יש לשחרר אותה ולהשמיד את הפורטל, רק אז היא תוכל להצטרף למאבק.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstStone]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.victory.title=ניצחון	###Tiny/Title string: 0-30 characters. Player wins
+lost_legend_02.victory=הבלתי שביר הובס. ברכותינו על הפרס הראוי ביותר.	###Short string: 20-40 characters. Success message for beating Unbreakable, a piglin boss, congratulations for earning the reward
+
+lost_legend_02.village.chest.collect.title=פרסי תיבה	###Tiny/Title String: 0-30 characters Title of the message showing the resources after opening the chest. 
+lost_legend_02.village.chest.collect=|[newline]|קיבלת |*[style.bold]|%1$d לאפיס|+[key.item.lapis]||*[style]| .	###Tiny/Title String: 0-30 characters. Message showing the resources earned from opening a chest{Placeholder="|[newline]|","|*[style.bold]|","|+[key.item.lapis]|","|*[style]|"}
+
+
+tips.lost_legend_02.description=יש להביס את הבלתי שביר תוך 60 דקות או פחות כדי לזכות בפרס.	##Description as seen from the loading screen. Long string: 60-250 characters

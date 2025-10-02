@@ -1,0 +1,100 @@
+{
+   "format_version": "1.14.0",
+   "sound_definitions": {
+      "BAE_cine_ll04_c01": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{f2f9eb59-b641-4b7c-bd9f-2c2625672625}",
+               "external_event_name": "event:/cinematics/ll04/cine_ll04_c01"
+            }
+         ],
+         "category": "cinematic"
+      },
+      "BAE_cine_ll04_c01_end": {
+         "actions": [
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 1.0,
+               "target": "global"
+            }
+         ],
+         "category": "param_change"
+      },
+      "BAE_cine_ll04_c01_stop": {
+         "actions": [
+            {
+               "action_type": "stop_event_on_target",
+               "name": "event:/cinematics/ll04/cine_ll04_c01",
+               "target": "global"
+            },
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 1.0,
+               "target": "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_cine_ll04_c02": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{2ad185f9-df4d-42f9-b4d4-1521d12cd88c}",
+               "external_event_name": "event:/cinematics/ll04/cine_ll04_c02"
+            }
+         ],
+         "category": "cinematic"
+      },
+      "BAE_cine_ll04_c02_stop": {
+         "actions": [
+            {
+               "action_type": "stop_event_on_target",
+               "name": "event:/cinematics/ll04/cine_ll04_c02",
+               "target": "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_ll04_saved_game_load": {
+         "actions": [
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 1.0,
+               "target": "global"
+            }
+         ],
+         "category": "param_change"
+      },
+      "BAE_ll04_saved_game_load_fountain_targeted": {
+         "actions": [
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 2.0,
+               "target": "global"
+            }
+         ],
+         "category": "param_change"
+      },
+      "BAE_mus_stinger_ll4_fountain_destroyed": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{20c18ee3-92df-414c-8047-be6eaebdee37}",
+               "external_event_name": "event:/music/stingers/mus_stinger_ll4_fountain_destroyed"
+            },
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 3.0,
+               "target": "global"
+            }
+         ],
+         "category": "music"
+      }
+   }
+}

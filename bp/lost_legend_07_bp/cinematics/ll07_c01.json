@@ -1,0 +1,2073 @@
+{
+   "audio_snapshot" : "snapshot:/cinematic/STATE_cinematic_nis",
+   "cine_id" : "ll07_c01",
+   "clips" : [
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s02",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 132,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 55.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s02",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 248,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 171,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "locator_name" : "tesselation",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 9,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s01",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 68,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 40.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s01",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 180,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : false,
+         "blend_in" : 0,
+         "camera_id" : "s06",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 260,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 55.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s06",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 1177,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s03.5",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 329,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 50.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s03.5",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 501,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s04",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 231,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 41.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s04",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 830,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s03",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 121,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 55.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s03",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 380,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s05",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 116,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 58.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s05",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 1061,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "camera_id" : "s06",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 260,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s06_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s06_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 1177,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s01",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 68,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.4899998307228088, 0.009999996051192284 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s01_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s01_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 180,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s02",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 132,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s02_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s02_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 248,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s03.5",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 329,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.5199999213218689, 0.0 ],
+            "P2" : [ 0.1000000014901161, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s03.5_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s03.5_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 501,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s04",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 198,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 0.4699999690055847, 0.9900000095367432 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s04_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s04_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 830,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s04",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 32,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.4550000131130219, 0.02999999932944775 ],
+            "P2" : [ 0.5149999856948853, 0.9549999833106995 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "2.3",
+         "pan_end_transform" : {
+            "locator_name" : "s04_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s04_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 1029,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s03",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 121,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s03_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s03_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 380,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s05",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 55,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 0.4700000286102295, 0.9900000095367432 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s05_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s05_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 1061,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "clip_type" : "screen_text",
+         "do_debug_draw" : false,
+         "duration" : 1581,
+         "enabled" : false,
+         "locked_for_edit" : false,
+         "name" : "[REF]Candidates:: 0:Stage",
+         "row_index" : 0,
+         "start_time" : 0,
+         "text" : ""
+      },
+      {
+         "audio_event_on_skip" : "BAE_cine_ll07_c01_stop",
+         "audio_event_on_start" : "BAE_cine_ll07_c01",
+         "audio_event_on_stop" : "BAE_cine_ll07_c01_end",
+         "clip_type" : "audio_clip",
+         "do_debug_draw" : false,
+         "duration" : 1567,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "Audio Track - Should never run to the end of the sequence",
+         "row_index" : 2,
+         "start_time" : 0
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "hud_visibility_clip",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 1581,
+         "enabled" : true,
+         "hud_visibility" : "hidden",
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "HIDE HUD - Hidden for NISs",
+         "out_duration" : 0,
+         "row_index" : 1,
+         "start_time" : 0,
+         "toggle_state" : ""
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 18,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 180,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 180,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 0,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 60,
+         "enabled" : false,
+         "in_duration" : 60,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 1377,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 198,
+         "enabled" : true,
+         "in_duration" : 60,
+         "locked_for_edit" : false,
+         "name" : "[FTB] Nis Normal in - Quick Out",
+         "out_duration" : 120,
+         "row_index" : 6,
+         "start_time" : 1377,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 198,
+         "enabled" : true,
+         "in_duration" : 30,
+         "locked_for_edit" : false,
+         "name" : "[FTB] Lost Legend FTB - Starts ON always",
+         "out_duration" : 18,
+         "row_index" : 6,
+         "start_time" : 0,
+         "toggle_state" : "off"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 18,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 1437,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 120,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 1455,
+         "toggle_state" : "none"
+      },
+      {
+         "clip_type" : "transition_clip",
+         "do_debug_draw" : false,
+         "duration" : 120,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "[ Transition Cam :: OUT NIS Quick ]",
+         "rate" : 0.2000000029802322,
+         "row_index" : 7,
+         "start_time" : 1455,
+         "time_to_reach_rate" : 0.3000000119209290,
+         "transition_out" : true
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "   TP P1_1",
+         "row_index" : 15,
+         "snap_to_ground" : true,
+         "start_time" : 79,
+         "transform" : {
+            "locator_name" : "p1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player1",
+               "optional" : false
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player2",
+               "optional" : true
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player3",
+               "optional" : true
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player4",
+               "optional" : true
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "pigGoldMine" ],
+               "index" : "mine",
+               "optional" : false
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : -1.0,
+         "name" : "  AUDITION PLAYERS",
+         "offset" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : true,
+         "row_index" : 11,
+         "start_time" : 20
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 1383,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "PLAYER 1",
+         "row_index" : 14,
+         "start_time" : 0
+      },
+      {
+         "archetype" : "badger:mob_creeper",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 979,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "Creeper",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 22,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 145,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "creeper1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "charge_tell_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  charge_tell_a",
+         "row_index" : 24,
+         "start_time" : 1085,
+         "trigger_parents" : false
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 31,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 15,
+         "should_pathfind" : false,
+         "start_time" : 495,
+         "transform" : {
+            "locator_name" : "p1_4",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 79,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 15,
+         "should_pathfind" : false,
+         "start_time" : 180,
+         "transform" : {
+            "locator_name" : "p1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 354,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "stunned",
+         "locked_for_edit" : false,
+         "name" : "stunned",
+         "row_index" : 21,
+         "start_time" : 1023
+      },
+      {
+         "animation" : "fe_champion_idle",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.2000000029802322,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  fe_champion_idle",
+         "row_index" : 17,
+         "start_time" : 913,
+         "trigger_parents" : false
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 29,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 23,
+         "should_pathfind" : false,
+         "start_time" : 480,
+         "transform" : {
+            "locator_name" : "creeper1_4",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 150,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "not impressed",
+         "locked_for_edit" : false,
+         "name" : "not impressed",
+         "row_index" : 17,
+         "start_time" : 145
+      },
+      {
+         "clip_type" : "rotate_entity",
+         "do_debug_draw" : false,
+         "duration" : 31,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "forward_transform" : {
+            "entity_id" : "mine",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "locked_for_edit" : false,
+         "look_at_id" : "mine",
+         "name" : "",
+         "row_index" : 10,
+         "start_time" : 1054
+      },
+      {
+         "animation" : "tiger_run_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  tiger_run_a",
+         "row_index" : 16,
+         "start_time" : 495,
+         "trigger_parents" : false
+      },
+      {
+         "archetype_hint" : "badger:mob_creeper",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 63,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "face_expression" : "preexplode",
+         "locked_for_edit" : false,
+         "name" : "happy",
+         "row_index" : 28,
+         "start_time" : 1010
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 212,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "incredulous",
+         "locked_for_edit" : false,
+         "name" : "worried",
+         "row_index" : 21,
+         "start_time" : 701
+      },
+      {
+         "animation" : "tiger_run_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  tiger_run_a",
+         "row_index" : 16,
+         "start_time" : 334,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "tiger_idle_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  tiger_idle_b",
+         "row_index" : 16,
+         "start_time" : 526,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_additive_inquisitive_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  cine_additive_inquisitive_a",
+         "row_index" : 17,
+         "start_time" : 490,
+         "trigger_parents" : false
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 112,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "determined",
+         "locked_for_edit" : false,
+         "name" : "determined",
+         "row_index" : 20,
+         "start_time" : 589
+      },
+      {
+         "clip_type" : "rotate_entity",
+         "do_debug_draw" : false,
+         "duration" : 7,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "forward_transform" : {
+            "locator_name" : "creeper1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 24,
+         "start_time" : 509
+      },
+      {
+         "clip_type" : "rotate_entity",
+         "do_debug_draw" : false,
+         "duration" : 21,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "forward_transform" : {
+            "locator_name" : "creeper1_4",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 23,
+         "start_time" : 878
+      },
+      {
+         "animation" : "behavior_scared_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  behavior_scared_a",
+         "row_index" : 25,
+         "start_time" : 591,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "rotate_entity",
+         "do_debug_draw" : false,
+         "duration" : 21,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "forward_transform" : {
+            "locator_name" : "p1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 15,
+         "start_time" : 1029
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 79,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 15,
+         "should_pathfind" : false,
+         "start_time" : 340,
+         "transform" : {
+            "locator_name" : "p1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "behavior_walk_happy_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  behavior_walk_happy_a",
+         "row_index" : 24,
+         "start_time" : 926,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "charge_tell_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  charge_tell_a",
+         "row_index" : 24,
+         "start_time" : 975,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "destroy_entity",
+         "despawn" : false,
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "mine",
+         "fixup_ids_hack" : true,
+         "locked_for_edit" : false,
+         "name" : "Destroy Mine",
+         "row_index" : 26,
+         "start_time" : 1116
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 114,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 23,
+         "should_pathfind" : false,
+         "start_time" : 1010,
+         "transform" : {
+            "locator_name" : "creeper1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 102,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 23,
+         "should_pathfind" : false,
+         "start_time" : 180,
+         "transform" : {
+            "locator_name" : "creeper1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "set_time",
+         "do_debug_draw" : false,
+         "duration" : 172,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 10,
+         "should_reset" : false,
+         "start_time" : 79,
+         "time" : 23900
+      },
+      {
+         "camera_id" : "s03.5",
+         "clip_type" : "camera_fov_change",
+         "do_debug_draw" : false,
+         "duration" : 267,
+         "enabled" : true,
+         "fov_end" : 1.221730589866638,
+         "fov_start" : 0.8726646304130554,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.5649998784065247, 0.01000000722706318 ],
+            "P2" : [ 0.5500000119209290, 0.9499999880790710 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 10,
+         "start_time" : 501
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 82,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 23,
+         "should_pathfind" : false,
+         "start_time" : 347,
+         "transform" : {
+            "locator_name" : "creeper1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "rotate_entity",
+         "do_debug_draw" : false,
+         "duration" : 4,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "forward_transform" : {
+            "locator_name" : "p1_4",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 15,
+         "start_time" : 527
+      },
+      {
+         "animation" : "charge_tell_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  charge_tell_a",
+         "row_index" : 23,
+         "start_time" : 710,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "charge_tell_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  charge_tell_a",
+         "row_index" : 25,
+         "start_time" : 509,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "behavior_walk_scared_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  behavior_scared_a",
+         "row_index" : 25,
+         "start_time" : 546,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "charge_tell_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  charge_tell_a",
+         "row_index" : 24,
+         "start_time" : 1010,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "set_gameplay_camera_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "",
+         "pitch" : 70.0,
+         "row_index" : 3,
+         "start_time" : 1309,
+         "yaw" : -90.0
+      },
+      {
+         "audio_event_on_skip" : "",
+         "audio_event_on_start" : "",
+         "audio_event_on_stop" : "",
+         "clip_type" : "audio_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "save4",
+         "row_index" : 5,
+         "start_time" : 623
+      },
+      {
+         "audio_event_on_skip" : "",
+         "audio_event_on_start" : "",
+         "audio_event_on_stop" : "",
+         "clip_type" : "audio_clip",
+         "do_debug_draw" : false,
+         "duration" : 64,
+         "enabled" : false,
+         "locked_for_edit" : false,
+         "name" : "run_a",
+         "row_index" : 26,
+         "start_time" : 405
+      },
+      {
+         "animation" : "charge_tell_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.1000000014901161,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  charge_tell_a",
+         "row_index" : 24,
+         "start_time" : 347,
+         "trigger_parents" : false
+      },
+      {
+         "audio_event_on_skip" : "",
+         "audio_event_on_start" : "",
+         "audio_event_on_stop" : "",
+         "clip_type" : "audio_clip",
+         "do_debug_draw" : false,
+         "duration" : 78,
+         "enabled" : false,
+         "locked_for_edit" : false,
+         "name" : "Charge Tell A",
+         "row_index" : 25,
+         "start_time" : 347
+      },
+      {
+         "animation" : "run_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.1000000014901161,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  run_a",
+         "row_index" : 24,
+         "start_time" : 405,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "run_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  run_a",
+         "row_index" : 24,
+         "start_time" : 480,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "charge_tell_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  charge_tell_a",
+         "row_index" : 25,
+         "start_time" : 234,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "behavior_walk_scared_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  behavior_scared_a",
+         "row_index" : 25,
+         "start_time" : 288,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "behavior_walk_scared_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  behavior_scared_a",
+         "row_index" : 24,
+         "start_time" : 429,
+         "trigger_parents" : false
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 294,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "angry shout",
+         "locked_for_edit" : false,
+         "name" : "angry shout",
+         "row_index" : 21,
+         "start_time" : 295
+      },
+      {
+         "archetype_hint" : "badger:mob_creeper",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 885,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "face_expression" : "scared",
+         "locked_for_edit" : false,
+         "name" : "scared",
+         "row_index" : 28,
+         "start_time" : 38
+      },
+      {
+         "archetype_hint" : "badger:mob_creeper",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 3,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "face_expression" : "hard blink",
+         "locked_for_edit" : false,
+         "name" : "hard blink",
+         "row_index" : 28,
+         "start_time" : 1007
+      },
+      {
+         "archetype_hint" : "badger:mob_creeper",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 80,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "face_expression" : "happy",
+         "locked_for_edit" : false,
+         "name" : "happy",
+         "row_index" : 28,
+         "start_time" : 926
+      },
+      {
+         "archetype_hint" : "badger:mob_creeper",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 3,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "face_expression" : "hard blink",
+         "locked_for_edit" : false,
+         "name" : "hard blink",
+         "row_index" : 28,
+         "start_time" : 923
+      },
+      {
+         "animation" : "charge_tell_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "creeper1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  charge_tell_a",
+         "row_index" : 24,
+         "start_time" : 878,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_cine_explosion_cover",
+         "locked_for_edit" : false,
+         "name" : "fx_cine_creeper_explosion",
+         "row_index" : 28,
+         "start_time" : 1132,
+         "transform" : {
+            "locator_name" : "fx_explosion_0",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "cine_additive_cheer_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  cine_additive_cheer_a",
+         "row_index" : 16,
+         "start_time" : 419,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_additive_cheer_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  cine_additive_cheer_a",
+         "row_index" : 16,
+         "start_time" : 282,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_additive_inquisitive_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.2000000029802322,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  cine_additive_inquisitive_a",
+         "row_index" : 16,
+         "start_time" : 830,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_additive_inquisitive_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.1000000014901161,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  cine_additive_inquisitive_a",
+         "row_index" : 15,
+         "start_time" : 786,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "run_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.9686275124549866, 0.5906387567520142, 0.3176470100879669, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : false,
+         "entity_id" : "tiger",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Tiger:tiger_roar",
+         "row_index" : 18,
+         "start_time" : 527,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "fe_guardian_idle",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  fe_champion_idle",
+         "row_index" : 17,
+         "start_time" : 531,
+         "trigger_parents" : false
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8225806355476379, 0.0, 0.7990785837173462, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 110,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "determined",
+         "locked_for_edit" : false,
+         "name" : "determined",
+         "row_index" : 20,
+         "start_time" : 913
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "cavalry" ],
+               "index" : "tiger",
+               "optional" : false
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : 5.0,
+         "name" : "AUD: Mount",
+         "offset" : {
+            "locator_name" : "p1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : false,
+         "row_index" : 16,
+         "start_time" : 105
+      },
+      {
+         "animation" : "tiger_roar",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  tiger_roar",
+         "row_index" : 17,
+         "start_time" : 1050,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_cine_creeper_explosion",
+         "locked_for_edit" : false,
+         "name" : "fx_cine_creeper_explosion",
+         "row_index" : 27,
+         "start_time" : 1116,
+         "transform" : {
+            "locator_name" : "creeper1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "camera_shake",
+         "do_debug_draw" : false,
+         "duration" : 61,
+         "enabled" : true,
+         "frequency" : 0.50,
+         "intensity" : 1.0,
+         "intensity_curve" : {
+            "blend_in" : {
+               "P0" : [ 0.0, 0.0 ],
+               "P1" : [ 0.1000000685453415, 0.8449999690055847 ],
+               "P2" : [ 0.2049999684095383, 0.9599999189376831 ],
+               "P3" : [ 1.0, 1.0 ]
+            },
+            "blend_in_duration" : 0.05000000074505806,
+            "blend_out" : {
+               "P0" : [ 0.0, 1.0 ],
+               "P1" : [ 0.750, 0.750 ],
+               "P2" : [ 0.250, 0.250 ],
+               "P3" : [ 1.0, 0.0 ]
+            },
+            "blend_out_duration" : 0.6999999880790710
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 12,
+         "start_time" : 1116
+      },
+      {
+         "animation" : "roar",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.9686275124549866, 0.5906387567520142, 0.3176470100879669, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "tiger",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Tiger:tiger_roar",
+         "row_index" : 18,
+         "start_time" : 1050,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "locked_for_edit" : false,
+         "name" : "  TP2_1",
+         "row_index" : 32,
+         "snap_to_ground" : true,
+         "start_time" : 1437,
+         "transform" : {
+            "locator_name" : "player2_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player3",
+         "locked_for_edit" : false,
+         "name" : "  TP3_1",
+         "row_index" : 33,
+         "snap_to_ground" : true,
+         "start_time" : 1437,
+         "transform" : {
+            "locator_name" : "player3_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player4",
+         "locked_for_edit" : false,
+         "name" : "  TP4_1",
+         "row_index" : 34,
+         "snap_to_ground" : true,
+         "start_time" : 1437,
+         "transform" : {
+            "locator_name" : "player4_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "locked_for_edit" : false,
+         "name" : "  TP2_1",
+         "row_index" : 31,
+         "snap_to_ground" : true,
+         "start_time" : 79,
+         "transform" : {
+            "locator_name" : "player2_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "locked_for_edit" : false,
+         "name" : "  TP3_1",
+         "row_index" : 32,
+         "snap_to_ground" : true,
+         "start_time" : 79,
+         "transform" : {
+            "locator_name" : "player3_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player4",
+         "locked_for_edit" : false,
+         "name" : "  TP4_1",
+         "row_index" : 33,
+         "snap_to_ground" : true,
+         "start_time" : 79,
+         "transform" : {
+            "locator_name" : "player4_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      }
+   ],
+   "extra_cast" : null,
+   "extra_entity_ids" : null,
+   "extra_world_requests" : null,
+   "interrupts_vo_sequences" : true,
+   "locators" : [
+      {
+         "attach_to_id" : "",
+         "locator_name" : "creeper1_1",
+         "rotation" : [ 0.0, 32.0, 0.0 ],
+         "translation" : [ -0.7990646958351135, 1.004528045654297, -1.921447753906250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "creeper1_2",
+         "rotation" : [ 0.0, -158.0, -0.0 ],
+         "translation" : [ -7.633633613586426, 1.254528045654297, 6.660644531250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "creeper1_3",
+         "rotation" : [ 0.0, -143.0, -0.0 ],
+         "translation" : [ 1.532265305519104, 1.004539489746094, -1.794525146484375 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "creeper1_4",
+         "rotation" : [ 0.0, -140.0, -0.0 ],
+         "translation" : [ -1.061412334442139, 1.004539489746094, 0.2113342285156250 ]
+      },
+      {
+         "attach_to_id" : "mine",
+         "locator_name" : "creeper1_5",
+         "rotation" : [ 0.0, -125.0, -0.0 ],
+         "translation" : [ -0.2353782653808594, 0.1000000014901161, 0.2000000029802322 ]
+      },
+      {
+         "attach_to_id" : "mine",
+         "locator_name" : "fx_explosion",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -0.4000000059604645, 2.900000095367432, 1.100000023841858 ]
+      },
+      {
+         "attach_to_id" : "mine",
+         "locator_name" : "fx_explosion_0",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -1.399999976158142, 2.0, 5.0 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p1_1",
+         "rotation" : [ 0.0, 34.0, 0.0 ],
+         "translation" : [ 3.927230358123779, 1.004539489746094, -3.44396972656250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p1_2",
+         "rotation" : [ 0.0, -180.0, -0.0 ],
+         "translation" : [ -6.000787258148193, 1.004524230957031, 10.43365478515625 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p1_3",
+         "rotation" : [ 0.0, -180.0, -0.0 ],
+         "translation" : [ 3.450287342071533, 1.004539489746094, 0.942321777343750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p1_4",
+         "rotation" : [ -0.0, 123.0, 0.0 ],
+         "translation" : [ 1.352360367774963, 1.299999952316284, -1.060607910156250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p1_5",
+         "rotation" : [ -0.0, 145.0, 0.0 ],
+         "translation" : [ 1.352360367774963, 2.900000095367432, -1.060607910156250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "player2_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -41.05695343017578, -5.995468139648438, 3.426696777343750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "player2_2",
+         "rotation" : [ 0.0, -95.0, -0.0 ],
+         "translation" : [ -2.172503232955933, 1.004531860351562, -1.37683105468750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "player3_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -40.51922225952148, -5.995464324951172, 2.987731933593750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "player3_2",
+         "rotation" : [ 0.0, -86.0, -0.0 ],
+         "translation" : [ 6.525493144989014, 1.004535675048828, 2.966003417968750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "player4_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -43.02612686157227, -5.995471954345703, 5.743469238281250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "player4_2",
+         "rotation" : [ 0.0, -86.0, -0.0 ],
+         "translation" : [ -4.116306781768799, 1.004531860351562, 3.448303222656250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01_1",
+         "rotation" : [ -5.0, 70.0, 0.0 ],
+         "translation" : [ -7.535095214843750, 1.672275543212891, 2.8557128906250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01_2",
+         "rotation" : [ -20.0, 144.0, 0.0 ],
+         "translation" : [ -7.53503417968750, 1.672283172607422, 2.855651855468750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01l_1",
+         "rotation" : [ -12.0, -138.0, -0.0 ],
+         "translation" : [ 3.829879760742188, 1.851783752441406, -2.517761230468750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01l_2",
+         "rotation" : [ -7.0, -125.0, -0.0 ],
+         "translation" : [ 5.546646118164062, 1.740089416503906, -6.872375488281250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01l_3",
+         "rotation" : [ -7.0, 166.0, 0.0 ],
+         "translation" : [ 5.546661376953125, 1.740093231201172, -6.872375488281250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s02_1",
+         "rotation" : [ -6.0, -176.0, -0.0 ],
+         "translation" : [ -3.262145996093750, 1.975509643554688, 0.52575683593750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s02_2",
+         "rotation" : [ -8.0, -136.0, -0.0 ],
+         "translation" : [ -0.912902832031250, 1.975505828857422, 2.046691894531250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s03.5_1",
+         "rotation" : [ 5.0, 44.0, -0.0 ],
+         "translation" : [ -7.41467285156250, 1.989425659179688, 14.523925781250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s03.5_2",
+         "rotation" : [ 18.0, 29.0, -0.0 ],
+         "translation" : [ -20.14416503906250, 16.24378585815430, 8.180145263671875 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s03_1",
+         "rotation" : [ 1.0, 93.0, -0.0 ],
+         "translation" : [ -5.0964355468750, 2.454658508300781, -0.417480468750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s03_2",
+         "rotation" : [ 1.0, 66.0, -0.0 ],
+         "translation" : [ -4.6503906250, 2.454658508300781, 2.369781494140625 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s04_1",
+         "rotation" : [ 25.0, 164.0, -0.0 ],
+         "translation" : [ -2.27673339843750, 5.008403778076172, -7.02868652343750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s04_2",
+         "rotation" : [ 24.0, 165.0, -0.0 ],
+         "translation" : [ -2.17639160156250, 4.839416503906250, -6.654632568359375 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s04_3",
+         "rotation" : [ 37.0, 159.0, -0.0 ],
+         "translation" : [ -2.17639160156250, 4.839420318603516, -6.654724121093750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s05_1",
+         "rotation" : [ 0.0, 21.0, 0.0 ],
+         "translation" : [ -3.61486816406250, 2.837760925292969, 8.433593750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s05_2",
+         "rotation" : [ -7.0, 20.0, 0.0 ],
+         "translation" : [ -2.49304199218750, 2.285388946533203, -8.8435058593750 ]
+      },
+      {
+         "attach_to_id" : "mine",
+         "locator_name" : "s06_1",
+         "rotation" : [ 46.0, 38.0, -0.0 ],
+         "translation" : [ -8.6398925781250, 17.10961151123047, 10.9475097656250 ]
+      },
+      {
+         "attach_to_id" : "mine",
+         "locator_name" : "s06_2",
+         "rotation" : [ 46.0, 38.0, -0.0 ],
+         "translation" : [ -7.68762207031250, 15.47693634033203, 9.709411621093750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "tesselation",
+         "rotation" : [ 90.0, 180.0, 0.0 ],
+         "translation" : [ -2.301086425781250, 18.45823287963867, -7.111511230468750 ]
+      }
+   ],
+   "max_distance" : -1.0,
+   "proximity_range" : 200.0,
+   "requires_watcher" : false,
+   "sharing_policy" : "proximity",
+   "skip_condition_variable" : "",
+   "skip_to_cinematic" : "default_skip_cinematic",
+   "skippable" : true,
+   "stage" : "",
+   "version" : 9,
+   "wants_skip_queue" : true
+}

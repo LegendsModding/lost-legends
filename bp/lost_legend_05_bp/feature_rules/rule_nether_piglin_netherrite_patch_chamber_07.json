@@ -1,0 +1,46 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "badger:rule_nether_piglin_netherrite_patch_chamber_07",
+      "places_feature": "badger:feature_nether_piglin_netherrite_patches_scatter"
+    },
+    "conditions": {
+      "enabled": true,
+      "placement_pass": 4,
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "nether_piglin_chamber_07"
+            }
+
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": "math.random(2,6)",
+      "scatter_chance": 100,
+      //"early_out": "q.water_distance(v.scatteredx, v.scatteredz) <= 2",
+      "coordinate_eval_order": "xzy",
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          3,
+          12
+        ]
+      },
+      "y": "q.heightmap(v.worldx, v.worldz) - 1",
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          3,
+          12
+        ]
+      }
+    }
+  }
+}

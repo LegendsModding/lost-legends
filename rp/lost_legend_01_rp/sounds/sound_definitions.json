@@ -1,0 +1,93 @@
+{
+   "format_version" : "1.14.0",
+   "sound_definitions" : {     
+      "BAE_cine_ll01_c01" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{8fd358e3-6bba-4b10-bf8d-ddc054e9b505}",
+               "external_event_name" : "event:/cinematics/ll01/cine_ll01_c01"
+            }
+         ],
+         "category" : "cinematic"
+      },
+      "BAE_cine_ll01_c01_end" : {
+         "actions" : [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_cine_ll01_c01_stop" : {
+         "actions" : [
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/cinematics/ll01/cine_ll01_c01",
+               "target" : "global"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_ll01_saved_game_load" : {
+         "actions" : [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_mus_stinger_ll1_normal_wave_complete" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{89655cfc-eaba-40d1-8dc9-974efc29ae0d}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll1_normal_wave_complete"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_mus_stinger_ll1_special_wave_complete" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{f67e1f4f-1964-4586-a34b-5131ee5ff8a1}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll1_special_wave_complete"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_cine_ll01_c02" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{950932a2-26a9-4c37-ab5e-6a2a918381c9}",
+               "external_event_name" : "event:/cinematics/ll01/cine_ll01_c02"
+            }
+         ],
+         "category" : "cinematic"
+      },
+      "BAE_cine_ll01_c02_stop" : {
+         "actions" : [
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/cinematics/ll01/cine_ll01_c02",
+               "target" : "global"
+            }
+         ],
+         "category" : "stop_event"
+      }
+   }
+}

@@ -1,0 +1,144 @@
+{
+   "format_version" : "1.10.0",
+   "particle_effect" : {
+      "description" : {
+         "identifier" : "badger:fx_block_leaves_red_halloween",
+         "basic_render_parameters" : {
+            "materials_list" : [ "mat_badger_fx_cutout_square_spinning" ]
+         },
+         "optimizations" : {
+            "suspend_distance" : 70.0
+         }
+      },
+      "components" : {
+         "badger:particle_advanced_motion_dynamic" : {
+            "integration_mode" : "velocity",
+            "linear_velocity" : [
+               "(variable.motion_x * 2.75) * (query.particle_random_1 * (query.particle_random_2 > 0.5 ? 1.0 : -1.0))",
+               "(variable.motion_y * (query.particle_random_1) - 0.75)",
+               "(variable.motion_x * 2.75) * (query.particle_random_1 * (query.particle_random_3 > 0.5 ? 1.0 : -1.0))"
+            ]
+         },
+         "badger:particle_appearance_billboard" : {
+            "size" : [
+               "math.lerp(0.2,0.12,query.particle_normalized_age)",
+               "math.lerp(0.2,0.12,query.particle_normalized_age)"
+            ],
+            "flipbook" : {
+               "layout" : {
+                  "columns_count" : 8,
+                  "frame_end" : 63,
+                  "rows_count" : 8
+               },
+               "time_integration" : {
+                  "cycles_count" : 2
+               }
+            }
+         },
+         "minecraft:emitter_rate_camera" : {
+            "boost_rate" : "math.lerp(0.2, 0.11, query.emitter_random_1)",
+            "camera_reset_distance" : 66.0,
+            "camera_trigger_distance" : 62.0,
+            "instant_particles_count" : "math.lerp(0, 1.51, query.emitter_random_2)",
+            "max_particles" : 15
+         },
+         "minecraft:emitter_shape_box" : {
+            "direction_mode" : "custom",
+            "half_dimensions" : [ 0.75, 0.5, 0.75 ]
+         },
+         "minecraft:particle_appearance_tinting" : {
+            "base_color" : [ 0.424, 0.069, 0.069, 1.0 ]
+         },
+         "minecraft:particle_initial_spin" : {
+            "rotation" : "math.floor(math.random(0.0, 3.99)) * 90.0"
+         },
+         "minecraft:particle_lifetime_expression" : {
+            "max_lifetime" : "math.random(5.2, 6.2)"
+         }
+      },
+      "curves" : {
+         "variable.motion_x" : {
+            "control_points" : [
+               {
+                  "position" : [ 0.0, 0.009 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 0.17, 0.988 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 0.376, -0.994 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 0.635, 0.982 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 0.825, -1.0 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 1.0, 0.009 ],
+                  "tangent_a" : [ 0.039, 0.348 ],
+                  "tangent_b" : [ -0.039, -0.348 ]
+               }
+            ],
+            "input" : "query.particle_normalized_age",
+            "type" : "hermite"
+         },
+         "variable.motion_y" : {
+            "control_points" : [
+               {
+                  "position" : [ 0.0, -1.023 ],
+                  "tangent_a" : [ 0.167, 0.0 ],
+                  "tangent_b" : [ -0.167, 0.0 ]
+               },
+               {
+                  "position" : [ 0.15, 0.003 ],
+                  "tangent_a" : [ 0.08, 0.0 ],
+                  "tangent_b" : [ -0.08, 0.0 ]
+               },
+               {
+                  "position" : [ 0.273, -1.006 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 0.403, 0.003 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 0.539, -1.006 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 0.665, 0.003 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 0.797, -1.006 ],
+                  "tangent_a" : [ 0.1, 0.0 ],
+                  "tangent_b" : [ -0.1, 0.0 ]
+               },
+               {
+                  "position" : [ 1.0, -1.012 ],
+                  "tangent_a" : [ 0.069, -0.041 ],
+                  "tangent_b" : [ -0.069, 0.041 ]
+               }
+            ],
+            "input" : "query.particle_normalized_age",
+            "type" : "hermite"
+         }
+      }
+   }
+}

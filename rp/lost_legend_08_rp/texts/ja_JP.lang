@@ -1,0 +1,107 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #		- add them in alphabetical order to minimize merge conflicts
+## 03 #		- use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #		- when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #			resources.wood.name=Wood	### The name of the Wood resource the player harvests from trees.
+## 06 #		- if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #		- if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #		- if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # 	Arguments:
+## 11 #		- %1$s will be replaced by arguments passed contextually by the system.
+## 12 #		- %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #		- $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #		-|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #		-|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #		- Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #		- Always have three ### after strings. Also only use a 'TAB' not spaces.
+## 19 #		- String Lengths
+## 20 #		- Tiny/Title string: 0-30 characters.
+## 21 #		- Short string: 20-40 characters.
+## 22 #		- Moderate string: 40-60 characters.
+## 23 #		- Long string: 60-250 characters.
+## 24 #- Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_08.title=ブタさんの飛ぶ頃に	### Tiny/Title string: 0-30 characters. Title of the lost legend. When pigs fly, this is similar to being able to achieve the impossible.
+lost_legend_08.marketplaceDescription=この伝説では、コロシアムで 10 ウェーブの樽投げピグリンと戦います。最後まで生き残って、エメラルド チーターのマウント スキンを獲得しましょう。	### Long string: 60-250 characters. Marketplace description describing battle against piglins that are thrown into an colosseum. The reward is called the Emerald Cheetah.
+lost_legend_08.objective=ピグリンたちの 10 ウェーブを撃退してコロシアムから脱出しよう。	### Moderate string: 40-60 characters. Playes must defeat wave 10 in order to win.
+lost_legend_08.reward.title=エメラルド チーター	### Tiny/Title string: 0-30 characters.  Name of the reward, Emerald Cheetah
+lost_legend_08.objective.title=コロシアムを生き残る	### Tiny/Title string: 0-30 characters. Title text.
+lost_legend_08.objective.message=ピグリンたちの 10 ウェーブを撃退してコロシアムから脱出しよう。	### Moderate string: 40-60 characters. Playes must defeat wave 10 in order to win.
+lost_legend_08.victory.title=英雄的な勝利	### Tiny/Title string: 0-30 characters. Title text for winning
+lost_legend_08.victory.message=コロシアムで勝利しました! 	### Short string: 20-40 characters.  The colosseum is the location of battle. The player was able to defeat it.
+lost_legend_08.defeat.title=勇敢にがんばったが...	### Tiny/Title string: 0-30 characters. Title string for failure message
+lost_legend_08.defeat.message=コロシアムで敗北しました。けど、伝説は何度でも語られます。再挑戦しよう! 	### Long string: 60-250 characters. The player has been defeated, they can try again.
+lost_legend_08.soft_failure.title=粘り強いがんばり	### Tiny/Title string: 0-30 characters. Title text. Means to have a good attempt.
+lost_legend_08.soft_failure.message=コロシアムで %1$d ウェーブ耐え抜くことができました。	### Moderate string: 40-60 characters. The players managed to survive up to a certain wave before being defeated. 
+lost_legend_08.completion.title=10 ウェーブ突破!	### Tiny/Title string: 0-30 characters. Title for success message, 10 waves defeated.
+lost_legend_08.completion.message=全 10 ウェーブを生き抜きました! 戦いを続けて、どこまで行けるか試してみてください。|[space]||[space]|コロシアムの中央にある宝箱を開けるといつでも退出でき、報酬を受け取ることができます。	### Long string: 60-250 characters. 
+lost_legend_08.instructions.title=コロシアムへようこそ	### Tiny/Title string: 0-30 characters. Title for welcome message upon entering the colosseum.
+lost_legend_08.instructions.message=ピグリンのウェーブを次々と撃退していきましょう。|[space]||[space]|各ウェーブの後には、報酬を選ぶことができます。選んだ後に次のウェーブが始まります。|[space]||[space]|10 ウェーブを生き抜くと、コロシアムから退出するか、さらに多くのウェーブと戦い続けるかを選べます。	### Long string: 60-250 characters. Instructions and description of what the player is going to experience in the lost legend.
+lost_legend_08.chest.title=受け取ったバフ	### Tiny/Title string: 0-30 characters. Title for when player has selected a buff.
+lost_legend_08.chest.message=%1 $s レベル%2 $s: %3 $s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.combatChestProximity.title=攻撃の宝箱	### Tiny/Title string: 0-30 characters. Title for when the player is beside the Combat Chest. The chest contains buffs that aid in offense.
+lost_legend_08.combatChestProximity.message=%1 $s レベル%2 $s: %3 $s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.combatChestOpened.title=攻撃の宝箱を開く	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Combat Chest.
+lost_legend_08.defenseChestProximity.title=防御の宝箱	### Tiny/Title string: 0-30 characters.  Title for when the player is beside the Defense Chest. The chest contains buffs that aid in defense.
+lost_legend_08.defenseChestProximity.message=%1 $s レベル%2 $s: %3 $s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.defenseChestOpened.title=防御の宝箱を開く	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Defense Chest.
+lost_legend_08.utilityChestProximity.title=ユーティリティ宝箱	### Tiny/Title string: 0-30 characters. Title for when the player is beside the Utility Chest. The chest contains useful buffs that cannot be categorized in either the defense or combat chests.
+lost_legend_08.utilityChestProximity.message=%1 $s レベル%2 $s: %3 $s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.utilityChestOpened.title=ユーティリティ宝箱を開く	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Utility Chest.
+lost_legend_08.wavecounter.title=ウェーブ カウント	### Tiny/Title string: 0-30 characters. Title message for which wave is currently active.
+lost_legend_08.wavecounter.message=%1$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.all_stats_output.title=有効なバフ	### Tiny/Title string: 0-30 characters. Title message for window that shows active buffs.
+lost_legend_08.all_stats_output.message=%1$s %2$s %3$s |[newline]|%4$s %5$s %6$s |[newline]|%7$s %8$s %9$s |[newline]|%10$s %11$s %12$s |[newline]|%13$s %14$s %15$s |[newline]|%16$s %17$s %18$s |[newline]|%19$s %20$s %21$s |[newline]|%22$s %23$s %24$s |[newline]|%25$s %26$s %27$s |[newline]|%28$s %29$s %30$s |[space]|ウェーブを撃退 %31$s/10	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.all_stats_endless_output.message=%1$s %2$s %3$s |[newline]|%4$s %5$s %6$s |[newline]|%7$s %8$s %9$s |[newline]|%10$s %11$s %12$s |[newline]|%13$s %14$s %15$s |[newline]|%16$s %17$s %18$s |[newline]|%19$s %20$s %21$s |[newline]|%22$s %23$s %24$s |[newline]|%25$s %26$s %27$s |[newline]|%28$s %29$s %30$s |[space]|ウェーブを撃退 %31$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.victoryChestProximity.title=勝利の宝箱	### Tiny/Title string: 0-30 characters. Title name for the Victory Chest
+lost_legend_08.victoryChestProximity.message=ウェーブを 10 クリアするとアンロックされます。	### Short string: 20-40 characters. Message that appears when the player is near the exit chest, but it's still locked.
+lost_legend_08.victoryChestUnlocked.message=おめでとうございます! このチェストを操作して、失われた伝説を終わらせましょう。	### Long string: 60-250 characters. Message that appears when the player can interact with the exit chest and can end the legend.
+lost_legend_08.marketplaceReward.title=おめでとうございます!	### Tiny/Title string: 0-30 characters. Victory message title.
+lost_legend_08.marketplaceReward.message=マーケットプレイスから報酬を獲得できます。	### Moderate string: 40-60 characters. Victory message saying the player can get their reward from the marketplace.
+lost_legend_08.first_wave_defeated.title=敵のウェーブを撃破した	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_wave_defeated.message=報酬の宝箱を 1 個選んでください。	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.pick_first_buff.title=バフを 1 個選んでください	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.pick_first_buff.message=倒した各ウェーブから 1 つの報酬がもらえます。3 つの宝箱から選びましょう。|[space]||+[key.item.chestAttack]|攻撃の宝箱|[space]||+[key.item.chestDefend]|防御の宝箱|[space]||+[key.item.chestUtility]|ユーティリティ宝箱	### Long string: 60-250 characters. 
+lost_legend_08.buff_level_count=レベル	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_death.title=プレイヤーの死	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_death.message=生命カウンターが 0 になったら、負けです!	### Moderate string: 40-60 characters. 
+
+tips.lost_legend_08.description=ラピスが足りない? コロシアムでスポナーをいくつか排除してみましょう!	### Long string: 60-250 characters. Loading message tooltip, appears while the lost legend is loading. Short tip about if they're short on resources, they can remove spawners and these will provide more resources.
+
+## Buffs
+
+lost_legend_08.buff.speed_level_player.name=足の速さ	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the player's movement speed.
+lost_legend_08.buff.speed_level_player.description=移動速度が大幅に上昇しました。	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This buff increases the player's movement speed.
+lost_legend_08.buff.damage_level_player.name=スーパー ソード	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage the player's sword does.
+lost_legend_08.buff.damage_level_player.description=剣の与えるダメージが大幅に増加します	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This buff increases the damage the player's sword does.
+lost_legend_08.buff.damage_level_unit.name=群れの力	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, but only for mobs that are already spawned.
+lost_legend_08.buff.damage_level_unit.description=出現済みのモブに対するダメージが大幅に増加しました	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, but only for mobs that are already spawned.
+lost_legend_08.buff.damage_level_unit_all.name=小さいけど力強い	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, for all mobs already spawned and for any new mobs spawned.
+lost_legend_08.buff.damage_level_unit_all.description=全てのモブへのダメージがわずかに増加しました	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, for all mobs already spawned and for any new mobs spawned.
+lost_legend_08.buff.arrow_tower.name=矢のタワー	### Tiny/Title string: 0-30 characters. Unused.
+lost_legend_08.buff.arrow_tower.description=プレイヤーが自由に配置できる、5 つの矢塔を一度だけ提供します。	### Long string: 60-250 characters. Unused.
+lost_legend_08.buff.spawn_cap.name=さらなる炎!	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the number of mobs players can spawn.
+lost_legend_08.buff.spawn_cap.description=創造の炎の上限が +5 増加しました	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This increases the number of mobs players can spawn.
+lost_legend_08.buff.rally_cap.name=集結の強化	### Tiny/Title string: 0-30 characters. Unused.
+lost_legend_08.buff.rally_cap.description=プレイヤーが一度に集結できるユニットの数を +10 増加させます。	### Long string: 60-250 characters. Unused.
+lost_legend_08.buff.extra_life.name=追加ライフ	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the maximum number of lives by 1
+lost_legend_08.buff.extra_life.description=ライフの総数を 1 つ増やします	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This increases the maximum number of lives by 1
+lost_legend_08.buff.resistance_player.name=分厚いスキン	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This decreases the amount of damage the player takes from piglins by a small percentage.
+lost_legend_08.buff.resistance_player.description=ピグリンから受けるダメージが少し減少します	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This decreases the amount of damage the player takes from piglins by a small percentage.
+lost_legend_08.buff.max_health_player.name=大きな心臓	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the player's max health.
+lost_legend_08.buff.max_health_player.description=最大 HP が少し増加します	### Tiny/Title string: 0-30 characters. The description of a buff that the player can choose and equip.  This increases the player's max health.
+lost_legend_08.buff.health_regen_player.name=高速回復	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This slightly increases the amount of health that regenerates.
+lost_legend_08.buff.health_regen_player.description=HP 回復量がわずかに増加します	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This slightly increases the amount of health that regenerates.
+lost_legend_08.buff.thorns_damage_player.name=ダメージ反射	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This damages piglins around any player when they get hit.
+lost_legend_08.buff.thorns_damage_player.description=ピグリンから攻撃を受けたとき、周囲のピグリンにもダメージを与えます	### Long string: 60-250 characters. The description of a buff that the player can choose and equip. This damages piglins around any player when they get hit.
+lost_legend_08.buff.thorns_damage_player.description_more=ピグリンから攻撃を受けたとき、周囲のピグリンに更に大きなダメージを与えます	### Long string: 60-250 characters. The description of a buff that the player can choose and equip, this description only shows up when the player has already taken this buff previously and wants to improve it. This damages piglins around any player when they get hit.
+lost_legend_08.buff.life_leech_player.name=ライフ吸収	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff heals the player slightly when they defeat a piglin.
+lost_legend_08.buff.life_leech_player.description=ピグリンを倒すたびに少しだけ体力が回復します	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff heals the player slightly when they defeat a piglin.
+lost_legend_08.buff.knockback_aoe_player.name=突進攻撃	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This knocks piglins back
+lost_legend_08.buff.knockback_aoe_player.description=突進中に、砥石ゴーレムのようにピグリンを吹き飛ばします	### Long string: 60-250 characters. The description of a buff that the player can choose and equip.
+lost_legend_08.buff.knockback_aoe_player.description_more=突進中にピグリンに更なるノックバックとダメージを与えます	### Long string: 60-250 characters. The description of a buff that the player can choose and equip, this description only shows up when the player has already taken this buff previously and wants to improve it.

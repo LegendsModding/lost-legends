@@ -1,0 +1,24 @@
+{
+  "game_modes": [
+    {
+      "name": "lost_legend_05",
+      "parent": "lost_legend",
+      "rich_presence_name": "Legend",
+      "level_name": "lost_legend_05.levelname",
+      "behavior_pack": "e8b95163-80c7-4c7d-827c-30cab6eb2aab",
+      "resource_pack": "281d13fe-ea7b-40f6-bdb9-de7016338bb0",
+      "marketplace_reward": "4ef89bb0-b54d-4c87-964f-f9c635cc223c",
+      "marketplace_reward_dev":"ac7dfb0b-d1be-46ed-b29a-8326ce5b3d58",
+      "loading_tip_set": "lost_legend_05",
+      "telemetry_name": "Legends_legend_005",
+      "end_of_match_enter_sound": "BAE_ll5_endOfMatch_enter",
+      "end_of_match_exit_sound": "BAE_ll5_endOfMatch_exit",
+      "requires_intro_nis": true
+    }
+  ],
+  "lost_legend_hub_host_list": [
+    {
+      "name": "lost_legend_05"
+    }
+  ]
+}

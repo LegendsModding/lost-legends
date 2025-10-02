@@ -1,0 +1,13 @@
+{
+  "format_version": "1.13.0",
+
+  "code:place_weighted_random": {
+    "features": [
+      ["badger:feature_ll09_snowman", 10.0],
+      ["badger:feature_ll09_snowman_var01", 10.0]
+    ],
+    "description": {
+      "identifier": "badger:feature_ll09_snowman_weighted"
+    }
+  }
+}

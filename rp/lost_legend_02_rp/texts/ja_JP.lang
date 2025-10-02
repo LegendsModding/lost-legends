@@ -1,0 +1,129 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=木	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_02.title=脱獄	###Tiny/Title string: 0-30 characters. Title, to release from prison
+lost_legend_02.marketplaceDescription=手遅れになる前に仲間たちを救い、アンブレイカブルを倒せ。成功すれば、乗り物スキン「脱獄の大きなくちばし」が入手できるぞ。	### Moderate string: 40-60 characters. This is a description for the marketplace. Player must create an army and defeat the Unbreakable before they are able to imprison others from the Overworld
+lost_legend_02.objective=ポータルを破壊してチームを編成し、アンブレイカブルを倒しましょう。	### Moderate string: 40-60 characters. This is the objective of the legend. The player must put together their army and defeat the Unbreakable.
+lost_legend_02.reward.title=脱獄の大きなくちばし	###Tiny/Title string: 0-30 characters. The name of the reward (bird mount skin) for completing this Lost Legend.
+
+lost_legend_02.objectiveMessage=この伝説では、時間がなくなる前に、あなたの庵した友人を救出し、アンブレイカブルを倒さなければなりません。あなたのマップは、どの基地があなたの同盟国のどれを保持しているかを教えてくれます、そして制限時間を決して忘れません。	###Long string: 60-250 characters. Appears when the player first starts this Lost Legend.
+lost_legend_02.timerStart.title=カウントダウン開始	### Short string: 20-40 characters. Title of a UI element that informs the player that a clock has started on screen. This clock informs them of how much time they have left.
+
+lost_legend_02.timerAnnounceMins.title=タイマー アップデート	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceMins=残り %1$d 分でアンブレイカブルを倒して報酬を獲得しましょう。	### Tiny String: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+
+lost_legend_02.timerAnnounceSecs.title=タイマー アップデート	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceSecs=残り %1$d 秒でアンブレイカブルを倒して報酬を獲得しましょう。	### Tiny String: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+lost_legend_02.bossBase.title=アンブレイカブルが待っている	###Tiny/Title string: 0-30 characters. The unbreakable is a named Piglin Boss character
+lost_legend_02.bossBase=手遅れになる前に倒しましょう。	### Short string: 20-40 characters. Message that appears when player is near the boss base. Reminds player to defeat the boss before time expires.
+
+lost_legend_02.timerAnnounceAttemptBoss.title=残り 30 分	### Tiny String: 0-20 characters. Title message showing 30 minutes left
+lost_legend_02.timerAnnounceAttemptBoss=アンブレイカブルを早く倒しましょう｡もう時間がありません｡	### Short string: 20-40 characters. Reminder that time is running out to beat the boss
+
+lost_legend_02.timerAnnounceEnd.title=アンブレイカブルは逃走した	###Tiny/Title string: 0-30 characters. The Unbreakable boss has escaped, player has lost
+lost_legend_02.timerAnnounceEnd=アンブレイカブルを時間内に倒せませんでしたが､伝説は語り継ぐことができます｡再チャレンジしましょう!	### Long string: 60-250 characters. Informs the player that they did not earn the reward, but can continue playing because the boss is still alive.
+
+lost_legend_02.startAnnounce.title=アンブレイカブルを倒す	###Tiny/Title string: 0-30 characters. Defeat the boss named Unbreakable
+lost_legend_02.startAnnounce=|[space]|ピグリンたちは､君の仲間を捕らえ、オーバーワールドのさまざまな拠点に幽閉しました。|[space]|仲間を助け出して､チームを編成し､アンブレイカブルを倒しましょう｡|[space]|制限時間は 60 分です｡	### Long string: 60-250 characters. Objectives for the player to rescue frieds from around the map and defeat the Unbreakable within 60 minutes.{Placeholder="|[space]|","|[space]|","|[space]|"}
+
+lost_legend_02.creeper.title=ポータルは破壊された	###Tiny/Title string: 0-30 characters. Title: Portal Destroyed. Portals are a piglin structure key to piglin bases
+lost_legend_02.creeper=クリーパーをスポーンさせる能力をアンロックした｡	### Moderate string: 40-60 characters. Informs the player they can create creepers
+lost_legend_02.creeper.cage.title=クリーパーは救助されました｡次は...	### Short string: 20-40 characters. Title indicates that the player has unlocked creepers
+lost_legend_02.creeper.cage=ポータルを破壊すると、石炭を集めて、より多くのクリーパーをスポーンさせる能力が得られます。	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock creepers and coal gathering.
+
+lost_legend_02.zombie.title=ポータルは破壊された	###Tiny/Title string: 0-30 characters. Title string. Portal Destroyed
+lost_legend_02.zombie=ゾンビをスポーンさせる能力をアンロックしました。	### Moderate string: 40-60 characters. Informs the player that they can create zombies
+lost_legend_02.zombie.cage.title=ゾンビは救助されました｡次は...	### Short string: 20-40 characters. Title string.
+lost_legend_02.zombie.cage=ポータルを破壊すると、レッドストーンを集めて、より多くのゾンビをスポーンさせる能力が得られます。	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock zombies and redstone gathering.
+
+lost_legend_02.skeleton.title=ポータルは破壊された	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.skeleton=スケルトンをスポーンさせる能力をアンロックしました。	### Moderate string: 40-60 characters. Informs the player that they can create skeletons
+lost_legend_02.skeleton.cage.title=スケルトンは救助されました｡次は...	### Short string: 20-40 characters. Title string.
+lost_legend_02.skeleton.cage=ポータルを破壊すると、ダイヤモンドを集めて､より多くのスケルトンをスポーンさせる能力が得られます。	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock skeletons and diamond gathering.
+
+lost_legend_02.mossy.title=ポータルは破壊された	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.mossy=苔ゴーレムをスポーンさせる能力をアンロックしました。	### Moderate string: 40-60 characters. Informs the player that they can create mossy golems
+lost_legend_02.mossy.cage.title=苔ゴーレムは救助されました｡次は...	### Short string: 20-40 characters. Title string.
+lost_legend_02.mossy.cage=ポータルを破壊すると、鉄を集めて､より多くの苔ゴーレムをスポーンさせる能力が得られます。	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock mossy golems and iron gathering.
+
+lost_legend_02.grindstone.title=ポータルは破壊された	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.grindstone=砥石ゴーレムをスポーンさせる能力をアンロックしました。	### Moderate string: 40-60 characters Informs the player that they can create grindstone golems
+lost_legend_02.grindstone.cage.title=砥石ゴーレムは救助されました｡次は...	### Short string: 20-40 characters. Title string.
+lost_legend_02.grindstone.cage=ポータルを破壊すると、鉄を集めて、より多くの砥石ゴーレムをスポーンさせる能力が得られます。	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock grindstone golems and iron gathering.
+
+lost_legend_02.foBrick.title=ポータルは破壊された	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foBrick=これで、最初のレンガを引き寄せて指揮する能力を獲得しました。	### Short string: 20-40 characters. Informs the player that they can now control the First of Brick
+lost_legend_02.foBrick.cage.title=最初のレンガは解放されました｡しかし...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foBrick.cage=付近ポータルが破壊されるまで、新しい大きな仲間を加えることはできません。ポータルをすべて破壊したら、忘れずに最初の石の所に戻りましょう。	### Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foOak.title=ポータルは破壊された	###Tiny/Title string: 0-30 characters.	Portal Destroyed. Title string.
+lost_legend_02.foOak=これで、最初の樫の木を引き寄せて指揮できる能力を獲得しました。	### Short string: 20-40 characters. Informs the player that they can now control the First of Oak
+lost_legend_02.foOak.cage.title=最初の樫の木は解放されました｡しかし...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foOak.cage=付近ポータルが破壊されるまで、新しい大きな仲間を加えることはできません。ポータルをすべて破壊したら、忘れずに最初の石の所に戻りましょう。	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foDiorite.title=ポータルは破壊された	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foDiorite=これで、最初の閃緑岩を引き寄せて指揮できる能力を獲得しました。	### Short string: 20-40 characters. Informs the player that they can now control the First of Diorite
+lost_legend_02.foDiorite.cage.title=最初の閃緑岩は解放されました｡しかし...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foDiorite.cage=付近ポータルが破壊されるまで、新しい大きな仲間を加えることはできません。ポータルをすべて破壊したら、忘れずに最初の石の所に戻りましょう。	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foStone.title=ポータルは破壊された	###Tiny/Title string: 20-40 characters. Portal Destroyed. Title string.
+lost_legend_02.foStone=これで、最初の石を引き寄せて指揮できる能力を獲得しました。	### Short string: 20-40 characters. Informs the player that they can now control the First of Stone
+lost_legend_02.foStone.cage.title=最初の石は解放されました｡しかし...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foStone.cage=付近ポータルが破壊されるまで、新しい大きな仲間を加えることはできません。ポータルをすべて破壊したら、忘れずに最初の石の所に戻りましょう。	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.creeperBase=小型基地|[divider]||[newline]||*[style.centered]||+[key.item.creeperSpawner]||*[style]||[divider]||[newline]|この基地では､クリーパーが投獄されています。クリーパーを解放し、ポータルを破壊して、より多くの仲間をスポーンさせられるようにしましょう｡	### Moderate string: 40-60 characters. Informs the player that the creeper is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.creeperSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.zombieBase=小型基地|[divider]||[newline]||*[style.centered]||+[key.item.zombieSpawner]||*[style]||[divider]||[newline]|この基地では､ゾンビが投獄されています｡ゾンビを解放し､ポータルを破壊して､より多くの仲間をスポーンさせられるようにしましょう｡	### Moderate string: 40-60 characters. Informs the player that the zombie is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][]|","|*[style.centered]|","|+[key.item.zombieSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.skeletonBase=小型基地|[divider]||[newline]||*[style.centered]||+[key.item.skeletonSpawner]||*[style]||[divider]||[newline]|この基地では､スケルトンが投獄されています｡スケルトンを解放し､ポータルを破壊して､より多くの仲間をスポーンさせられるようにしましょう｡	### Moderate string: 40-60 characters. Informs the player that the skeleton is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.skeletonSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.mossyBase=中型基地|[divider]||[newline]||*[style.centered]||+[key.item.supportGolemSpawner]||*[style]||[divider]||[newline]|この基地では､苔ゴーレムが投獄されています｡この苔ゴーレムを解放し､ポータルを破壊して､より多くの仲間をスポーンさせられるようにしましょう｡	### Moderate string: 40-60 characters. Informs the player that the mossy golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.supportGolemSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.grindstoneBase=中型基地|[divider]||[newline]||*[style.centered]||+[key.item.cavalryGolemSpawner]||*[style]||[divider]||[newline]|この基地では､砥石ゴーレムが投獄されています｡砥石ゴーレムを解放し､ポータルを破壊して､より多くの仲間をスポーンさせられるようにしましょう｡	### Moderate string: 40-60 characters. Informs the player that the grindstone golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.cavalryGolemSpawner]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foBrickBase.title=投獄された「最初」	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foBrickBase.message=この基地では､最初のレンガが投獄されています｡最初のレンガを解放し､ポータルを破壊すれば､最初のレンガは戦いに参加してくれるでしょう｡	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foBrickBase=大型基地|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstBrick]||*[style]||[divider]||[newline]|この基地では､最初のレンガが投獄されています｡この最初のレンガを解放し､ポータルを破壊すれば､最初のレンガは戦いに参加してくれるでしょう｡	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstBrick]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foOakBase.title=投獄された「最初」	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foOakBase.message=この基地では､最初の樫の木が投獄されています｡最初の樫の木を解放し､ポータルを破壊すれば､最初の樫の木は戦いに参加してくれるでしょう｡	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foOakBase=大型基地|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstOak]||*[style]||[divider]||[newline]|この基地では､最初の樫の木が投獄されています｡最初の樫の木を解放し､ポータルを破壊すれば､最初の樫の木は戦いに参加してくれるでしょう｡	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstOak]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foDioriteBase.title=投獄された「最初」	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foDioriteBase.message=この基地では､最初の閃緑岩が投獄されています｡最初の閃緑岩を解放し､ポータルを破壊すれば､最初の閃緑岩は戦いに参加してくれるでしょう｡	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foDioriteBase=大型基地|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstDiorite]||*[style]||[divider]||[newline]|この基地では､最初の閃緑岩が投獄されています｡この最初の閃緑岩を解放し､ポータルを破壊すれば､最初の閃緑岩は戦いに参加してくれるでしょう｡	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstDiorite]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foStoneBase.title=投獄された「最初」	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foStoneBase.message=この基地では､最初の石が投獄されています｡最初の石を解放し､ポータルを破壊すれば､最初の石は戦いに参加してくれるでしょう｡	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foStoneBase=中型基地|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstStone]||*[style]||[divider]||[newline]|この基地では､最初の石が投獄されています｡この最初の石を解放し､ポータルを破壊すれば､最初の石は戦いに参加してくれるでしょう｡	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstStone]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.victory.title=勝利	###Tiny/Title string: 0-30 characters. Player wins
+lost_legend_02.victory=アンブレイカブルは倒されました｡活躍に見合う報酬ですね、おめでとうございます。	###Short string: 20-40 characters. Success message for beating Unbreakable, a piglin boss, congratulations for earning the reward
+
+lost_legend_02.village.chest.collect.title=チェスト報酬	###Tiny/Title String: 0-30 characters Title of the message showing the resources after opening the chest. 
+lost_legend_02.village.chest.collect=|[newline]||*[style.bold]| %1$d ラピス|+[key.item.lapis]||*[style]|を受け取りました｡	###Tiny/Title String: 0-30 characters. Message showing the resources earned from opening a chest{Placeholder="|[newline]|","|*[style.bold]|","|+[key.item.lapis]|","|*[style]|"}
+
+
+tips.lost_legend_02.description=60 分以内にアンブレイカブルを倒すと、報酬を獲得できます。	##Description as seen from the loading screen. Long string: 60-250 characters

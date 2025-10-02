@@ -1,0 +1,255 @@
+{
+  "settings": {
+    "seconds_per_played_faction_card": 0.25
+  },
+  "factions": [
+    {
+      "unique_card_id": "legend_5_waves_defense_center_leg_5_center",
+      "placement_name": "center",
+      "placement_type": "special",
+      "spawn_entity": "badger:world_center_locator",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_5",
+        "center"
+      ],
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 9,
+        "starting_pixels": 9,
+        "spread_priority": 9
+      },
+      "placement_rules": [
+        {
+          "game_start": {}
+        }
+      ]
+    },
+    {
+      "unique_card_id": "legend_5_piglin_outpost",
+      "map_data": "badger:piglin_defend_faction",
+      "village_data": "badger:piglin_defend",
+      "placement_name": "piglin_outpost",
+      "placement_type": "base",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "frontlineA": {
+          "count": 1,
+          "invasion": 0
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_defend_outpost_01",
+          "manual_height": true,
+          "manual_height_range": [
+            20,
+            26
+          ]
+        }
+      ],
+      "tags": [
+        "leg_5",
+        "piglin_outpost"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              0
+            ],
+            "distance_to_zero_score": 1,
+            "tag_parent": "forest",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "legend_5_piglin_bases",
+      "map_data": "badger:piglin_defend_faction",
+      "village_data": "badger:piglin_defend",
+      "placement_name": "piglin_bases",
+      "placement_type": "base",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 1,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_lost_legend_5",
+          "manual_height": true,
+          "manual_height_range": [
+            20,
+            26
+          ]
+        }
+      ],
+      "tags": [
+        "leg_5",
+        "piglin_bases"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              0
+            ],
+            "distance_to_zero_score": 1,
+            "tag_parent": "center",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "legend_5_jungle",
+      "placement_name": "jungle",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_5",
+        "jungle"
+      ],
+      "biome": {
+        "biome": "jungle",
+        "total_pixels": 9,
+        "starting_pixels": 9
+      },
+      "placement_rules": [
+        {
+          "precise_distance": {
+            "chunk_distance_from_parent": [
+              25,
+              25
+            ],
+            "initial_direction": 90,
+            "tag_parent": "center",
+            "jitter_angle": 1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "legend_5_mountains",
+      "placement_name": "mountains",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_5",
+        "mountains"
+      ],
+      "biome": {
+        "biome": "mountain_parent_valleys",
+        "total_pixels": 9,
+        "starting_pixels": 9
+      },
+      "placement_rules": [
+        {
+          "precise_distance": {
+            "chunk_distance_from_parent": [
+              25,
+              25
+            ],
+            "initial_direction": 270,
+            "tag_parent": "center",
+            "jitter_angle": 1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "legend_5_forest",
+      "placement_name": "forest",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_5",
+        "forest"
+      ],
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 9,
+        "starting_pixels": 9
+      },
+      "placement_rules": [
+        {
+          "precise_distance": {
+            "chunk_distance_from_parent": [
+              25,
+              25
+            ],
+            "initial_direction": 0,
+            "tag_parent": "center",
+            "jitter_angle": 1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "legend_5_drylands",
+      "placement_name": "drylands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "leg_5",
+        "drylands"
+      ],
+      "biome": {
+        "biome": "drylands",
+        "total_pixels": 9,
+        "starting_pixels": 9
+      },
+      "placement_rules": [
+        {
+          "precise_distance": {
+            "chunk_distance_from_parent": [
+              25,
+              25
+            ],
+            "initial_direction": 180,
+            "tag_parent": "center",
+            "jitter_angle": 1
+          }
+        }
+      ]
+    }
+  ]
+}

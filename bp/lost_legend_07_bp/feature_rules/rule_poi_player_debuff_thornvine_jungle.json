@@ -1,0 +1,45 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "badger:rule_poi_player_debuff_thornvine_jungle",
+      "places_feature": "badger:feature_debuff_poi_thornvine_expression_wetlands"
+    },
+    "conditions": {
+      "enabled": true,
+      "placement_pass": 4,
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "forest"
+            }
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": "math.random(1,2)",
+      "early_out": "q.water_distance(v.scatteredx, v.scatteredz) <= 2",
+      "scatter_chance": "q.poi_distance(v.originx, v.originz) > 200 ? 25 : 0",
+      "coordinate_eval_order": "xzy",
+      "x": {
+        "distribution": "gaussian",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "z": {
+        "distribution": "gaussian",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "y": "q.heightmap(v.worldx, v.worldz)"
+    }
+  }
+}

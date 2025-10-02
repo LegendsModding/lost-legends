@@ -1,0 +1,129 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Holz	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_02.title=Der Ausbruch	###Tiny/Title string: 0-30 characters. Title, to release from prison
+lost_legend_02.marketplaceDescription=Rette deine Freunde und besiege den Unverwüstlichen, bevor es zu spät ist. Wenn du Erfolg hast, wirst du mit dem Gefängnisausbruch-Großschnabel-Reittier-Skin belohnt.	### Moderate string: 40-60 characters. This is a description for the marketplace. Player must create an army and defeat the Unbreakable before they are able to imprison others from the Overworld
+lost_legend_02.objective=Stelle dein Team zusammen, indem du die Portale zerstörst und den Unverwüstlichen ausschaltest.	### Moderate string: 40-60 characters. This is the objective of the legend. The player must put together their army and defeat the Unbreakable.
+lost_legend_02.reward.title=Gefängnisausbruch Großschnabel	###Tiny/Title string: 0-30 characters. The name of the reward (bird mount skin) for completing this Lost Legend.
+
+lost_legend_02.objectiveMessage=In dieser Legende musst du deine verliebten Freunde retten und die Unzerbrechlichen besiegen, bevor die Zeit abläuft. Deine Karte wird dir sagen, welche Basis welchen deiner Verbündeten beherbergt, und vergisst nie das Zeitlimit.	###Long string: 60-250 characters. Appears when the player first starts this Lost Legend.
+lost_legend_02.timerStart.title=Countdown gestartet	### Short string: 20-40 characters. Title of a UI element that informs the player that a clock has started on screen. This clock informs them of how much time they have left.
+
+lost_legend_02.timerAnnounceMins.title=Timer-Update	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceMins=%1$d Minuten bleiben, um den Unverwüstlichen zu besiegen und deine Belohnung zu erhalten.	### Tiny String: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+
+lost_legend_02.timerAnnounceSecs.title=Timer-Update	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceSecs=%1$d Sekunden bleiben, um den Unverwüstlichen zu besiegen und deine Belohnung zu erhalten.	### Tiny String: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+lost_legend_02.bossBase.title=Der Unverwüstliche wartet	###Tiny/Title string: 0-30 characters. The unbreakable is a named Piglin Boss character
+lost_legend_02.bossBase=Schalte sie aus, bevor es zu spät ist.	### Short string: 20-40 characters. Message that appears when player is near the boss base. Reminds player to defeat the boss before time expires.
+
+lost_legend_02.timerAnnounceAttemptBoss.title=Noch 30 Minuten	### Tiny String: 0-20 characters. Title message showing 30 minutes left
+lost_legend_02.timerAnnounceAttemptBoss=Die Zeit wird knapp, um den Unverwüstlichen zu besiegen.	### Short string: 20-40 characters. Reminder that time is running out to beat the boss
+
+lost_legend_02.timerAnnounceEnd.title=Der Unverwüstliche ist entkommen	###Tiny/Title string: 0-30 characters. The Unbreakable boss has escaped, player has lost
+lost_legend_02.timerAnnounceEnd=Dir ist die Zeit ausgegangen, um die Unverwüstlichen zu besiegen, aber Legenden kann man auch von neuem erzählen. Versuche es nochmal!	### Long string: 60-250 characters. Informs the player that they did not earn the reward, but can continue playing because the boss is still alive.
+
+lost_legend_02.startAnnounce.title=Besiege den Unverwüstlichen	###Tiny/Title string: 0-30 characters. Defeat the boss named Unbreakable
+lost_legend_02.startAnnounce=|[space]|Die Piglins haben deine Freunde gefangen genommen und sie in verschiedenen Basen in der Oberwelt eingesperrt.|[space]|Rette sie und stelle dein Team zusammen, um den Unverwüstlichen zu besiegen.|[space]|Du hast 60 Minuten.	### Long string: 60-250 characters. Objectives for the player to rescue frieds from around the map and defeat the Unbreakable within 60 minutes.{Placeholder="|[space]|","|[space]|","|[space]|"}
+
+lost_legend_02.creeper.title=Portal zerstört	###Tiny/Title string: 0-30 characters. Title: Portal Destroyed. Portals are a piglin structure key to piglin bases
+lost_legend_02.creeper=Du hast die Fähigkeit freigeschaltet, Creeper zu spawnen.	### Moderate string: 40-60 characters. Informs the player they can create creepers
+lost_legend_02.creeper.cage.title=Creeper gerettet, jetzt …	### Short string: 20-40 characters. Title indicates that the player has unlocked creepers
+lost_legend_02.creeper.cage=Zerstöre das Portal und du erhältst die Fähigkeit, Kohle zu sammeln und mehr Creeper zu spawnen.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock creepers and coal gathering.
+
+lost_legend_02.zombie.title=Portal zerstört	###Tiny/Title string: 0-30 characters. Title string. Portal Destroyed
+lost_legend_02.zombie=Du hast die Fähigkeit freigeschaltet, Zombies zu spawnen.	### Moderate string: 40-60 characters. Informs the player that they can create zombies
+lost_legend_02.zombie.cage.title=Zombies gerettet, jetzt …	### Short string: 20-40 characters. Title string.
+lost_legend_02.zombie.cage=Zerstöre das Portal und du erhältst die Fähigkeit, Redstone zu sammeln und mehr Zombies zu spawnen.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock zombies and redstone gathering.
+
+lost_legend_02.skeleton.title=Portal zerstört	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.skeleton=Du hast die Fähigkeit freigeschaltet, Skelette zu spawnen.	### Moderate string: 40-60 characters. Informs the player that they can create skeletons
+lost_legend_02.skeleton.cage.title=Skelette gerettet, jetzt …	### Short string: 20-40 characters. Title string.
+lost_legend_02.skeleton.cage=Zerstöre das Portal und du erhältst die Fähigkeit, Diamant zu sammeln und mehr Skelette zu spawnen.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock skeletons and diamond gathering.
+
+lost_legend_02.mossy.title=Portal zerstört	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.mossy=Du hast die Fähigkeit freigeschaltet, Moosgolems zu spawnen.	### Moderate string: 40-60 characters. Informs the player that they can create mossy golems
+lost_legend_02.mossy.cage.title=Moosgolems gerettet, jetzt …	### Short string: 20-40 characters. Title string.
+lost_legend_02.mossy.cage=Zerstöre das Portal und du erhältst die Fähigkeit, Eisen zu sammeln und mehr Moosgolems zu spawnen.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock mossy golems and iron gathering.
+
+lost_legend_02.grindstone.title=Portal zerstört	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.grindstone=Du hast die Fähigkeit freigeschaltet, Schleifsteingolems zu spawnen.	### Moderate string: 40-60 characters Informs the player that they can create grindstone golems
+lost_legend_02.grindstone.cage.title=Schleifsteingolems gerettet, jetzt …	### Short string: 20-40 characters. Title string.
+lost_legend_02.grindstone.cage=Zerstöre das Portal und du erhältst die Fähigkeit, Eisen zu sammeln und mehr Schleifsteingolems zu spawnen.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock grindstone golems and iron gathering.
+
+lost_legend_02.foBrick.title=Portal zerstört	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foBrick=Du hast jetzt die Fähigkeit, den ersten Ziegel anzulocken und ihm Anweisungen zu geben.	### Short string: 20-40 characters. Informs the player that they can now control the First of Brick
+lost_legend_02.foBrick.cage.title=Der Erste Ziegel befreit, aber …	### Short string: 20-40 characters. Title string.
+lost_legend_02.foBrick.cage=Dein großer neuer Freund kann sich dir erst anschließen, wenn das nahegelegene Portal zerstört ist. Vergiss nicht, zu dem Ersten zurückzukehren, sobald das Portal ausgelöscht wurde.	### Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foOak.title=Portal zerstört	###Tiny/Title string: 0-30 characters.	Portal Destroyed. Title string.
+lost_legend_02.foOak=Du hast jetzt die Fähigkeit, die erste Eiche anzulocken und ihr Anweisungen zu geben.	### Short string: 20-40 characters. Informs the player that they can now control the First of Oak
+lost_legend_02.foOak.cage.title=Die Erste Eiche befreit, aber …	### Short string: 20-40 characters. Title string.
+lost_legend_02.foOak.cage=Dein großer neuer Freund kann sich dir erst anschließen, wenn das nahegelegene Portal zerstört ist. Vergiss nicht, zu dem Ersten zurückzukehren, sobald das Portal ausgelöscht wurde.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foDiorite.title=Portal zerstört	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foDiorite=Du hast jetzt die Fähigkeit, den ersten Diorit anzulocken und ihm Anweisungen zu geben.	### Short string: 20-40 characters. Informs the player that they can now control the First of Diorite
+lost_legend_02.foDiorite.cage.title=Der Erste Diorit befreit, aber …	### Short string: 20-40 characters. Title string.
+lost_legend_02.foDiorite.cage=Dein großer neuer Freund kann sich dir erst anschließen, wenn das nahegelegene Portal zerstört ist. Vergiss nicht, zu dem Ersten zurückzukehren, sobald das Portal ausgelöscht wurde.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foStone.title=Portal zerstört	###Tiny/Title string: 20-40 characters. Portal Destroyed. Title string.
+lost_legend_02.foStone=Du hast jetzt die Fähigkeit, den ersten Stein anzulocken und ihm Anweisungen zu geben.	### Short string: 20-40 characters. Informs the player that they can now control the First of Stone
+lost_legend_02.foStone.cage.title=Der Erste Stein befreit, aber …	### Short string: 20-40 characters. Title string.
+lost_legend_02.foStone.cage=Dein großer neuer Freund kann sich dir erst anschließen, wenn das nahegelegene Portal zerstört ist. Vergiss nicht, zu dem Ersten zurückzukehren, sobald das Portal ausgelöscht wurde.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.creeperBase=Kleine Basis|[divider]||[newline]||*[style.centered]||+[key.item.creeperSpawner]||*[style]||[divider]||[newline]|In dieser Basis sind Creeper gefangen. Befreie sie und zerstöre das Portal, damit du mehr Freunde spawnen kannst.	### Moderate string: 40-60 characters. Informs the player that the creeper is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.creeperSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.zombieBase=Kleine Basis|[divider]||[newline]||*[style.centered]||+[key.item.zombieSpawner]||*[style]||[divider]||[newline]|In dieser Basis sind Zombies gefangen. Befreie sie und zerstöre das Portal, damit du mehr Freunde spawnen kannst.	### Moderate string: 40-60 characters. Informs the player that the zombie is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][]|","|*[style.centered]|","|+[key.item.zombieSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.skeletonBase=Kleine Basis|[divider]||[newline]||*[style.centered]||+[key.item.skeletonSpawner]||*[style]||[divider]||[newline]|In dieser Basis sind Skelette gefangen. Befreie sie und zerstöre das Portal, damit du mehr Freunde spawnen kannst.	### Moderate string: 40-60 characters. Informs the player that the skeleton is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.skeletonSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.mossyBase=Mittlere Basis|[divider]||[newline]||*[style.centered]||+[key.item.supportGolemSpawner]||*[style]||[divider]||[newline]|In dieser Basis sind Moosgolems gefangen. Befreie sie und zerstöre das Portal, damit du mehr Freunde spawnen kannst.	### Moderate string: 40-60 characters. Informs the player that the mossy golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.supportGolemSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.grindstoneBase=Mittlere Basis|[divider]||[newline]||*[style.centered]||+[key.item.cavalryGolemSpawner]||*[style]||[divider]||[newline]|In dieser Basis sind Schleifsteingolems gefangen. Befreie sie und zerstöre das Portal, damit du mehr Freunde spawnen kannst.	### Moderate string: 40-60 characters. Informs the player that the grindstone golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.cavalryGolemSpawner]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foBrickBase.title=Gefangener Erster	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foBrickBase.message=Der erste Ziegel ist in dieser Basis eingesperrt. Befreie ihn und zerstöre das Portal und er wird sich dir im Kampf anschließen.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foBrickBase=Große Basis|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstBrick]||*[style]||[divider]||[newline]|In dieser Basis ist Der erste Ziegel gefangen. Befreie sie und zerstöre das Portal und sie werden sich dir im Kampf anschließen.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstBrick]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foOakBase.title=Gefangener Erster	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foOakBase.message=Die erste Eiche ist in dieser Basis eingesperrt. Befreie sie und zerstöre das Portal und sie wird sich dir im Kampf anschließen.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foOakBase=Große Basis|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstOak]||*[style]||[divider]||[newline]|In dieser Basis ist Die erste Eiche gefangen. Befreie sie und zerstöre das Portal und sie werden sich dir im Kampf anschließen.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstOak]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foDioriteBase.title=Gefangener Erster	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foDioriteBase.message=Der erste Diorit ist in dieser Basis eingesperrt. Befreie ihn und zerstöre das Portal und er wird sich dir im Kampf anschließen.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foDioriteBase=Großer Stützpunkt|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstDiorite]||*[style]||[divider]||[newline]|In dieser Basis ist Der erste Diorit gefangen. Befreie sie und zerstöre das Portal und sie werden sich dir im Kampf anschließen.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstDiorite]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foStoneBase.title=Gefangener Erster	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foStoneBase.message=Der erste Stein ist in dieser Basis eingesperrt. Befreie ihn und zerstöre das Portal und er wird sich dir im Kampf anschließen.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foStoneBase=Mittlere Basis|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstStone]||*[style]||[divider]||[newline]|In dieser Basis ist Der erste Stein gefangen. Befreie sie und zerstöre das Portal und sie werden sich dir im Kampf anschließen.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstStone]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.victory.title=Sieg	###Tiny/Title string: 0-30 characters. Player wins
+lost_legend_02.victory=Der Unverwüstliche wurde besiegt. Herzlichen Glückwunsch zu einer wohlverdienten Belohnung.	###Short string: 20-40 characters. Success message for beating Unbreakable, a piglin boss, congratulations for earning the reward
+
+lost_legend_02.village.chest.collect.title=Truhenbelohnungen	###Tiny/Title String: 0-30 characters Title of the message showing the resources after opening the chest. 
+lost_legend_02.village.chest.collect=|[newline]|Du hast |*[style.bold]|%1$d Lapis|+[key.item.lapis]||*[style]| erhalten.	###Tiny/Title String: 0-30 characters. Message showing the resources earned from opening a chest{Placeholder="|[newline]|","|*[style.bold]|","|+[key.item.lapis]|","|*[style]|"}
+
+
+tips.lost_legend_02.description=Besiege den Unverwüstlichen in 60 Minuten oder weniger, um deine Belohnung zu erhalten.	##Description as seen from the loading screen. Long string: 60-250 characters

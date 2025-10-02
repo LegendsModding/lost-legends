@@ -1,0 +1,95 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=원목	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_09.title=눈과 코의 대결	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+hbui.lobby.lost_legend_04.title=눈과 코의 대결	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_09.marketplaceDescription=이 전설에서는 모든 피글린에게 레드스톤 발사기가 최고의 효과를 발휘합니다. 순수하고 장난스런 파괴를 퍼뜨리고 눈 가디언 영웅 스킨을 획득하세요.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_09.objective=포탈 기지를 파괴하세요	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_09.description=피글린 기지를 돌파하고 포탈을 파괴해 승리하세요.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_09.reward.title=눈 가디언 영웅 스킨	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend.
+
+
+lost_legend_09.introMessage.title=사격 개시!	###Tiny/Title String: 0-30 characters. Title for the Intro message.
+lost_legend_09.introMessage=|[space]|가진 것은 레드스톤 발사기가 전부입니다. 소중히 다루세요! |[space]||+[key.item.piglinPortal]| 승리하려면 포탈을 파괴하세요 |[space]||+[key.item.village]| 분수를 지키세요 |[space]||+[key.item.error]| 집결하는 몹은 없습니다 |[space]||+[key.item.shieldTower]|업그레이드를 위해 무장한 탑을 파괴하세요 	### Details the objectives from a narrative and gameplay perspective. Long string: 60-250 characters
+
+lost_legend_09.rsl_destroyed.title=레드스톤 발사기 파괴됨	###Tiny/Title String: 0-30 characters. Title of the notification  for losing the redstone launcher
+lost_legend_09.rsl_destroyed=마을에서 더 많은 레드스톤을 모아 하나 더 만드세요.	###Moderate string: 40-60 characters. Notification  for losing the redstone launcher
+
+lost_legend_09.rsl_destroyed_village_chest_pending.title=레드스톤 이용 가능	###Tiny/Title String: 0-30 characters. Title of the notification for missing the village chest for more than 5 minutes
+lost_legend_09.rsl_destroyed_village_chest_pending=|[space]||+[key.item.redstoneLauncher]|레드스톤 발사기를 잃으면 레드스톤이 고갈됩니다. 더 얻으려면 마을 상자를 확인하세요.	###Long string: 60-250 characters. Body of the notification for missing the village chest for more than 5 minutes
+
+lost_legend_09.redstone_replenished.title=레드스톤 보충됨	###Tiny/Title String: 0-30 characters. Title of the message informing players they can build redstone launchers again.
+lost_legend_09.redstone_replenished=레드스톤 발사기를 다시 만들 수 있습니다.	###Tiny/Title String: 0-30 characters. Informs players they can build redstone launchers again. 
+
+lost_legend_09.buff_batch_size_2.title=중무장 탑 파괴됨	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_2=이제 생성지에서 한 번에 몹 2마리가 생성됩니다.	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_rsl_range.title=중무장 탑 파괴됨	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_rsl_range=레드스톤 발사기의 사거리가 40% 증가했습니다	###Tiny/Title String: 0-30 characters. Title of the global buff.
+
+lost_legend_09.buff_spawn_rate.title=중무장 탑 파괴됨	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_spawn_rate=증원군이 30% 빠르게 생성됩니다	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_batch_size_3.title=중무장 탑 파괴됨	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_3=이제 생성지에서 한 번에 몹 3마리가 생성됩니다.	###Moderate string: 40-60 characters. Description of the global buff.
+
+lost_legend_09.spawners_under_attack.title=공격받는 마을	###Tiny/Title String: 0-30 characters. Title of the warning for when the spawners are being attacked
+lost_legend_09.spawners_under_attack=|[space]|무슨 수를 써서라도 마을 생성지와 분수를 보호하세요.	###Moderate string: 40-60 characters. Description of the warning for thwen the spawners are being attacked
+
+lost_legend_09.lava_coil_destroyed_1.title=새로운 피글린 구덩이	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_1=|[space]||+[key.item.warningIcon]| 피글린이 피글린 구덩이 5개를 건설하여 공격에 반격합니다.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_2.title=기지 업그레이드 준비 중...	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_2=|[space]||+[key.item.warningIcon]|피글린 빌더가 당신을 막기 위해 기지를 업그레이드하려고 노력하고 있습니다.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_3.title=비스트가 발견되었습니다!	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_3=|[space]||+[key.item.warningIcon]|비스트가 여기 있습니다. 마을 분수 근처에 가지 못하게 하세요.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_4.title=최후의 저항	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_4=|[space]||+[key.item.warningIcon]|피글린이 포탈에서 쏟아집니다! |[space]|생성지가 최대 용량으로 업그레이드되었습니다.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.invulnerable_portal_nudge.title=무적 포탈	### Warning popup title. Tiny/Title String: 0-30 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+lost_legend_09.invulnerable_portal_nudge=|[space]||+[key.item.lavaCoil]|포탈을 파괴하기 전에 용암 코일을 먼저 파괴해야 합니다.	### Suggestion popup message body. Long string: 60-250 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+
+lost_legend_09.RSL_nudge.title=레드스톤 발사기 만들기	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+lost_legend_09.RSL_nudge=|[space]||+[key.item.redstoneLauncher]|레드스톤 발사기를 사용하여 피글린을 공격하세요.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+
+lost_legend_09.ll9_power_up_nudge.title=파워업	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player to destroy shield towers to get powerups.
+lost_legend_09.ll9_power_up_nudge=중장갑 탑을 파괴하여 마을 생성지와 레드스톤 발사기를 업그레이드하세요.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player to destroy shield towers to get powerups.
+
+lost_legend_09.victory.title=승리	###Tiny/Title String: 0-30 characters. Title of the victory message. 
+lost_legend_09.victory=레드스톤 조준 실력이 인상적입니다. 멋진 보상을 받을 수 있습니다.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_09.failure.title=분수가 파괴되었습니다...	###Tiny/Title String: 0-30 characters. Title of the failure message.
+lost_legend_09.failure=레드스톤 발사기는 피글린의 굶주림에 상대가 되지 않았지만, 전설은 다시 이야기될 수 있습니다. 다시 시도하세요!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+
+tips.lost_legend_09.description=이 전설은 모두 레드스톤 발사기에 관한 내용입니다. 돕기 위해 생성지를 건설하거나 몹을 집결시킬 수 없습니다.	### Description as seen from the loading screen. Long string: 60-250 characters

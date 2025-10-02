@@ -1,0 +1,273 @@
+/* Priority values (see TextPacket::DisplayPriority in C++)
+    -3 = CHAT (ie. message log -- middle left)
+    -2 = HIDDEN
+    0 = low (top left)
+    1 = medium (top left)
+    2 = high (center screen)
+    3 = compass (ie. biome names - used only in C++)
+    4 = tutorial (bottom right)
+    5 = error (center screen)
+    6 = onboarding (middle right)
+    7 = songbook (attached to songbook icon top left)
+    8 = map (attached to map icon top left)
+    */
+        /*
+    ==== REQUIRED ====
+    "message",
+    "priority",
+    ==== OPTIONAL ====
+    "display_time",
+    "title",
+    "icon_path", ******** NEED TO SPECIFY .png or .gif ***********
+    "looping",
+    "is_alert",
+    "is_celebratory",
+    "persist"
+    */
+        /*
+    ==== Notification Sequences ====
+    "name_of_sequence": [
+        {
+        "id": "name_of_hud_message",
+        "type": 0 (notification) / 1 (animation) / 2 (subtitle),
+        "duration": 10 (seconds)
+        },
+    ]
+*/
+{
+    "badger:hud_text_messages": {
+        "badger:template": {
+            "parent": "badger:hud_text_messages",
+            "game_mode": "lost_legend_07"
+        },
+        "messages": {
+            "resource_discovered": {
+                "message": "messages.resource_discovered.description",
+                "title": "messages.resource_discovered.title",
+                "priority": 2,
+                "display_time": 0.0,
+                "audio_event": "BAE_ui_hud_biggest_banner_pos"
+            },
+            "lost_legend_07_intro_message": {
+                "message": "lost_legend_07.introductory.message",
+                "priority": 6,
+                "display_time": 30,
+                "title": "lost_legend_07.introductory.message.title",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_tutorial_message": {
+                "message": "lost_legend_07.core.loop.tutorial.message",
+                "priority": 6,
+                "display_time": 15,
+                "title": "lost_legend_07.core.loop.tutorial.message.title",
+                "is_celebratory": true
+            },
+            "lost_legend_07_victory": {
+                "message": "lost_legend_07.victory.message",
+                "priority": 2,
+                "display_time": 10,
+                "persist": true,
+                "title": "lost_legend_07.victory.message.title",
+                "is_celebratory": true,
+                "icon_path": "messages/notif_legends_success.gif",
+                "audio_event": "BAE_mus_stinger_ll3_win" 
+            },
+            "lost_legend_07_fail": {
+                "message": "lost_legend_07.fail.message",
+                "priority": 2,
+                "display_time": 10,
+                "persist": true,
+                "title": "lost_legend_07.fail.message.title",
+                "is_alert": true,
+                "icon_path": "messages/notif_legends_fail.gif",
+                "audio_event": "BAE_mus_stinger_ll3_lose" 
+            },
+            "lost_legend_07_time_extension_seconds_vanguardA": {
+                "message": "lost_legend_07.time.extension.message.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.tiny.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_vanguardA": {
+                "message": "lost_legend_07.time.extension.message.minutes",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.tiny.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_seconds_vanguardA": {
+                "message": "lost_legend_07.time.extension.message.minutes.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.tiny.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_seconds_frontlineA": {
+                "message": "lost_legend_07.time.extension.message.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_frontlineA": {
+                "message": "lost_legend_07.time.extension.message.minutes",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_seconds_frontlineA": {
+                "message": "lost_legend_07.time.extension.message.minutes.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_seconds_small": {
+                "message": "lost_legend_07.time.extension.message.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.small.base",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_small": {
+                "message": "lost_legend_07.time.extension.message.minutes",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.small.base",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_seconds_small": {
+                "message": "lost_legend_07.time.extension.message.minutes.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.small.base",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_seconds_medium": {
+                "message": "lost_legend_07.time.extension.message.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.medium.base",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_medium": {
+                "message": "lost_legend_07.time.extension.message.minutes",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.medium.base",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_seconds_medium": {
+                "message": "lost_legend_07.time.extension.message.minutes.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.medium.base",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_seconds_large": {
+                "message": "lost_legend_07.time.extension.message.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.tiny.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_large": {
+                "message": "lost_legend_07.time.extension.message.minutes",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.tiny.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_time_extension_minutes_seconds_large": {
+                "message": "lost_legend_07.time.extension.message.minutes.seconds",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.time.extension.message.title.tiny.outpost",
+                "icon_path": "messages/notif_mob_creeper.gif",
+                "is_celebratory": true
+            },
+            "lost_legend_07_remaining_piglin_portals": {
+                "message": "lost_legend_07.remaining.piglin.portals",
+                "priority": 6,
+                "display_time": 1.0,
+                "persist": true
+            },
+            "lost_legend_07_remaining_piglin_portals_single": {
+                "message": "lost_legend_07.remaining.piglin.portals.single",
+                "priority": 6,
+                "display_time": 1.0,
+                "persist": true
+            },
+            "lost_legend_07_remaining_piglin_portals_after_death": {
+                "message": "lost_legend_07.remaining.piglin.portals.after.player.death",
+                "priority": 6,
+                "display_time": 1.0,
+                "persist": true
+            },
+            "lost_legend_07_remaining_piglin_portals_after_death_single": {
+                "message": "lost_legend_07.remaining.piglin.portals.after.player.death.single",
+                "priority": 6,
+                "display_time": 1.0,
+                "persist": true
+            },
+            "lost_legend_07_regenerating_portal": {
+                "message": "lost_legend_07.regenerating.portal.objective.note",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_07.regenerating.portal.objective.note.title",
+                "icon_path": "messages/notif_piglin_alert_01.gif",
+                "is_celebratory": false
+            },
+            "resource_depleted": {
+                "message": "messages.resource_depleted.description",
+                "title": "Depleted Resource!",
+                "priority": -2,
+                "display_time": 5.0,
+                "audio_event": "BAE_ui_hud_biggest_banner_neg"
+            }
+        },
+        "hud_event_sequences": {
+            // id: If notification, must match message name from above data,
+            // type: 0 = notification, 1 = animation, 2 = subtitle
+            // duration: Time in seconds to display notif or play animation
+            // If no duration provided for notification, display_time from message data will be used
+            "resource_first_discovered": [
+                {
+                    "id": "resource_discovered",
+                    "type": 0,
+                    "duration": 0.0,
+                    "priority": 2
+                },
+                {
+                    "id": "resource_reveal",
+                    "type": 1,
+                    "duration": 0.0,
+                    "priority": 2
+                },
+                {
+                    "id": "unlock_recipe",
+                    "type": 0,
+                    "duration": 0.0,
+                    "priority": 2
+                }
+            ]
+        }
+    }
+}

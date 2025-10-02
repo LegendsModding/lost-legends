@@ -1,0 +1,279 @@
+{    
+    "buildable_cards": [
+        {
+            "unique_card_id": "cine_ll05_stage01",
+            "cost": 0,
+            "tags": ["cine_ll05_stage01"],
+            "buildable": "badger:cine_ll05_stage01"
+        },
+        {
+            "unique_card_id": "cine_ll05_stage02",
+            "cost": 0,
+            "tags": ["cine_ll05_stage02"],
+            "buildable": "badger:cine_ll05_stage02"
+        }
+    ],
+    "placement_preference_cards": [
+        {
+        "unique_card_id": "distance_from_district_start_l5_chamber_range",
+        "cost": 0,
+        "tags": [
+            "l5_dfds_chamber_range"
+        ],
+        "placement_preference": "distance_from_district_start",
+        "distance_from_district_start": [160, 165],
+        "distance_to_zero_score": [10 , 10]
+        },
+        {
+        "unique_card_id": "distance_from_district_start_l5_antechamber_range",
+        "cost": 0,
+        "tags": [
+            "l5_dfds_antechamber_range"
+        ],
+        "placement_preference": "distance_from_district_start",
+        "distance_from_district_start": [280, 285],
+        "distance_to_zero_score": [10 , 10]
+        }
+    ],
+    "zone_height_change_cards": [
+        {
+            "unique_card_id": "ll5_1HeightDown",
+            "cost": 0,
+            "tags": ["ll5_1HeightDown"],
+            "biome": "lava_moat",
+            "zone_height_change": -1,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_0Height",
+            "cost": 0,
+            "tags": ["ll5_0Height"],
+            "biome": "lava_moat",
+            "zone_height_change": 0,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_1Height",
+            "cost": 0,
+            "tags": ["ll5_1Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 1,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_2Height",
+            "cost": 0,
+            "tags": ["ll5_2Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 2,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_3Height",
+            "cost": 0,
+            "tags": ["ll5_3Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 3,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_5Height",
+            "cost": 0,
+            "tags": ["ll5_5Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 5,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_6Height",
+            "cost": 0,
+            "tags": ["ll5_6Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 6,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_7Height",
+            "cost": 0,
+            "tags": ["ll5_7Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 7,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_10Height",
+            "cost": 0,
+            "tags": ["ll5_10Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 10,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12Height",
+            "cost": 0,
+            "tags": ["ll5_12Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 12,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_14Height",
+            "cost": 0,
+            "tags": ["ll5_14Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 14,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_15Height",
+            "cost": 0,
+            "tags": ["ll5_15Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 15,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_16Height",
+            "cost": 0,
+            "tags": ["ll5_16Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 16,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_17Height",
+            "cost": 0,
+            "tags": ["ll5_17Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 17,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_20Height",
+            "cost": 0,
+            "tags": ["ll5_20Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 20,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_22Height",
+            "cost": 0,
+            "tags": ["ll5_22Height"],
+            "biome": "nether_piglin",
+            "zone_height_change": 22,
+            "zone_height_control": "height_control_centered"
+        },
+
+//LL5 Chamber Height Cards
+        {
+            "unique_card_id": "ll5_12HeightAntechamber",
+            "cost": 0,
+            "tags": ["ll5_12HeightAntechamber"],
+            "biome": "nether_piglin_chamber_00",
+            "zone_height_change": 51,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12HeightChamberNW",
+            "cost": 0,
+            "tags": ["ll5_12HeightChamberNW"],
+            "biome": "nether_piglin_chamber_01",
+            "zone_height_change": 47,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12HeightChamberW",
+            "cost": 0,
+            "tags": ["ll5_12HeightChamberW"],
+            "biome": "nether_horderunner_chamber_02",
+            "zone_height_change": 43,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12HeightChamberSW",
+            "cost": 0,
+            "tags": ["ll5_12HeightChamberSW"],
+            "biome": "nether_rotters_chamber_03",
+            "zone_height_change": 39,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12HeightChamberS",
+            "cost": 0,
+            "tags": ["ll5_12HeightChamberS"],
+            "biome": "nether_piglin_chamber_04",
+            "zone_height_change": 35,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12HeightChamberSE",
+            "cost": 0,
+            "tags": ["ll5_12HeightChamberSE"],
+            "biome": "nether_horderunner_chamber_05",
+            "zone_height_change": 31,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12HeightChamberE",
+            "cost": 0,
+            "tags": ["ll5_12HeightChamberE"],
+            "biome": "nether_rotters_chamber_06",
+            "zone_height_change": 27,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12HeightChamberNE",
+            "cost": 0,
+            "tags": ["ll5_12HeightChamberNE"],
+            "biome": "nether_piglin_chamber_07",
+            "zone_height_change": 23,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_12HeightChamberN",
+            "cost": 0,
+            "tags": ["ll5_12HeightChamberN"],
+            "biome": "nether_horderunner_chamber_08",
+            "zone_height_change": 19,
+            "zone_height_control": "height_control_centered"
+        },
+        //Following are the heights used by the center chamber. Designed to be a small hill, tallest height in the center
+        {
+            "unique_card_id": "ll5_17HeightChamberCenter",
+            "cost": 0,
+            "tags": ["ll5_17HeightChamberCenter"],
+            "biome": "nether_rotters_final_chamber",
+            "zone_height_change": 18,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_16HeightChamberCenter",
+            "cost": 0,
+            "tags": ["ll5_16HeightChamberCenter"],
+            "biome": "nether_horderunner_final_chamber",
+            "zone_height_change": 17,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_15HeightChamberCenter",
+            "cost": 0,
+            "tags": ["ll5_15HeightChamberCenter"],
+            "biome": "nether_piglin_final_chamber",
+            "zone_height_change": 16,
+            "zone_height_control": "height_control_centered"
+        },
+        {
+            "unique_card_id": "ll5_14HeightChamberCenter",
+            "cost": 0,
+            "tags": ["ll5_14HeightChamberCenter"],
+            "biome": "nether_piglin_final_chamber",
+            "zone_height_change": 15,
+            "zone_height_control": "height_control_centered"
+        }
+    ]
+}
+            //    "nether_rotters",
+            //    "nether_piglin",
+            //    "nether",
+            //    "nether_horderunner",

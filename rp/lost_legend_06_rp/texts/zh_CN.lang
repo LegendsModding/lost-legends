@@ -1,0 +1,74 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=密林	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_06.title=末日树顶蹦床...！	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+hbui.lobby.lost_legend_06.title=末日树顶蹦床...！	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+lost_legend_06.marketplaceDescription=树林里有猪灵！骑着你信赖的鸟坐骑，与孢子族群展开迄今为止最高的战斗。击败这些树顶入侵者，获得黑曜石甲虫皮肤。	### Marketplace description. Long string: 60-250 characters. Marketplace description
+tips.lost_legend_06.description=使用弹跳菇把自己发射到与孢子族群的战斗中。留意位于树枝上的宝箱，这可以助你一臂之力。摧毁所有猪灵基地以获得奖励。	### Loading screen message. Long string: 60-250 characters.
+lost_legend_06.objective=在这个《失落的传奇》中，你必须穿越丛林的树顶才能到达（并击败）高耸的孢子族群基地。	### Pause and end screen objective message. Long string: 60-250 characters.
+lost_legend_06.reward.title=黑曜石甲虫皮肤	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+
+lost_legend_06.timer_update.title=计时器更新	### Timer update popup title. Tiny/Title string: 0-30 characters. The title for the message that pops up when there is a X amount of minutes remaining to complete the legend.
+lost_legend_06.timer_update.messsage=剩余 %1$d 分钟	### Timer update popup message. Tiny/Title string: 0-30 characters. The title for the message that pops up when there is a X amount of minutes remaining to complete the legend.
+lost_legend_06.defeat.message=猪灵还在上面...你准备好重新比赛了吗？	### End screen message body. Moderate string: 40-60 characters. The message body that shows up when the time runs out and the player is defeated.
+lost_legend_06.defeat.title=在树顶翻滚...	### End screen message title. Tiny/Title string: 0-30 characters. The message title that shows up when the time runs out and the player is defeated.
+lost_legend_06.objective.message=使用弹跳菇把自己发射到与孢子族群的战斗中。|[space]||+[key.item.allayChest]|留意位于树枝上的宝箱，这可以助你一臂之力。|[space]||+[key.item.piglinPortal]|摧毁所有猪灵基地以获得奖励。	### Objective message body. Moderate string: 40-60 characters. The message body for the objective.
+lost_legend_06.objective.title=弹跳到胜利	### Objective message title. Tiny/Title string: 0-30 characters. The message body for the objective.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_06.reminder.collect_chests=收集树顶的宝箱以获得额外资源。	### Reminder popup message. Moderate string: 40-60 characters. Reminder popup that shows up to remind players to pickup the chests in the treetops if the players don't collect any
+lost_legend_06.suggestion.glide.title=在树顶之间滑翔	### Suggestion popup title. Tiny/Title string: 0-30 characters. Suggestion popup that details how players can glide with the Big Beak mount.
+lost_legend_06.suggestion.glide.message=按住 |$[key.jump]| 按钮，与巨喙一起滑翔穿越丛林树顶。	### Suggestion popup message. Moderate string: 40-60 characters. Suggestion popup that details how players can glide with the Big Beak mount.
+lost_legend_06.suggestion.make_spawners=寻找绿树成荫的空地，在那里你可以建造生成器。记住，猪灵并不是唯一可以在空中架桥的动物。	### Suggestion popup message. Moderate string: 40-60 characters. Suggestion popup that players should build spawners in the trees when they approach a base.
+lost_legend_06.victory.message=你已经将孢子族群击倒（实际上是摔下悬崖）。恭喜你获得应得的奖励！	### End screen message body. Moderate string: 40-60 characters. Suggestion popup that players should build spawners in the trees when they approach a base.
+lost_legend_06.victory.title=胜利	### End screen message title. Tiny/Title string: 0-30 characters. Suggestion popup that players should build spawners in the trees when they approach a base.
+lost_legend_06.wmap.obstacle_village_description=孢子族群在这里建造了它们迄今为止最高的基地。	### World map village description body. Moderate string: 40-60 characters. Describes the village when the player hovers over the village in the world map.
+lost_legend_06.wmap.medium.description=中型基地，中等奖励。|[divider]|资源奖励：|[newline]||*[style.centered]||+[key.item.prismarine]||*[style]||[divider]|孢子族群向狩猎族群借来了猪灵发射器。	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a medium piglin base. This a core part of the tooltip that never changes. It is used to highlight the rewards you receive from sieging/destroying this base, as well as how this base is different in this specific Lost Legend.
+lost_legend_06.wmap.large.description=大型基地，奖励丰厚。|[divider]|资源奖励：|[newline]||*[style.centered]||+[key.item.prismarine]||*[style]||[divider]|孢子族群向狩猎族群借来了猪灵发射器。	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a large piglin base. This a core part of the tooltip that never changes. It is used to highlight the rewards you receive from sieging/destroying this base, as well as how this base is different in this specific Lost Legend.
+lost_legend_06.suggestion.bridge.title=在间隙之间架桥	### Suggestion popup title. Tiny/Title String: 0-30 characters. Suggestion to get players to build bridges if they haven't in a while.
+lost_legend_06.suggestion.bridge.message=猪灵并不是唯一可以在空中架桥的动物。使用你自己的长桥接近它们的基地。	###  Suggestion popup message body. Long string: 60-250 characters. Suggestion to get players to build bridges if they haven't in a while.
+lost_legend_06.piglin_portal.destroyed.title=猪灵传送门被摧毁	### Notification popup title. Tiny/Title String: 0-30 characters. Notification telling players they have destroyed a certain number of portals
+lost_legend_06.piglin_portal.destroyed.message=还有 %1$d 个传送门。加油！	### Notification popup message body. Moderate string: 40-60 characters. Notification telling players they have destroyed a certain number of portals
+lost_legend_06.piglin_portal.destroyed_one_remaining.title=猪灵传送门被摧毁	### Notification popup message body. Tiny/Title String: 0-30 characters. Notification telling players they have one more portal to destroy.
+lost_legend_06.piglin_portal.destroyed_one_remaining.message=只剩 1 个传送门了。前方就是胜利！	### Notification popup message body. Moderate string: 40-60 characters. Notification telling players they have one more portal to destroy.
+lost_legend_06.rewards.treasure_chest.title=宝箱奖励	### Reward notification popup title. Tiny/Title String: 0-30 characters. Notification that highlights the individual resources and amounts the player has found
+lost_legend_06.rewards.treasure_chest.message_3=你找到了 %1$d %2$s|+[%3$s]|	### Reward notification popup message body. Short string: 20-40 characters. Highlights the individual resources and amounts the player has found
+lost_legend_06.rewards.treasure_chest.message_6=你找到了 %1$d %2$s|+[%3$s]|、%4$d %5$s|+[%6$s]|	### Reward notification popup message body. Short string: 20-40 characters. Highlights the individual resources and amounts the player has found
+lost_legend_06.rewards.treasure_chest.message_9=你找到了 %1$d %2$s|+[%3$s]|、%4$d %5$s|+[%6$s]|、%7$d %8$s|+[%9$s]|	### Reward notification popup message body. Short string: 20-40 characters. Highlights the individual resources and amounts the player has found
+lost_legend_06.rewards.treasure_chest.message_12=你找到了 %1$d %2$s|+[%3$s]|、%4$d %5$s|+[%6$s]|、%7$d %8$s|+[%9$s]|、%10$d %11$s|+[%12$s]|	### Reward notification popup message body. Short string: 20-40 characters. Highlights the individual resources and amounts the player has found
+lost_legend_06.suggestion.build_wellhouse.title=建造一座井楼	### Suggestion popup title. Tiny/Title String: 0-30 characters. Suggestion for players to build a wellhouse, triggers after they've destroyed their first piglin portal and if they don't have a wellhouse.
+lost_legend_06.suggestion.build_wellhouse.message=你现在有足够的资源来建造一座|*[style.bold]|井楼|+[buildables.zone.housing]||*[style]|	### Suggestion popup message body. Moderate string: 40-60 characters. Suggestion for players to build a wellhouse, triggers after they've destroyed their first piglin portal and if they don't have a wellhouse.
+lost_legend_06.suggestion.destroy_nether_spreaders.title=计划你的攻击	### Suggestion popup title. Tiny/Title String: 0-30 characters. Suggestion for players to destroy nether spreaders in order to build be able to establish a forward base. Only triggers if they player is in the base and hasn't destroyed a nether spreader.
+lost_legend_06.suggestion.destroy_nether_spreaders.message=当你摧毁下界扩散机时，可以使用你的清理下界岩旋律来为前方基地腾出空间。	### Suggestion popup message body. Long string: 60-250 characters. Suggestion for players to destroy nether spreaders in order to build be able to establish a forward base. Only triggers if they player is in the base and hasn't destroyed a nether spreader.
+lost_legend_06.suggestion.on_death_wellhouse.title=利用井楼快速移动	### Suggestion popup title. Tiny/Title String: 0-30 characters. Suggestion for players to build a wellhouse, triggers when they've died without building a wellhouse.
+lost_legend_06.suggestion.on_death_wellhouse.message=记住，如果你死了，井楼|+[buildables.zone.housing]|将作为重生点。你也可以快速移动到这些点。	### Suggestion popup title. Long string: 60-250 characters. Suggestion for players to build a wellhouse, triggers when they've died without building a wellhouse.
+lost_legend_06.suggestion.portal_invulnerable.title=无懈可击的传送门	### Warning popup title. Tiny/Title String: 0-30 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+lost_legend_06.suggestion.portal_invulnerable.message=在摧毁传送门之前，你需要先摧毁熔岩圈。	### Suggestion popup message body. Long string: 60-250 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+
+tutorial.outposts.hint_text=为较近的生成点建造一座井楼 |+[buildables.zone.housing]|	### Suggestion popup message body. Long string: 60-250 characters. Suggestion that highlights the wellhouse, and provides a link to the songbook entry.
+resources.flames_of_creation.name=创造之火	### The name of the resource granted from chests. Tiny/Title string: 0-30 characters. Name of the resource granted by piglin chests that increases the number of units the player can spawn at a time. See the campaign Flames of Creation upgrade structure for more information.
+resources.lure_cap.name=诱饵数量	### The name of a resource granted from chests. Tiny/Title string: 0-30 characters. Name of the resource granted by piglin chests that increases the number of units the player can spawn at a time. See the campaign Flames of Creation upgrade structure for more information.
+structures.zoner_fort_outpost.description=在对抗猪灵的战斗中，这是很好的作战基地。记住，如果你死了，井楼将作为重生点。你也可以快速移动到这些点。	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. Wellhouses are player built forward outposts that act as a respawn and fast travel point. They have fountains like the Well of Fate, allowing them to be connected to it and enabling fast travel.

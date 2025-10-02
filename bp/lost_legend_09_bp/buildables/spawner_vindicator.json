@@ -1,0 +1,131 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:spawner_vindicator",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Player",
+      "type": "Player"
+    },
+    "components": {
+      "badger:buildable_presentation": {
+        "icon": "zoner_apply_dot",
+        "tooltip_title": "structures.spawner.vindicator.pvp.name",
+        "tactical_description": "structures.spawner.vindicator.pvp.tactical_description",
+        "tooltip_description": "structures.spawner.vindicator.pvp.description",
+        "buildable_category": "mobs",
+        "sort_order": 1800
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "spawner_vindicator_hut",
+        "build_time": 20,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end",
+        "buildable_placed_player_trigger": "on_building_spawner_vindicator"
+      },
+      "badger:buildable_requirement": {
+        "exclusive_zone_alliance_rule": "enemy",
+        "unlock": [
+          {
+            "item": "unlock_spawner_vindicator",
+            "amount": 1
+          }
+        ],
+        "recipe": [
+          {
+            "item": "redstone",
+            "amount": 50
+          },
+          {
+            "item": "emerald",
+            "amount": 120
+          },
+          {
+            "item": "iron",
+            "amount": 25
+          }
+        ],
+        "ticket_cost": [
+          {
+            "ticket": "build",
+            "amount": 1
+          }
+        ],
+        "invalid_blocks": [],
+        "invalid_block_tags": [
+          "water",
+          "lava",
+          "netherrack",
+          "gatherable_denether",
+          "piglin_base_not_buildable",
+          "barrier",
+          "world_hazard"
+        ]
+      },
+      "badger:buildable_spawner": {
+        "types": [
+          {
+            "type": "badger:mob_illager_axe",
+            "percentage": 1
+          }
+        ],
+        "cap": -1,
+        "batch": 1,
+        "rate": 0,
+        "offset": [
+          0,
+          0,
+          5.25
+        ],
+        "max_height_difference": 4,
+        "disable_wander": true,
+        "enable_recall": true,
+        "requires_input": true,
+        "has_spawn_cost": true
+      },
+      "badger:text_markup_icon_name": {
+        "name": "key.item.vindicatorSpawner"
+      },
+      "badger:rewards": {
+        "reward": [
+          {
+            "item": "ui_tracking_spawner_warrior",
+            "amount": 1
+          }
+        ]
+      },
+      "badger:interactable": {
+        "interactions": [
+          {
+            "name": "interaction_zone",
+            "range": 4,
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly",
+            "input_layout_override": "overlay_gameplay_interaction_spawner",
+            "input_layout_under_construction": "overlay_gameplay_under_construction"
+          }
+        ]
+      },
+      "badger:lost_entity_recall_point": {
+        "min_recall_radius": 0.0,
+        "min_entity_distance_from_hero": 0.0,
+        "alliance_rule_filter": "can_recall",
+        "tag_filter": {
+          "include_tags": [],
+          "exclude_tags": []
+        },
+        "include_in_combat": true,
+        "disable_influencing_during_channel": false,
+        "arrival_min_radius": 0.0,
+        "arrival_max_radius": 5.0,
+        "arrival_max_height_difference": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=עץ	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths:
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_05.title=כור היתוך	### Tiny/Title string: 0-30 characters. Title of the Lost Legend. Similar words for Crucible are Challenge, Test, Gauntlet, Trial.   {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.marketplaceDescription=יש להילחם ולפלס דרך בין שמונה חדרים עמוסי פיגלינים מסוכנים כדי לזכות בסקין הגיבור 'אלוף כור ההיתוך'.	###Long string: 60-250 characters. This is a description for the Lost Legend pack in the the marketplace. 
+lost_legend_05.objective=יש להילחם ולפלס דרך בין שמונה חדרים עמוסי פיגלינים כדי להגיע אל חזיר הבר הגדול שבלב כור ההיתוך לפני שייגמר הזמן.	###Long string: 60-250 characters. This is the objective of the legend. Players must make their way through several areas and make it to the center to defeat the boss before time runs out.
+lost_legend_05.reward.title=סקין גיבור 'אלוף כור ההיתוך'	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+
+lost_legend_05.timerAnnounceMins.title=עדכון טיימר	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.timerAnnounceMins=נותרו %1$d דקות	###Tiny/Title string: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+lost_legend_05.timerAnnounceSecs.title=עדכון טיימר	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.timerAnnounceSecs=נותרו %1$d שניות	###Tiny/Title string: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+
+lost_legend_05.objective.title=זה הזמן לכסח את כור ההיתוך	###Tiny/Title string: 0-30 characters. Title that says to defeat the challenge or trial.
+lost_legend_05.objective.message=יש להילחם ולפלס דרך בין שמונה חדרים עמוסי פיגלינים כדי להגיע אל|+[key.item.greatHog]|חזיר הבר הגדול שבלב כור ההיתוך לפני שייגמר הזמן.|[space]||+[key.item.piglinChamber]|יש להיכנס לחדר הראשון.|[space]||+[key.item.piglinRunt]|יש להביס פיגלינים שנוצרים ועולים מהבורות.	###Long string: 60-250 characters. Gives instructions and the objective about what to do and that the player sword has been enhanced.
+
+lost_legend_05.spawnReminder=יש לבנות מייצר באזור שלא הושחת בנת'ר כדי לייצר חברים נוספים ולהמשיך להילחם.	###Long string: 60-250 characters. Reminder to build a spawner before moving into the next chamber.
+
+lost_legend_05.swordReminder.title=חרב של אגדה	###Tiny/Title string: 0-30 characters. Title that says the player sword is a powerful legendary sword.
+lost_legend_05.swordReminder=|+[key.item.toolbarOffense]| באגדה זו תהיה בידך חרב חזקה במיוחד כדי לפלס דרך בין פולשי הנת'ר הנבזיים.	###Long string: 60-250 characters. Reminder that the sword is more powerful in this lost legend. It deals more damage and has knockback.
+
+lost_legend_05.noSpawnsWarning.title=יצירת בעלי ברית	###Tiny/Title string: 0-30 characters. Title that says to create more friends
+lost_legend_05.noSpawnsWarning=|+[key.item.warningIcon]| לא ייצרת חברים. מסוכן להמשיך לבד.	###Moderate string: 40-60 characters. Warning message if a player moves to the next chamber without spawning units. 
+
+lost_legend_05.respawnResourcesReminder.title=כור ההיתוך שורף...	###Tiny/Title string: 0-30 characters. Title for message window that appears when player dies.
+lost_legend_05.respawnResourcesReminder=אבל האש הזאת רק תחזק אותך. מומלץ להשתמש במשאבים אלה כדי לאסוף כוחות חדשים ולהמשיך להילחם!	###Long string: 60-250 characters. A note for the player when they die that they get some resources to help out.
+
+lost_legend_05.instructions.title=זה הזמן לייצר בעלי ברית	###Tiny/Title string: 0-30 characters. Short title saying to spawn more friends.
+lost_legend_05.instructions.message=יש להשתמש בפריזמרין|+[key.item.prismarine]|כדי לבנות מייצרים באזור נטול נת'ר (מומלץ לחפש את עמוד האור)|[space]|יש להשתמש בלאפיס|+[key.item.lapis]|כדי לייצר חברים.|[space]||+[key.item.warningIcon]|כל מייצר יכול לייצר מספר מוגבל בלבד של חברים. כדי לזמן חברים נוספים צריך לבנות עוד מייצרים.	###Long string: 60-250 characters. Instructions on how to spawn more mobs and how to manipulate the spawners. Costs for mobs and spawners are also different from Campaign.
+
+lost_legend_05.trouble.title=אם "נתקלים בצרות"…	###Tiny/Title string: 0-30 characters. Title that implies that if anything bad happens to the player, like if they die or fall into lava...
+lost_legend_05.trouble.message=יהיה באפשרותך לייצר מחדש עם מספיק משאבים כדי לחזור להילחם.	###Moderate string: 40-60 characters. The players will receive resources after respawning.
+
+lost_legend_05.currentChamber.title=חדר	###Tiny/Title string: 0-30 characters. Title for current chamber or area
+lost_legend_05.currentChamber.message=%1$s/9	###Tiny/Title string: 0-30 characters. This just shows a number fraction. No translation needed
+
+lost_legend_05.resourcesReceived.title=פרס שצברת מהחדר	###Tiny/Title string: 0-30 characters. Title for the resource reward earned by clearing a chamber
+lost_legend_05.resourcesReceived.message=|*[style.bold]|%1$s |+[key.item.lapis]||*[style]| וגם |*[style.bold]|%2$s |+[key.item.prismarine]||*[style]|	###Tiny/Title string: 0-30 characters. Shows two resource rewards, translation needed for the word "and"
+
+lost_legend_05.respawnResourcesReceived.title=אספקת חירום	###Tiny/Title string: 0-30 characters. Title for resource window that shows up when a player respawns.
+lost_legend_05.respawnResourcesReceived.message=|*[style.bold]|%1$s |+[key.item.lapis]||*[style]|	###Tiny/Title string: 0-30 characters. Text for the resource given after a respawn. No translation needed, this is just an icon and a number.
+
+lost_legend_05.boss.title=החדר האחרון	###Tiny/Title string: 0-30 characters. This is the last chamber/area
+lost_legend_05.boss.message=יש להביס את חזיר הבר הגדול	###Tiny/Title string: 0-30 characters. Player being told to defeat the boss.
+
+lost_legend_05.victory.title=כור ההיתוך נכבש	###Tiny/Title string: 0-30 characters. Short title for successfully defeating the lost legend
+lost_legend_05.victory.message=כל הכבוד! נלחמת יפה היום, זה הזמן לקבל את הפרס ולענוד אותו בגאווה.	###Long string: 60-250 characters. Congratulatory note and reminder to collect their reward.
+
+lost_legend_05.defeat.title=אסון כור ההיתוך	###Tiny/Title string: 0-30 characters. Failed to defeat the Lost Legend title
+lost_legend_05.defeat.message=ביום זה ניצחו הפיגלינים, אבל אגדות אפשר לספר שוב…	###Long string: 60-250 characters. Piglins won, but the player can try again.
+
+lost_legend_05.spawner.cavalryGolem.description=ניתן לייצר אותם באמצעות אינטראקציה עם המבנה, וכל מוב יחייב את ניצול המשאבים הבאים:|[newline]||*[style.bold]|-6 לאפיס|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 להבת נאמנות|+[key.item.allegianceFlame]||*[style]|	### Songbook + Placement Preview string. Long string: 60-250 characters. Description text in the songbook and Placement Preview for this structure. A player built structure that is used to spawn grindstone golems, fast charging and disruptive melee mobs. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once. Placement Preview is the mode the player enters when trying to construct structures.
+lost_legend_05.spawner.creeper.description=ניתן לייצר אותם באמצעות אינטראקציה עם המבנה, וכל מוב יחייב את ניצול המשאבים הבאים:|[newline]||*[style.bold]|-10 לאפיס|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 להבת נאמנות|+[key.item.allegianceFlame]||*[style]|	### Songbookstring. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn creepers, mobs from original minecraft that run up to enemies/structures and explode. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.skeleton.description=ניתן לייצר אותם באמצעות אינטראקציה עם המבנה, וכל מוב יחייב את ניצול המשאבים הבאים:|[newline]||*[style.bold]|-10 לאפיס|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 להבת נאמנות|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn skeletons, mobs from original minecraft armed with a bow and arrow that excel at long range attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.stoneGolem.description=ניתן לייצר אותם באמצעות אינטראקציה עם המבנה, וכל מוב יחייב את ניצול המשאבים הבאים:|[newline]||*[style.bold]|-6 לאפיס|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 להבת נאמנות|+[key.item.allegianceFlame]||*[style]|	### Songbookstring. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn cobblestone golems, melee mobs that are excellent at dealing damage to structures. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.supportGolem.description=ניתן לייצר אותם באמצעות אינטראקציה עם המבנה, וכל מוב יחייב את ניצול המשאבים הבאים:|[newline]||*[style.bold]|-6 לאפיס|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 להבת נאמנות|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn mossy golems, support oriented mobs that heal your other units. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.woodGolem.description=ניתן לייצר אותם באמצעות אינטראקציה עם המבנה, וכל מוב יחייב את ניצול המשאבים הבאים:|[newline]||*[style.bold]|-6 לאפיס|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 להבת נאמנות|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn plank golems, ranged mobs with short range but high rate of fire. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.zombie.description=ניתן לייצר אותם באמצעות אינטראקציה עם המבנה, וכל מוב יחייב את ניצול המשאבים הבאים:|[newline]||*[style.bold]|-10 לאפיס|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 להבת נאמנות|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn zombies, melee mobs from original minecraft that are very resilient to most attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.vindicator.pvp.description=ניתן לייצר לוחמים באמצעות אינטראקציה עם בקתת הלוחם. כל לוחם יחייב את ניצול המשאבים הבאים:|[newline]||*[style.bold]|-15 לאפיס|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 להבת נאמנות|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn zombies, melee mobs from original minecraft that are very resilient to most attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.vindicator.pvp.tactical_description=מייצר לוחמים|+[key.item.vindicatorSpawner]| – מובים רבי עוצמה המצטיינים בכיבוש והבסת פיגלינים.	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn warriors, mobs that excel at destroying other mobs. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+
+
+###BIOME NAME OVERRIDES
+biome.nether_piglin_chamber_00=חדר כניסה	###Tiny/Title string: 0-30 characters. Title for starting chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_01=חדר ראשון	###Tiny/Title string: 0-30 characters. Title for Chamber 1  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_02=חדר שני	###Tiny/Title string: 0-30 characters. Title for Chamber 2  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_chamber_03=חדר שלישי	###Tiny/Title string: 0-30 characters. Title for Chamber 3  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_04=חדר רביעי	###Tiny/Title string: 0-30 characters. Title for Chamber 4  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_05=חדר חמישי	###Tiny/Title string: 0-30 characters. Title for Chamber 5  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_chamber_06=חדר שישי	###Tiny/Title string: 0-30 characters. Title for Chamber 6  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_07=חדר שביעי	###Tiny/Title string: 0-30 characters. Title for Chamber 7  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_08=חדר שמיני	###Tiny/Title string: 0-30 characters. Title for Chamber 8  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_final_chamber=חדר בוס	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_final_chamber=חדר בוס	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_final_chamber=חדר בוס	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+
+###MAIN GAME STRING OVERRIDES
+resources.emerald.description=לאפיס מתדלק את להבות היצירה ומאפשר ייצור גלמים ומובים. ב'אגדה אבודה' זו כמות הלאפיס מוגבלת וניתן להשקיע אותו רק בין החדרים.	### In-Game string. Journal Description String: Up to 400 characters. The description text of a unique resource that can be found in village chests or dropped from piglins. Lapis is required in order to spawn mobs at spawners, making it a pre-requisite for effective combat. This string appears as an entry in the journal.
+resources.xp_common.description=באגדה אבודה זו, פריזמרין משמש לבניית מייצרים שמייצרים חברים נוספים שיעזרו לך להתקדם בין החדרים. באפשרותך לבנות מייצרים רק בין קרבות, וכן לפרק מייצרים כדי לבנות מייצרים אחרים לפי הצורך.	### In-Game string. Journal String: Up to 400 characters. The description text of a unique resource that can be found from destroying piglin structures, in some chests and as a reward for destroying their bases. Prismarine is required to construct Well of Fate improvements, which grant the player and their army unique bonuses that increase their power. E.g. You can gather new resources, spawn more mobs, etc. This string appears in the Journal. 
+messages.spawner_cap_limit_reached=מייצר זה לא יכול לתמוך במובים נוספים.	###Moderate string: 40-60 characters. This is an error message that appears when a spawner cannot spawn additional mobs and the player is still trying to spawn more.
+
+tips.lost_legend_05.description=יש להביס את חזיר הבר הגדול בלב כור ההיתוך לפני שנגמר הזמן, ולהרוויח פרס.	###Long string: 60-250 characters. Loading screen tip to defeat the boss before time runs out in order to earn a reward.

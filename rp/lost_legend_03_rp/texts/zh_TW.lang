@@ -1,0 +1,58 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=木頭	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_03.title=駱馬傳說	###Tiny/Title string: 0-30 characters. Title string.
+lost_legend_03.marketplaceDescription=有時我們需要的並非眾所期盼的那種英雄。解救好友，獲得「榮譽」駱馬坐騎外觀。	###Marketplace Blurb: 0-375 characters
+lost_legend_03.objective=與駱馬一起... 摧毀傳送門	###Moderate string: 40-60 characters.
+lost_legend_03.reward.title=「榮譽」駱馬	###Tiny/Title string: 0-30 characters. The name of the reward (horse mount skin) for completing this Lost Legend.
+
+lost_legend_03.introMessage=在這個傳說裡，你必須把駱馬弟兄們從貪婪的豬布林手中解救出來，並（用大量的唾液）摧毀那些豬布林的傳送門。在時間結束之前摧毀傳送門來獲得獎勵。	###Long string: 60-250 characters. Description string that informs the player of the goals they must complete. They need to sneak into piglin bases, free captured friendly llamas, and then destroy the portal in the base.
+lost_legend_03.introMessage.title=與駱馬... 一起摧毀傳送門 |[newline]|！	###Tiny/Title string: 0-30 characters. A playful and silly way of expressing the main objective of the Lost Legend.
+
+lost_legend_03.Llamageddon.hudObjectiveText=摧毀豬布林傳送門	###A reminder of the player's objective shown in the top-right corner of the screen. Tiny/Title string:0-30 characters
+
+lost_legend_03.map.piglinBaseDescription=潛入豬布林基地，解救好友。	###Text shown on the world map when the player's cursor hovers over a Piglin Base. Tiny/Title string:0-30 characters
+
+lost_legend_03.victory.title=勝利	###Tiny/Title string: 0-30 characters. Shown when the player wins the game.
+lost_legend_03.victory.victory=你拯救了好友，也把豬布林趕回了地獄，並證明了來自於各種毛茸茸的形狀和大小的勇氣。恭喜你獲得了應得的獎勵。	###Long string: 60-250 characters. Text explaining the players victory
+
+lost_legend_03.fail.title=駱馬遺憾	###Tiny/Title string: 0-30 characters. Shown when the player loses the game.
+lost_legend_03.fail.fail=你的時間耗盡了，且未能解救出所有朋友，但傳說是可以重寫的。再試一次吧！	###Short string: 20-40 characters. Success message for beating Lost Legend 3.
+
+lost_legend_03.remaining.title=已摧毀豬布林傳送門	###Tiny/Title string: 0-30 characters. Shown when the player defeats a Piglin Base.
+lost_legend_03.remaining.bases=還剩下 %1$d 個傳送門。|[newline]| 去吧駱馬，上！	###Short string: 20-40 characters. Informs the player how many piglin bases they still have to defeat to win. Also gives the Llamas a word of encouragement.
+
+lost_legend_03.lure=點選 |$[key.heroLure]| 來引誘駱馬	###Short string: 20-40 characters. Reminds the player to lure the llamas.
+lost_legend_03.lava.coil=你必須先摧毀熔岩線圈，才能摧毀傳送門。	###Short string: 20-40 characters. Reminds the player to destroy the lava coils before attacking the portal.
+
+
+tutorial.lost_legend_03_spitting.hint_text=點選 |$[key.hero_attack]| 來吐出唾液。	###Tiny/Title string: 0-30 characters. Shown if the player does not attempt to attack for 30 seconds of playtime.
+tutorial.lost_legend_03_spitting.paragraph_description=點選 |$[key.hero_attack]| 來吐出唾液。這會對敵人造成少量傷害，但不會對建築物造成傷害。	###Long string: 60-250 characters. Text explaining what the player's spitting attack does.
+tutorial.lost_legend_03_spitting.title=駱馬唾液攻擊	###Tiny/Title string: 0-30 characters. 
+
+tips.lost_legend_03.description=駱馬不會孤軍奮戰。解救你的朋友並在期限前摧毀傳送門以獲得獎勵。	### Description as seen from the loading screen. Long string: 60-250 characters

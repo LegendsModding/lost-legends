@@ -1,0 +1,155 @@
+{
+    "format_version": "1.10.0",
+    "particle_effect": {
+        "description": {
+            "identifier": "badger:fx_tower_piglin_knockback_attack_aoe_cloud",
+            "basic_render_parameters": {
+                "materials_list": ["mat_badger_fx_blend_ramp_smoke_round_neather"]
+            },
+            "optimizations": {
+                "do_not_spawn_distance": 300,
+                "suspend_distance": 150.01
+            }
+        },
+        "components": {
+            "minecraft:emitter_rate_instant": {
+                "num_particles": 200
+            },
+            "minecraft:emitter_lifetime_once": {
+                "active_time": 3
+            },
+            "badger:emitter_shape_cylinder": {
+                "offset": [
+                    0,
+                    -5.5,
+                    0
+                ],
+                "arc_offset": 0.0,
+                "arc": 360.0,
+                "radius": 20.0,
+                "length": 1.5,
+                "vertical_angle": 0.0,
+                "thickness_ratio": 1.0,
+                "emission_mode": "volume",
+                "direction_mode": "aligned",
+                "inward_direction": false
+            },
+            "minecraft:particle_initial_speed": "math.random(1, 2)",
+            "minecraft:particle_initial_spin": {
+                "rotation": "math.floor(math.random(0.0, 3.99)) * 90.0",
+                "rotation_rate": 0
+            },
+            "minecraft:particle_lifetime_expression": {
+                "max_lifetime": "Math.Random(2, 3)"
+            },
+            "minecraft:particle_motion_dynamic": {
+                "linear_acceleration": [
+                    0,
+                    "(math.random(0.2,5) * query.particle_random_1)",
+                    0
+                ],
+                "linear_drag_coefficient": "math.random(6,10)",
+                "rotation_acceleration": 0,
+                "rotation_drag_coefficient": 0
+            },
+            "badger:particle_appearance_billboard": {
+                "size": [
+                    "1.5",
+                    "1.5"
+                ],
+                "initial_scale": [
+                    1.2,
+                    1.8
+                ],
+                "animated_scale": "math.lerp(0.7,1.6,query.particle_normalized_age * 0.5)",
+                "facing_camera_mode": "rotate_xyz",
+                "flipbook": {
+                    "layout": {
+                        "columns_count": 12,
+                        "rows_count": 3,
+                        "frame_iteration": "row",
+                        "row_index": [
+                            0,
+                            1
+                        ],
+                        "frame_start": 0
+                    },
+                    "time_integration": {
+                        "mode": "cycle",
+                        "cycles_count": 1
+                    }
+                }
+            },
+            "minecraft:particle_appearance_tinting": {
+                "gradient": {
+                    "0.0": [
+                        0.45,
+                        0.45,
+                        0.45,
+                        1.0
+                    ],
+                    "1.0": [
+                        0.35,
+                        0.35,
+                        0.35,
+                        1.0
+                    ]
+                },
+                "interpolant": "query.particle_normalized_age"
+            }
+        },
+        "curves": {
+            "variable.fps": {
+                "type": "hermite",
+                "input": "query.particle_normalized_age",
+                "control_points": [
+                    {
+                        "position": [
+                            0.0,
+                            -0.0028750289821470321
+                        ],
+                        "tangent_a": [
+                            0.1,
+                            0.0
+                        ],
+                        "tangent_b": [
+                            -0.1,
+                            0.0
+                        ],
+                        "locking": "full"
+                    },
+                    {
+                        "position": [
+                            0.16920757245769805,
+                            0.0027822861117552389
+                        ],
+                        "tangent_a": [
+                            0.28351063829787237,
+                            -0.008771416876206084
+                        ],
+                        "tangent_b": [
+                            -0.28351063829787237,
+                            0.008771416876206084
+                        ],
+                        "locking": "full"
+                    },
+                    {
+                        "position": [
+                            1.0,
+                            0.73721731772037846
+                        ],
+                        "tangent_a": [
+                            0.092021276595744689,
+                            0.16665692064791537
+                        ],
+                        "tangent_b": [
+                            -0.092021276595744689,
+                            -0.16665692064791537
+                        ],
+                        "locking": "full"
+                    }
+                ]
+            }
+        }
+    }
+}

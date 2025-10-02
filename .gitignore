@@ -1,0 +1,71 @@
+# Gitignore for Lost Legends Repository
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.bak
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.log
+*.bin
+*.o
+*.so
+*.a
+*.d
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~
+.#*
+
+# Minecraft specific files (if any generated in this repo root)
+# These are typically within the BP/RP folders, but good to have here just in case.
+*.mcaddon
+*.mcpack
+*.mcworld
+
+# Dependency directories
+node_modules/
+vendor/
+target/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python/
+env/
+venv/
+.venv/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+temp/
+tmp/
+
+# Gemini CLI specific
+.gemini/
+.gemma/
+.ruff_cache/
+
+# Other common ignores
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.vs/
+.history/
+.DS_Store

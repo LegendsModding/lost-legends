@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "code:place_weighted_random": {
+    "description": {
+    "identifier": "badger:feature_nether_horderunners_piglin_grass_weighted"
+    },
+    "features": [
+      ["badger:feature_plant_nether_grass_dried", 30.0],
+      ["badger:feature_plant_nether_grass_dried_small", 30.0],
+      ["badger:feature_plant_nether_grass_dried_tall", 30.0],
+      ["badger:feature_plant_netherwart_dried_small", 10.0],
+      ["badger:feature_plant_netherwart_dried_large", 10.0],
+      ["badger:feature_nether_horderunners_piglin_grass_scatter", 3.0]
+      
+
+    ]
+  }
+}

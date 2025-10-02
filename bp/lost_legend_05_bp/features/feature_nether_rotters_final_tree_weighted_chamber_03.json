@@ -1,0 +1,12 @@
+{
+  "format_version": "1.13.0",
+  "code:place_weighted_random": {
+    "description": {
+      "identifier": "badger:feature_nether_rotters_final_tree_weighted_chamber_03"
+    },
+    "features": [
+      ["badger:feature_nether_rotters_mushroom_sml",10.0],
+      ["badger:feature_nether_rotters_mushroom",10.0]
+    ]
+  }
+}

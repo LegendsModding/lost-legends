@@ -1,0 +1,95 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Træ	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_09.title=Sne vs. snuder	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+hbui.lobby.lost_legend_04.title=Sne vs. snuder	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_09.marketplaceDescription=I denne legende står rødstenskasteren øverst på enhver piglins ønskeseddel. Spred ren formålsløs ødelæggelse for at få snevogter-helteskinnet.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_09.objective=Ødelæg portalbasen	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_09.description=Spræng dig vej igennem piglinbasen, og ødelæg portalen for at vinde.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_09.reward.title=Snevogter-helteskin	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend.
+
+
+lost_legend_09.introMessage.title=Skyd løs!	###Tiny/Title String: 0-30 characters. Title for the Intro message.
+lost_legend_09.introMessage=|[space]|Det eneste, du har, er en rødstenskaster. Få det til at tælle! |[space]||+[key.item.piglinPortal]| Ødelæg portalen for at vinde |[space]||+[key.item.village]| Beskyt springvandet |[space]||+[key.item.error]| Ingen samling af mobs  |[space]||+[key.item.shieldTower]|Ødelæg pansrede tårne for opgraderinger 	### Details the objectives from a narrative and gameplay perspective. Long string: 60-250 characters
+
+lost_legend_09.rsl_destroyed.title=Rødstenskaster ødelagt	###Tiny/Title String: 0-30 characters. Title of the notification  for losing the redstone launcher
+lost_legend_09.rsl_destroyed=Saml mere rødsten i landsbyen, og byg én til.	###Moderate string: 40-60 characters. Notification  for losing the redstone launcher
+
+lost_legend_09.rsl_destroyed_village_chest_pending.title=Rødsten tilgængeligt	###Tiny/Title String: 0-30 characters. Title of the notification for missing the village chest for more than 5 minutes
+lost_legend_09.rsl_destroyed_village_chest_pending=|[space]||+[key.item.redstoneLauncher]|Hvis du mister rødstenskasteren, mister du al din rødsten. Tjek landsbykisten for mere.	###Long string: 60-250 characters. Body of the notification for missing the village chest for more than 5 minutes
+
+lost_legend_09.redstone_replenished.title=Rødsten genopfyldt	###Tiny/Title String: 0-30 characters. Title of the message informing players they can build redstone launchers again.
+lost_legend_09.redstone_replenished=Du kan bygge en rødstenskaster igen.	###Tiny/Title String: 0-30 characters. Informs players they can build redstone launchers again. 
+
+lost_legend_09.buff_batch_size_2.title=Pansret tårn ødelagt	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_2=Spawnere genererer nu to mobs ad gangen.	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_rsl_range.title=Pansret tårn ødelagt	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_rsl_range=Rødstenskasterens rækkevidde er steget med 40 %	###Tiny/Title String: 0-30 characters. Title of the global buff.
+
+lost_legend_09.buff_spawn_rate.title=Pansret tårn ødelagt	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_spawn_rate=Forstærkninger spawner 30 % hurtigere	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_batch_size_3.title=Pansret tårn ødelagt	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_3=Spawnere genererer nu tre mobs ad gangen.	###Moderate string: 40-60 characters. Description of the global buff.
+
+lost_legend_09.spawners_under_attack.title=Landsby under angreb	###Tiny/Title String: 0-30 characters. Title of the warning for when the spawners are being attacked
+lost_legend_09.spawners_under_attack=|[space]|Beskyt landsbyspawnerne og springvandet for enhver pris.	###Moderate string: 40-60 characters. Description of the warning for thwen the spawners are being attacked
+
+lost_legend_09.lava_coil_destroyed_1.title=Nye piglingruber	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_1=|[space]||+[key.item.warningIcon]| Piglinerne er i gang med at bygge fem piglingruber for at imødegå dit forsvar.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_2.title=Baseopgraderinger er på vej ...	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_2=|[space]||+[key.item.warningIcon]|Piglinbyggere arbejder hårdt for at opgradere basen i deres forsøg på at stoppe dig.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_3.title=Bæstet er blevet opdaget!	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_3=|[space]||+[key.item.warningIcon]|Bæstet er her. Lad det ikke komme i nærheden af landsbyspringvandet.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_4.title=Til sidste blodsdråbe	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_4=|[space]||+[key.item.warningIcon]|Piglins strømmer ud fra portalen! |[space]|Dine spawnere er blevet opgraderet til maksimal kapacitet.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.invulnerable_portal_nudge.title=Usårlig portal	### Warning popup title. Tiny/Title String: 0-30 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+lost_legend_09.invulnerable_portal_nudge=|[space]||+[key.item.lavaCoil]|Du skal ødelægge lavaspolerne, inden du ødelægger portalen.	### Suggestion popup message body. Long string: 60-250 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+
+lost_legend_09.RSL_nudge.title=Byg en rødstenskaster	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+lost_legend_09.RSL_nudge=|[space]||+[key.item.redstoneLauncher]|Brug en rødstenskaster til at angribe piglinerne.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+
+lost_legend_09.ll9_power_up_nudge.title=Powerups	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player to destroy shield towers to get powerups.
+lost_legend_09.ll9_power_up_nudge=Ødelæg pansrede tårne for at opgradere landsbyspawnerne og din rødstenskaster.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player to destroy shield towers to get powerups.
+
+lost_legend_09.victory.title=Sejr	###Tiny/Title String: 0-30 characters. Title of the victory message. 
+lost_legend_09.victory=Du er imponerende god til at ramme med rødstenskasteren. Tillykke med en velfortjent belønning.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_09.failure.title=Springvandet er faldet ...	###Tiny/Title String: 0-30 characters. Title of the failure message.
+lost_legend_09.failure=Din rødstenskaster kunne ikke måle sig med piglinernes sult, men legender kan genfortælles. Prøv igen!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+
+tips.lost_legend_09.description=Denne legende handler om rødstenskasteren. Du kan ikke bygge spawnere eller tilkalde mobs for at få hjælp.	### Description as seen from the loading screen. Long string: 60-250 characters

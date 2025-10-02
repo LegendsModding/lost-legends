@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "badger:music_combat_ll8",
+      "geometry": {
+        "default": "geometry.block_test"
+      }
+    },
+    "components": {
+      "badger:music_2d_emitter": {
+        "priority": 50,
+        "max_distance": 500.0,
+        "on_enter_bae": "",
+        "music_states": [
+          {
+            "state_name": "default",
+            "audio_parameters": [
+              {
+                "music_va_state": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      "badger:threat_owner": {
+        "influence_distance": 500,
+        "max_threat": 220,
+        "min_threat": 0,
+        "grow_rate": 1.0,
+        "decay_rate": 0.2
+      }
+    }
+  }
+}

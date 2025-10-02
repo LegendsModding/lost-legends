@@ -1,0 +1,259 @@
+{
+  "buildable_cards": [
+    // {
+    //   "unique_card_id": "lost_legend_09_buildable_unique_card_id",
+    //   "cost": 0,
+    //   "tags": [
+    //     "thisIsTheTagYouPassTo_BuildableCard()"
+    //   ],
+    //   "buildable": "badger:buildable_archetype"
+    // },
+    {
+      "unique_card_id": "cine_stage_01_ll9",
+      "cost": 0,
+      "tags": [
+        "cine_stage_01"
+      ],
+      "buildable": "badger:cine_ll09_stage01"
+    },
+    {
+      "unique_card_id": "arrow_tower_ll9",
+      "cost": 0,
+      "tags": [
+        "arrowTower"
+      ],
+      "buildable": "badger:tower_arrow"
+    },
+    {
+      "unique_card_id": "carpenter_ll9",
+      "cost": 0,
+      "tags": [
+        "carpenter"
+      ],
+      "buildable": "badger:zoner_regen_structures"
+    },
+    {
+      "unique_card_id": "mason_ll9",
+      "cost": 0,
+      "tags": [
+        "mason"
+      ],
+      "buildable": "badger:zoner_buff_structures"
+    },
+    {
+      "unique_card_id": "spyglass_ll9",
+      "cost": 0,
+      "tags": [
+        "spyglass"
+      ],
+      "buildable": "badger:zoner_increased_range_missiles"
+    },
+    {
+      "unique_card_id": "spawner_skeleton_ai_ll9",
+      "cost": 0,
+      "tags": [
+        "skeletonSpawner"
+      ],
+      "buildable": "badger:spawner_skeleton_ai_ll9"
+    },
+    {
+      "unique_card_id": "spawner_zombie_ai_ll9",
+      "cost": 0,
+      "tags": [
+        "zombieSpawner"
+      ],
+      "buildable": "badger:spawner_zombie_ai_ll9"
+    },
+    {
+      "unique_card_id": "spawner_creeper_ai_ll9",
+      "cost": 0,
+      "tags": [
+        "creeperSpawner"
+      ],
+      "buildable": "badger:spawner_creeper_ai_ll9"
+    },
+    {
+      "unique_card_id": "spawner_wood_golem_ai_ll9",
+      "cost": 0,
+      "tags": [
+        "woodGolemSpawner"
+      ],
+      "buildable": "badger:spawner_wood_golem_ai_ll9"
+    },
+    {
+      "unique_card_id": "spawner_stone_golem_ai_ll9",
+      "cost": 0,
+      "tags": [
+        "stoneGolemSpawner"
+      ],
+      "buildable": "badger:spawner_stone_golem_ai_ll9"
+    },
+    {
+      "unique_card_id": "spawner_support_golem_ai_ll9",
+      "cost": 0,
+      "tags": [
+        "supportGolemSpawner"
+      ],
+      "buildable": "badger:spawner_support_golem_ai_ll9"
+    },
+    {
+      "unique_card_id": "spawner_cavalry_golem_ai_ll9",
+      "cost": 0,
+      "tags": [
+        "cavalryGolemSpawner"
+      ],
+      "buildable": "badger:spawner_cavalry_golem_ai_ll9"
+    }
+  ],
+  "district_cards": [
+    {
+      "unique_card_id": "spawners_district_ll9",
+      "cost": 0,
+      "tags": [
+        "spawnersDistrict"
+      ],
+      "district": "spawnersDistrict"
+    }
+  ],
+  "layer_of_zones_cards": [
+    {
+      "unique_card_id": "spawnersLoZ",
+      "cost": 0,
+      "tags": [
+        "spawnersLoZ"
+      ]
+    }
+  ],
+  "path_cards": [
+    {
+      "unique_card_id": "village_spawners_path",
+      "cost": 0,
+      "tags": [
+        "villageSpawnersPath"
+      ],
+      "is_district_path": false
+    }
+  ],
+  "placement_preference_cards": [
+    {
+      "unique_card_id": "distance_to_spawners_ll9",
+      "cost": 0,
+      "tags": [
+        "spawnersDistanceFromFountain"
+      ],
+      "placement_preference": "distance_from_village_start",
+      "distance_from_district_start": [
+        100
+      ],
+      "distance_to_zero_score": [
+        1,
+        1
+      ]
+    },
+    {
+      "unique_card_id": "place_far_from_village_gate_ll9",
+      "cost": 0,
+      "tags": [
+        "placeFarFromVillageGate"
+      ],
+      "placement_preference": "far_from_buildable",
+      "buildable": "badger:gate"
+    }
+  ],
+  "tag_cards": [
+    // {
+    //   "unique_card_id": "legend_00_tag_unique_card_id",
+    //   "cost": 0,
+    //   "tags": [
+    //     "thisIsTheTagYouPassTo_TagCard()"
+    //   ],
+    //   "tag": "thisIsTheActualTagThatGetsAddedToTheBuildable_GoodPractic:MakeItIdenticalToTheOneInsideTags"
+    // },
+    {
+      "unique_card_id": "ll9_spawners_zone_tag",
+      "cost": 0,
+      "tags": [
+        "spawnersZone"
+      ],
+      "tag": "spawnersZone"
+    },
+    {
+      "unique_card_id": "lava_pools_ll9",
+      "cost": 0,
+      "tags": [
+        "lavaPoolsLL9"
+      ],
+      "tag": "lavaPoolsLL9"
+    }
+  ],
+  "walls_cards": [
+    {
+      "unique_card_id": "fountain_walls",
+      "cost": 0,
+      "tags": [
+        "fountainWalls"
+      ],
+      "wall_buildable": "badger:chunk_drag_wall",
+      "path_entrance": "badger:gate",
+      "embedded_buildables": []
+    }
+  ],
+  "zone_tag_cards": [
+    // {
+    //   "unique_card_id": "lost_legend_09_zoneTag_unique_card_id",
+    //   "cost": 0,
+    //   "tags": [
+    //     "thisIsTheTagYouPassTo_ZoneTagCard()"
+    //   ],
+    //   "zone_tag": "thisIsTheActualTagThatGetsAddedToTheZone_GoodPractic:MakeItIdenticalToTheOneInsideTags"
+    // },
+    {
+      "unique_card_id": "ll9_spawnersZone_zone_tag",
+      "cost": 0,
+      "tags": [
+        "spawnersZone"
+      ],
+      "zone_tag": "spawnersZone"
+    },
+    {
+      "unique_card_id": "lava_pools_zone_tag_ll9",
+      "cost": 0,
+      "tags": [
+        "lavaPoolsLL9"
+      ],
+      "zone_tag": "lavaPoolsLL9"
+    }
+  ],
+  "zone_filter_cards": [
+    // {
+    //   "unique_card_id": "lost_legend_09_zoneFilter_unique_card_id",
+    //   "cost": 0,
+    //   "tags": [
+    //     "thisIsTheTagYouPassTo_ZoneFilterCard()"
+    //   ],
+    //   "zone_filter": "thisIsTheActualFilter_MustMatchOneOfTheTagsInsideA_zone_tag_card",
+    //   "exclude": false
+    // },
+    {
+      "unique_card_id": "ll9_spawnersZone_tag_filter",
+      "cost": 0,
+      "tags": [
+        "spawnersZone"
+      ],
+      "zone_filter": "spawnersZone",
+      "exclude": false
+    }
+  ],
+  "zone_height_change_cards": [
+    {
+      "unique_card_id": "ll9_height_unique_id",
+      "cost": 0,
+      "tags": [
+        "ll9_height"
+      ],
+      "biome": "utopia_biome_village_stamp",
+      "zone_height_change": 2,
+      "zone_height_control": "height_control_centered"
+    }
+  ]
+}

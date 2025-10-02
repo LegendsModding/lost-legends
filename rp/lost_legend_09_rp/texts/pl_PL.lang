@@ -1,0 +1,95 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Drewno	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_09.title=Śnieg kontra ryjki	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+hbui.lobby.lost_legend_04.title=Śnieg kontra ryjki	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_09.marketplaceDescription=W tej legendzie numerem jeden na liście prezentów każdego piglina jest wyrzutnia czerwienitu. Siej totalne zniszczenie, aby zdobyć skórkę bohatera „Śnieżny Strażnik”.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_09.objective=Zniszcz bazę z portalem	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_09.description=Przebij się przez bazę piglinów i zniszcz portal, aby wygrać.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_09.reward.title=Skórka bohatera „Śnieżny strażnik”	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend.
+
+
+lost_legend_09.introMessage.title=Ognia!	###Tiny/Title String: 0-30 characters. Title for the Intro message.
+lost_legend_09.introMessage=|[space]|Jedyne, co masz, to wyrzutnia czerwieniu. Użyj jej jak najlepiej! |[space]||+[key.item.piglinPortal]| Zniszcz portal, aby wygrać |[space]||+[key.item.village]| Ochroń fontannę |[space]||+[key.item.error]| Brak możliwości gromadzenia mobów  |[space]||+[key.item.shieldTower]|Zniszcz opancerzone wieże, aby zdobyć ulepszenia 	### Details the objectives from a narrative and gameplay perspective. Long string: 60-250 characters
+
+lost_legend_09.rsl_destroyed.title=Wyrzutnia czerwienitu zniszczona	###Tiny/Title String: 0-30 characters. Title of the notification  for losing the redstone launcher
+lost_legend_09.rsl_destroyed=Zbierz więcej czerwienitu w wiosce i zbuduj kolejną.	###Moderate string: 40-60 characters. Notification  for losing the redstone launcher
+
+lost_legend_09.rsl_destroyed_village_chest_pending.title=Dostępny czerwienit	###Tiny/Title String: 0-30 characters. Title of the notification for missing the village chest for more than 5 minutes
+lost_legend_09.rsl_destroyed_village_chest_pending=|[space]||+[key.item.redstoneLauncher]|Tracąc wyrzutnię czerwienitu, tracisz też czerwienit. W skrzyni w wiosce znajdziesz więcej tego surowca.	###Long string: 60-250 characters. Body of the notification for missing the village chest for more than 5 minutes
+
+lost_legend_09.redstone_replenished.title=Uzupełniono zapas czerwienitu	###Tiny/Title String: 0-30 characters. Title of the message informing players they can build redstone launchers again.
+lost_legend_09.redstone_replenished=Możesz ponownie zbudować wyrzutnię czerwienitu.	###Tiny/Title String: 0-30 characters. Informs players they can build redstone launchers again. 
+
+lost_legend_09.buff_batch_size_2.title=Opancerzona wieża zniszczona	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_2=Spawnery będą teraz przyzywać dwa moby jednocześnie.	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_rsl_range.title=Opancerzona wieża zniszczona	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_rsl_range=Zasięg wyrzutni czerwienitu wzrósł o 40%	###Tiny/Title String: 0-30 characters. Title of the global buff.
+
+lost_legend_09.buff_spawn_rate.title=Opancerzona wieża zniszczona	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_spawn_rate=Posiłki pojawiają się o 30% szybciej	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_batch_size_3.title=Opancerzona wieża zniszczona	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_3=Spawnery będą teraz przyzywać trzy moby jednocześnie.	###Moderate string: 40-60 characters. Description of the global buff.
+
+lost_legend_09.spawners_under_attack.title=Wioska jest atakowana	###Tiny/Title String: 0-30 characters. Title of the warning for when the spawners are being attacked
+lost_legend_09.spawners_under_attack=|[space]|Za wszelką cenę broń spawnerów i fontanny w wiosce.	###Moderate string: 40-60 characters. Description of the warning for thwen the spawners are being attacked
+
+lost_legend_09.lava_coil_destroyed_1.title=Nowe jamy piglinów	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_1=|[space]||+[key.item.warningIcon]| Pigliny budują pięć jam, aby odeprzeć twoją ofensywę.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_2.title=Trwa ulepszanie bazy…	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_2=|[space]||+[key.item.warningIcon]|Budowniczowie piglinów ciężko pracują, aby ulepszyć bazę i cię powstrzymać.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_3.title=Zauważono bestię!	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_3=|[space]||+[key.item.warningIcon]|Bestia już tu jest. Nie pozwól jej zbliżyć się do fontanny w wiosce.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_4.title=Ostatni bastion	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_4=|[space]||+[key.item.warningIcon]|Zastępy piglinów wylewają się z portalu! |[space]|Twoje spawnery zostały ulepszone do maksymalnej wydajności.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.invulnerable_portal_nudge.title=Niezniszczalny portal	### Warning popup title. Tiny/Title String: 0-30 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+lost_legend_09.invulnerable_portal_nudge=|[space]||+[key.item.lavaCoil]|Zanim zniszczysz portal, musisz zniszczyć spirale lawy.	### Suggestion popup message body. Long string: 60-250 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+
+lost_legend_09.RSL_nudge.title=Zbuduj wyrzutnię czerwienitu	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+lost_legend_09.RSL_nudge=|[space]||+[key.item.redstoneLauncher]|Użyj wyrzutni czerwienitu, aby zaatakować pigliny.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+
+lost_legend_09.ll9_power_up_nudge.title=Wzmocnienia	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player to destroy shield towers to get powerups.
+lost_legend_09.ll9_power_up_nudge=Zniszcz opancerzone wieże, aby ulepszyć spawnery w wiosce i swoją wyrzutnię czerwienitu.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player to destroy shield towers to get powerups.
+
+lost_legend_09.victory.title=Zwycięstwo	###Tiny/Title String: 0-30 characters. Title of the victory message. 
+lost_legend_09.victory=Twoje umiejętności celowania czerwienitem są imponujące. Gratulacje zdobycia zasłużonej nagrody.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_09.failure.title=Fontanna została zniszczona…	###Tiny/Title String: 0-30 characters. Title of the failure message.
+lost_legend_09.failure=Twoja wyrzutnia czerwienitu nie mogła się równać z wygłodniałymi piglinami, ale legendy można opowiedzieć na nowo. Spróbuj ponownie!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+
+tips.lost_legend_09.description=W tej legendzie chodzi tylko o wyrzutnię czerwienitu. Nie możesz budować spawnerów ani zbierać mobów.	### Description as seen from the loading screen. Long string: 60-250 characters

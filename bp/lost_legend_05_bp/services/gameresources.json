@@ -1,0 +1,355 @@
+{
+  "badger:game_resources_service": {
+    "badger:template": {
+      "parent": "badger:game_resources_service",
+      "game_mode": "lost_legend_05"
+    },
+    "game_resources": [
+      {
+        "resource": "fountain",
+        "category": "unlock",
+        "default_amount": 0,
+        "starting_cap": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "lure_cap",
+        "type": "team",
+        "category": "unlock",
+        "default_amount": 100,
+        "starting_cap": 100
+      },
+      {
+        "resource": "lure_type",
+        "type": "team",
+        "category": "unlock",
+        "default_amount": 1
+      },
+      {
+        "resource": "lure_unlock",
+        "type": "team",
+        "category": "unlock",
+        "default_amount": 1
+      },
+      {
+        "resource": "direct_unlock",
+        "type": "team",
+        "category": "unlock",
+        "default_amount": 1
+      },
+      {
+        "resource": "advanced_direct_unlock",
+        "type": "team",
+        "category": "unlock",
+        "default_amount": 1
+      },
+      {
+        "resource": "battle_view_unlock",
+        "type": "team",
+        "category": "unlock",
+        "default_amount": 1
+      },
+      //POI resources
+      {
+        "resource": "unlock_poi_golem_resource", //this one is used for rallying
+        "type": "team",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_poi_golem_upgrade", //this resource is for the building itself, its hidden until interacting with the golem
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_poi_tower_upgrade", //this resource is for the building itself, its hidden until interacting with the tower
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_fallen_warrior",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_carrier_golem",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_shield_golem",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_sniper",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_poi_tower_resource",
+        "type": "team",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      //core resources
+      {
+        "resource": "wood",
+        "type": "team",
+        "default_amount": 0,
+        "starting_cap": 1000,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      {
+        "resource": "stone",
+        "type": "team",
+        "default_amount": 0,
+        "starting_cap": 1000,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      {
+        "resource": "iron",
+        "type": "team",
+        "default_amount": 0,
+        "starting_cap": 150,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      {
+        "resource": "coal",
+        "type": "team",
+        "default_amount": 0,
+        "starting_cap": 150,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      {
+        "resource": "gold",
+        "type": "team",
+        "archetype_name": "badger:item_gold",
+        "stack_size": 1,
+        "default_amount": 0,
+        "starting_cap": 150,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      {
+        "resource": "diamond",
+        "type": "team",
+        "default_amount": 0,
+        "starting_cap": 1000,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      {
+        "resource": "redstone",
+        "type": "team",
+        "default_amount": 0,
+        "starting_cap": 150,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      //Misc Resources
+      //Common
+      {
+        "resource": "emerald",
+        "type": "team",
+        "archetype_name": "badger:item_lapis_lazuli",
+        "default_amount": 0,
+        "starting_cap": 1200,
+        "stack_size": 5,
+        "has_hud_depleted_notification": true,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      //XP Drops
+      //Common
+      {
+        "resource": "xp_common",
+        "type": "team",
+        "archetype_name": "badger:item_prismarine",
+        "default_amount": 0,
+        "starting_cap": 10,
+        "stack_size": 1,
+        "has_hud_depleted_notification": true,
+        "telemetry_track": true,
+        "journal_category": "resources"
+      },
+      // Creeper
+      {
+        "resource": "unlock_spawner_creeper",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_creeper",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_spawner_creeper_pvp",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_creeper_rally",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false,
+        "telemetry_track": true
+      },
+      // Skeleton
+      {
+        "resource": "unlock_spawner_skeleton",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_skeleton",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_skeleton_rally",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false,
+        "telemetry_track": true
+      },
+      // Zombie
+      {
+        "resource": "unlock_spawner_zombie",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_zombie",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_zombie_rally",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false,
+        "telemetry_track": true
+      },
+      //Support Golem
+      {
+        "resource": "unlock_player_spawner_support",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_spawner_support",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_support",
+        "category": "unlock",
+        "default_amount": 1, //remove when campaign granting is finished
+        "show_in_ui": false
+      },
+      //Wood Golem
+      {
+        "resource": "unlock_player_spawner_golemwood", //sounds like this is deprecated
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_spawner_golemwood",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      //Stone Golem
+      {
+        "resource": "unlock_player_spawner_golemstone", //sounds like this is deprecated
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_spawner_golemstone",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      //Cavalry Golem
+      {
+        "resource": "unlock_spawner_golemcavalry",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_golemcavalry",
+        "category": "unlock",
+        "default_amount": 1, //remove when campaign granting is finished
+        "show_in_ui": false
+      },
+      //First of Stone Golem
+      {
+        "resource": "unlock_spawner_first_fallen_warrior",
+        "category": "unlock",
+        "default_amount": 0,
+        "show_in_ui": false
+      },
+      //First of Brick Golem
+      {
+        "resource": "unlock_spawner_first_shield",
+        "category": "unlock",
+        "default_amount": 0,
+        "show_in_ui": false
+      },
+      //First of Diorite Golem
+      {
+        "resource": "unlock_spawner_first_carrier",
+        "category": "unlock",
+        "default_amount": 0,
+        "show_in_ui": false
+      },
+      //First of Oak Golem
+      {
+        "resource": "unlock_spawner_first_sniper",
+        "category": "unlock",
+        "default_amount": 0,
+        "show_in_ui": false
+      },
+      //Vindicators
+      {
+        "resource": "unlock_spawner_vindicator",
+        "category": "unlock",
+        "default_amount": 0,
+        "show_in_ui": false
+      },
+      {
+        "resource": "unlock_battle_view_vindicator",
+        "category": "unlock",
+        "default_amount": 1,
+        "show_in_ui": false
+      }
+    ]
+  }
+}

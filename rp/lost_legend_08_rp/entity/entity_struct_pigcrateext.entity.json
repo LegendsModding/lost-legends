@@ -1,0 +1,113 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "components": {
+      "badger:audio_interactable": {
+        "enter_range_audio_event": ""
+      },
+      "badger:interaction_presentation": {
+        "trigger_generic_events": false,
+        "trigger_specific_events": true
+      },
+      "badger:point_lights": {
+        "lights":  [
+          {
+            "color": [0.9,0.5,0],
+            "enabled": "variable.is_light",
+            "falloff_power": 3,
+            "intensity": 20,
+            "locator": "loc_fx_crate",
+            "offset": [0,0,0.2],
+            "radius": 10
+          }
+        ]
+      },
+      "badger:presentation_event": {
+        "on_initialized": {
+          "audio": ""
+        },
+        "visual_state_removed.open_crate": {
+          "audio": "",
+          "script": "close"
+        },
+        "visual_state_added.open_crate": {
+          "audio": "",
+          "invulnerability_decal": {
+            "index": 0
+          }
+        },
+        "visual_state_removed.invuln_effect": {
+          "audio": "",
+          "invulnerability_decal": {
+            "index": 1
+          }
+        },
+        "visual_state_added.invuln_effect": {
+          "audio": "",
+          "script": "invuln_effect_on"
+        }
+      },
+      "badger:rendering": {
+        "definition": "badger:entity_struct_pigcrateext"
+      },
+      "badger:template": "badger:template_structure",
+      "badger:invulnerability_heartbeat_view":{
+        "audio_bae_event": "BAE_piglin_structure_ll08_invulnerable_lp"
+      },
+      "badger:visual_only_invulnerability_decal": {
+        "states" : [
+          {
+            "max_aabb_subtractive_offset": [-2, -2, -2],
+            "min_aabb_additive_offset" : [-2, 0, -2]
+          },
+          {
+            "max_aabb_subtractive_offset": [50, 50, 50],
+            "min_aabb_additive_offset" : [50, 50, 50]
+          }
+        ]
+       }
+    },
+    "description": {
+      "animations": {
+        "default": "controller.animation.entity_struct_piglin_crate.default",
+        "open": "animation.entity_struct_piglin_crate.open"
+      },
+      "enable_attachables": false,
+      "event_scripts": {
+        "close": "variable.crate_open = 0;",
+        "open": "variable.crate_open = 1;"
+      },
+      "face_poses": ["Neutral","Neutral Blink","Happy","Happy Blink","Not Impressed","Afraid","Stunned","Yelling","Determined","Blink Hard"],
+      "geometry": {
+        "default": "geometry.entity_struct_pigcrateext"
+      },
+      "identifier": "badger:entity_struct_pigcrateext",
+      "materials": {
+        "mat_entity_struct_pigcrateext_closed": "mat_entity_struct_pigcrateext_closed",
+        "mat_entity_struct_pigcrateext_open": "mat_entity_struct_pigcrateext_open"
+      },
+      "particle_effects": {
+        "fx_land": "badger:fx_entity_struct_piglin_crate_land",
+        "fx_open": "badger:fx_entity_struct_piglin_crate_open",
+        "fx_trail": "badger:fx_entity_struct_piglin_crate_trail"
+      },
+      "render_controllers": ["controller.render.entity_struct_pigcrateext"],
+      "scripts": {
+        "animate":  [
+          {
+            "default": "1"
+          }
+        ],
+        "initialize": ["variable.change_material = 0;","variable.change_color = 0;"]
+      },
+      "sound_effects": {
+        "crate_lp": "BAE_sfx_attractors_piglin_crate_lp",
+        "crate_lp_stop": "BAE_sfx_attractors_piglin_crate_lp_stop",
+        "open": "BAE_piglin_crate_open"
+      },
+      "textures": {
+        "default": "textures/entity/tex_entity_struct_pigcrateext_closed_d"
+      }
+    }
+  }
+}

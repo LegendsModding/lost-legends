@@ -1,0 +1,24 @@
+{
+    "format_version": "1.15.0",
+    "badger:decoration": {
+        "deco_slag_grass_var01": {
+            "geometry": "geometry.block_deco_snowgrass_02",
+            "shadow": false,
+            "type": "near",
+            
+            "offset": [
+                0.0,
+                0.75,
+                0.0
+            ],
+            "random_orientation": true,
+            "up": "surface",
+            "forward": "world",
+            "inherit_color": false,
+            "wind_strength": 0.15,
+			"collision": {
+				"mode": "vertex"
+			}						
+        }
+    }
+}

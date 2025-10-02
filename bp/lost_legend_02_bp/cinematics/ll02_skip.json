@@ -1,0 +1,335 @@
+{
+   "audio_snapshot": "",
+   "cine_id": "ll02_skip",
+   "clips": [
+      {
+         "blend_from": false,
+         "blend_in": 0,
+         "camera_id": "ctg",
+         "clip_type": "camera_clip",
+         "color": [
+            0.3882353007793427,
+            0.0,
+            1.0,
+            1.0
+         ],
+         "dd_camera": true,
+         "dd_grid_rays": true,
+         "dd_world_grid": true,
+         "do_debug_draw": false,
+         "duration": 35,
+         "ease": "linear",
+         "enabled": true,
+         "field_of_view": 65.0,
+         "ignore_camera_shake": false,
+         "interpolation_curve": {
+            "P0": [
+               0.0,
+               0.0
+            ],
+            "P1": [
+               0.0,
+               0.0
+            ],
+            "P2": [
+               1.0,
+               1.0
+            ],
+            "P3": [
+               1.0,
+               1.0
+            ]
+         },
+         "locked_for_edit": false,
+         "name": "Cine to Game Transition Camera for Local Player",
+         "near_plane": 0.02500000037252903,
+         "pan_end_transform": {
+            "locator_name": "s01_1",
+            "rotation": [
+               0.0,
+               0.0,
+               0.0
+            ],
+            "translation": [
+               0.0,
+               0.0,
+               0.0
+            ]
+         },
+         "pan_start_transform": {
+            "locator_name": "s01_1",
+            "rotation": [
+               0.0,
+               0.0,
+               0.0
+            ],
+            "translation": [
+               0.0,
+               0.0,
+               0.0
+            ]
+         },
+         "priority": 1,
+         "row_index": 3,
+         "spawn_transform": {
+            "rotation": [
+               0.0,
+               0.0,
+               0.0
+            ],
+            "translation": [
+               0.0,
+               0.0,
+               0.0
+            ]
+         },
+         "start_time": 0,
+         "use_transform_orientation": true,
+         "use_transform_position": true,
+         "wants_attach_to": false,
+         "wants_fov_change": false,
+         "wants_look_at": false,
+         "wants_obstruction_detection": false,
+         "wants_pan": true
+      },
+      {
+         "broadcast": false,
+         "clip_type": "fade_to_black",
+         "do_debug_draw": false,
+         "duration": 65,
+         "enabled": true,
+         "in_duration": 120,
+         "locked_for_edit": false,
+         "name": "[FTB] FMV Outro",
+         "out_duration": 25,
+         "row_index": 2,
+         "start_time": 0,
+         "toggle_state": "off"
+      },
+      {
+         "broadcast": false,
+         "clip_type": "fade_to_black",
+         "color": [
+            9.999999974752427e-07,
+            0.0,
+            0.0,
+            1.0
+         ],
+         "do_debug_draw": false,
+         "duration": 25,
+         "enabled": false,
+         "in_duration": 0,
+         "locked_for_edit": false,
+         "name": "[REF] On Black",
+         "out_duration": 0,
+         "row_index": 1,
+         "start_time": 0,
+         "toggle_state": "none"
+      },
+      {
+         "broadcast": false,
+         "clip_type": "hud_visibility_clip",
+         "color": [
+            9.999999974752427e-07,
+            0.0,
+            0.0,
+            1.0
+         ],
+         "do_debug_draw": false,
+         "duration": 65,
+         "enabled": true,
+         "hud_visibility": "hidden",
+         "in_duration": 0,
+         "locked_for_edit": false,
+         "name": "HIDE HUD - Hidden for NISs",
+         "out_duration": 0,
+         "row_index": 0,
+         "start_time": 0,
+         "toggle_state": ""
+      },
+      {
+         "broadcast": false,
+         "clip_type": "fade_to_black",
+         "color": [
+            0.8000000119209290,
+            0.7793548107147217,
+            0.1599999964237213,
+            1.0
+         ],
+         "do_debug_draw": false,
+         "duration": 25,
+         "enabled": false,
+         "in_duration": 0,
+         "locked_for_edit": false,
+         "name": "[REF]FADE OUT Duration",
+         "out_duration": 0,
+         "row_index": 1,
+         "start_time": 40,
+         "toggle_state": "none"
+      },
+      {
+         "clip_type": "transition_clip",
+         "do_debug_draw": false,
+         "duration": 26,
+         "enabled": true,
+         "locked_for_edit": false,
+         "name": "[ Transition Cam :: OUT ]",
+         "rate": 0.2000000029802322,
+         "row_index": 3,
+         "start_time": 39,
+         "time_to_reach_rate": 0.3000000119209290,
+         "transition_out": true
+      },
+      {
+         "clip_type": "set_gameplay_camera_clip",
+         "do_debug_draw": false,
+         "duration": 0,
+         "enabled": true,
+         "locked_for_edit": false,
+         "name": "  Set Gameplay camera to start position.",
+         "pitch": 55.0,
+         "row_index": 6,
+         "start_time": 15,
+         "yaw": 270.0
+      },
+      {
+         "clip_type": "trigger",
+         "do_debug_draw": false,
+         "duration": 0,
+         "enabled": true,
+         "entity_id": "local_player",
+         "locked_for_edit": false,
+         "name": "  PT:remove_center_attachment",
+         "on_end": "",
+         "on_start": "remove_center_attachment",
+         "row_index": 6,
+         "start_time": 1,
+         "trigger_parents": false
+      },
+      {
+         "clip_type": "trigger",
+         "do_debug_draw": false,
+         "duration": 0,
+         "enabled": true,
+         "entity_id": "local_player",
+         "locked_for_edit": false,
+         "name": "  PT:remove_righthand_attachment",
+         "on_end": "",
+         "on_start": "remove_righthand_attachment",
+         "row_index": 5,
+         "start_time": 1,
+         "trigger_parents": false
+      },
+      {
+         "clip_type": "teleport",
+         "do_debug_draw": false,
+         "duration": 0,
+         "enabled": true,
+         "entity_id": "local_player",
+         "locked_for_edit": false,
+         "name": "",
+         "row_index": 9,
+         "snap_to_ground": true,
+         "start_time": 1,
+         "transform": {
+            "locator_name": "p.1",
+            "rotation": [
+               0.0,
+               0.0,
+               0.0
+            ],
+            "translation": [
+               0.0,
+               0.0,
+               0.0
+            ]
+         }
+      }
+   ],
+   "extra_cast": null,
+   "extra_entity_ids": null,
+   "extra_world_requests": null,
+   "interrupts_vo_sequences": false,
+   "locators": [
+      {
+         "attach_to_id": "1",
+         "locator_name": "p.1",
+         "rotation": [
+            -0.0,
+            180.0,
+            0.0
+         ],
+         "translation": [
+            0.4996299743652344,
+            1.50,
+            5.699999809265137
+         ]
+      },
+      {
+         "attach_to_id": "0",
+         "locator_name": "p.2",
+         "rotation": [
+            0.0,
+            90.0,
+            0.0
+         ],
+         "translation": [
+            -19.22528076171875,
+            4.000225067138672,
+            -14.89703369140625
+         ]
+      },
+      {
+         "attach_to_id": "0",
+         "locator_name": "p.3",
+         "rotation": [
+            0.0,
+            90.0,
+            0.0
+         ],
+         "translation": [
+            -19.50714111328125,
+            4.000236511230469,
+            0.20495605468750
+         ]
+      },
+      {
+         "attach_to_id": "0",
+         "locator_name": "p.4",
+         "rotation": [
+            0.0,
+            90.0,
+            0.0
+         ],
+         "translation": [
+            -19.27426147460938,
+            4.000228881835938,
+            7.612121582031250
+         ]
+      },
+      {
+         "attach_to_id": "",
+         "locator_name": "s01_1",
+         "rotation": [
+            44.0,
+            -91.0,
+            0.0
+         ],
+         "translation": [
+            -16.05780410766602,
+            10.73079681396484,
+            -7.138772487640381
+         ]
+      }
+   ],
+   "max_distance": 200.0,
+   "proximity_range": 1.0,
+   "requires_watcher": false,
+   "sharing_policy": "shared",
+   "skip_condition_variable": "",
+   "skip_to_cinematic": "",
+   "skippable": false,
+   "stage": "",
+   "version": 9,
+   "wants_skip_queue": false
+}

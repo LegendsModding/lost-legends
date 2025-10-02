@@ -1,0 +1,100 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:template_piglin",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": false
+    },
+    "mushroom_data": {
+      "function": "Template",
+      "type": "LL5"
+    },
+    "components": {
+      "badger:aabb": {
+        "width": 0.7,
+        "height": 1.9
+      },
+      "badger:heartbeat": {
+        "min_expire_time": 240
+      },
+      "badger:reports_hit_reaction": {},
+      "badger:interacts_with_blocks": {},
+      "badger:movement": {
+        "move_speed": 2.5
+      },
+      "badger:physics": {},
+      "badger:entity_collision": {},
+      "badger:world_collision": {
+        "has_collision": true,
+        "auto_step": 3.6,
+        "interpolation_speed": 12
+      },
+      "badger:wander": {
+        "wander_frequency": 0.1,
+        "wander_radius": 5
+      },
+      "badger:suppress_target_action": {
+        "max_time": 2
+      },
+      "badger:loot": {
+        "table": "no_loot"
+      },
+      "badger:navigation": {
+        "avoidance_lookahead": 19.0,
+        "fall_distance": 7,
+        "avoid_block_damage": true,
+        "ignore_solids_rule": "same_team"
+      },
+      "badger:tags": {
+        "tags": [
+          "mob",
+          "do_not_test"
+        ]
+      },
+      "badger:health": {
+        "max_health": 15
+      },
+      "badger:damage_receiver": {
+        "auto_generate_shape": "cylinder",
+        "damage_resistances": {
+          "explosion": 2.0,
+          "crush": 1.0,
+          "ranged": 1.0,
+          "melee": 1.0,
+          "spore": 1.0,
+          "fire": 1.0,
+          "lava": 1.5,
+          "player": 0.5
+        }
+      },
+      "badger:knockback_resistance": {
+        "affected_scale": 1.5
+      },
+      "badger:fall_damage": {
+        "min_damage_distance": 14,
+        "min_damage": 20
+      },
+      "badger:pop_capped": {},
+      "badger:spawn_tracking": {},
+      "badger:atomic_village_exempt": {
+        "exempt_from_requests": true
+      },
+      "badger:damage_receiver_material": {
+        "material": "mob"
+      },
+      "badger:telemetry_category": {
+        "category_name": "Piglin Unit"
+      },
+      "badger:dynamic_scale_interpolate": {
+        "interpolate_time": 1
+      },
+      "badger:destroy_on_village_destruction": {
+        "group": "units"
+      },
+      "badger:template": [
+        "badger:component_difficulty_modifiers_piglin"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3295 @@
+{
+   "audio_snapshot" : "snapshot:/cinematic/STATE_cinematic_nis_ll09",
+   "cine_id" : "ll09_c01",
+   "clips" : [
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s01",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 120,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 50.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s01",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 9,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 180,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation2",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 88,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 9,
+         "spawn_transform" : {
+            "locator_name" : "tesselation2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 642,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : false,
+         "blend_in" : 0,
+         "camera_id" : "s07",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 182,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s07",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 9,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 779,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s02",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 189,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 20.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s02",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 9,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 300,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s03",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 60,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 66.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s03",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 9,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 489,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s05",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 93,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 66.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s05",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 9,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 549,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s06",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 49,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s06",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 9,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 730,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 171,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 9,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 9,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "camera_id" : "s01",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 120,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s01_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s01_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 180,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s05",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 13,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.1",
+         "pan_end_transform" : {
+            "locator_name" : "s05_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s05_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 549,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s02",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 189,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s02_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s02_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 300,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s03",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 60,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s03_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s03_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 489,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s07",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 113,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.7399997711181641, 0.02499999850988388 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "3.3",
+         "pan_end_transform" : {
+            "locator_name" : "s07_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s07_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 848,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s05",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 80,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.01999999955296516, 0.4649998247623444 ],
+            "P2" : [ 0.2350001037120819, 0.9900000095367432 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s05_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s05_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 562,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s06",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 49,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.3499999046325684, 0.004999999888241291 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s06_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s06_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 730,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s07",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 0.2650001347064972, 0.9800000190734863 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s07_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s07_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 779,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s07",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 39,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.4849998950958252, 0.009999999776482582 ],
+            "P2" : [ 0.8000000715255737, 0.9900000095367432 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "2.3",
+         "pan_end_transform" : {
+            "locator_name" : "s07_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s07_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 809,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "clip_type" : "screen_text",
+         "do_debug_draw" : false,
+         "duration" : 1227,
+         "enabled" : false,
+         "locked_for_edit" : false,
+         "name" : "[REF]Candidates:: 0:Portal, 1:Player",
+         "row_index" : 0,
+         "start_time" : 0,
+         "text" : ""
+      },
+      {
+         "audio_event_on_skip" : "BAE_cine_ll09_c01_stop",
+         "audio_event_on_start" : "BAE_cine_ll09_c01",
+         "audio_event_on_stop" : "BAE_cine_ll09_c01_end",
+         "clip_type" : "audio_clip",
+         "do_debug_draw" : false,
+         "duration" : 1210,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "Audio Track - Should never run to the end of the sequence",
+         "row_index" : 2,
+         "start_time" : 0
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "hud_visibility_clip",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 1227,
+         "enabled" : true,
+         "hud_visibility" : "hidden",
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "HIDE HUD - Hidden for NISs",
+         "out_duration" : 0,
+         "row_index" : 1,
+         "start_time" : 0,
+         "toggle_state" : ""
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 10,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 180,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 180,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 0,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 60,
+         "enabled" : false,
+         "in_duration" : 120,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 901,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 190,
+         "enabled" : true,
+         "in_duration" : 30,
+         "locked_for_edit" : false,
+         "name" : "[FTB] Lost Legend FTB - Starts ON always",
+         "out_duration" : 10,
+         "row_index" : 6,
+         "start_time" : 0,
+         "toggle_state" : "off"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 146,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 961,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 120,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 1107,
+         "toggle_state" : "none"
+      },
+      {
+         "clip_type" : "transition_clip",
+         "do_debug_draw" : false,
+         "duration" : 120,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "[ Transition Cam :: OUT NIS Quick ]",
+         "rate" : 0.2000000029802322,
+         "row_index" : 8,
+         "start_time" : 1107,
+         "time_to_reach_rate" : 0.3000000119209290,
+         "transition_out" : true
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "pigArrowTower" ],
+               "index" : "tower1",
+               "optional" : false
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "pigArrowTower" ],
+               "index" : "tower2",
+               "optional" : false
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : 200.0,
+         "name" : "  AUD: Towers",
+         "offset" : {
+            "locator_name" : "aud_towers",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : false,
+         "row_index" : 17,
+         "start_time" : 673
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 303,
+         "enabled" : true,
+         "entity_id" : "pig5",
+         "locked_for_edit" : false,
+         "name" : "Pig 5",
+         "row_index" : 53,
+         "start_time" : 686
+      },
+      {
+         "animation" : "idle_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  idle_a",
+         "row_index" : 19,
+         "start_time" : 283,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 606,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "locked_for_edit" : false,
+         "name" : "Red Stone Launcher",
+         "row_index" : 17,
+         "start_time" : 45
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 146,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 25,
+         "should_pathfind" : false,
+         "start_time" : 180,
+         "transform" : {
+            "locator_name" : "player1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player4",
+         "locked_for_edit" : false,
+         "name" : "  TP:P4_1",
+         "row_index" : 29,
+         "snap_to_ground" : true,
+         "start_time" : 45,
+         "transform" : {
+            "locator_name" : "player4_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "alliance_rule" : "any_team",
+         "behaviour" : "badger:behavior_zombie_happy",
+         "behaviour_radius" : 50.0,
+         "clear_actors" : false,
+         "clear_players" : false,
+         "clip_type" : "crowd_clearing",
+         "collect_entities_to_clear" : false,
+         "disable_spawners" : false,
+         "do_debug_draw" : false,
+         "duration" : 387,
+         "enabled" : true,
+         "exclude_tags" : null,
+         "include_tags" : null,
+         "locked_for_edit" : false,
+         "look_at_radius" : 50.0,
+         "name" : "CC Stage 02",
+         "navigate_radius" : 50.0,
+         "radius" : 0.0,
+         "restore_teleported_entities" : false,
+         "row_index" : 3,
+         "start_time" : 686,
+         "team" : "blue_team",
+         "transform" : {
+            "entity_id" : "2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "cine_additive_look_up",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  cine_additive_half_look_up",
+         "row_index" : 26,
+         "start_time" : 382,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_additive_take_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  cine_additive_take_a",
+         "row_index" : 26,
+         "start_time" : 317,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 19,
+         "start_time" : 553,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "destroy_entity",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "1",
+         "fixup_ids_hack" : true,
+         "locked_for_edit" : false,
+         "name" : "REMOVE explosion STAGE",
+         "row_index" : 13,
+         "start_time" : 1037
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 326,
+         "enabled" : true,
+         "in_duration" : 60,
+         "locked_for_edit" : false,
+         "name" : "[FTB] Nis Normal in - Quick Out",
+         "out_duration" : 120,
+         "row_index" : 7,
+         "start_time" : 901,
+         "toggle_state" : "none"
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 19,
+         "start_time" : 349,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 24,
+         "start_time" : 860,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "fire_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Fire",
+         "row_index" : 19,
+         "start_time" : 76,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "idle_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  idle_a",
+         "row_index" : 19,
+         "start_time" : 180,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "idle_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  idle_a",
+         "row_index" : 19,
+         "start_time" : 228,
+         "trigger_parents" : false
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 12,
+         "enabled" : false,
+         "in_duration" : 60,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 7,
+         "start_time" : 630,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 88,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 7,
+         "start_time" : 642,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 110,
+         "enabled" : true,
+         "in_duration" : 12,
+         "locked_for_edit" : false,
+         "name" : "[FTB] Nis Normal in - Quick Out",
+         "out_duration" : 10,
+         "row_index" : 8,
+         "start_time" : 630,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 10,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 7,
+         "start_time" : 730,
+         "toggle_state" : "none"
+      },
+      {
+         "clip_type" : "camera_shake",
+         "do_debug_draw" : false,
+         "duration" : 198,
+         "enabled" : true,
+         "frequency" : 4.0,
+         "intensity" : 0.05999999865889549,
+         "intensity_curve" : {
+            "blend_in" : {
+               "P0" : [ 0.0, 0.0 ],
+               "P1" : [ 0.750, 0.250 ],
+               "P2" : [ 0.250, 0.750 ],
+               "P3" : [ 1.0, 1.0 ]
+            },
+            "blend_in_duration" : 0.1000000014901161,
+            "blend_out" : {
+               "P0" : [ 0.0, 1.0 ],
+               "P1" : [ 0.750, 0.750 ],
+               "P2" : [ 0.250, 0.250 ],
+               "P3" : [ 1.0, 0.0 ]
+            },
+            "blend_out_duration" : 0.6999999880790710
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 13,
+         "start_time" : 779
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 302,
+         "enabled" : true,
+         "entity_id" : "pig5",
+         "entity_owner_id" : "1",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig5",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 54,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : false,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "piglin_team",
+         "transform" : {
+            "locator_name" : "pig5_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 323,
+         "enabled" : true,
+         "entity_id" : "pig1",
+         "entity_owner_id" : "1",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig1",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 42,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : false,
+         "spawn_tags" : null,
+         "start_time" : 666,
+         "team" : "piglin_team",
+         "transform" : {
+            "locator_name" : "pig1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "cine_react_hotfuzz",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "pig1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_react_hotfuzz",
+         "row_index" : 43,
+         "start_time" : 672,
+         "trigger_parents" : false
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 302,
+         "enabled" : true,
+         "entity_id" : "pig2",
+         "entity_owner_id" : "1",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig2",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 45,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : false,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "piglin_team",
+         "transform" : {
+            "locator_name" : "pig2_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 302,
+         "enabled" : true,
+         "entity_id" : "pig3",
+         "entity_owner_id" : "1",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig3",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 48,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : false,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "piglin_team",
+         "transform" : {
+            "locator_name" : "pig3_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 302,
+         "enabled" : true,
+         "entity_id" : "pig4",
+         "entity_owner_id" : "1",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig4",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 51,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : false,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "piglin_team",
+         "transform" : {
+            "locator_name" : "pig4_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 606,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "Player 1",
+         "row_index" : 24,
+         "start_time" : 45
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 302,
+         "enabled" : true,
+         "entity_id" : "pig1",
+         "locked_for_edit" : false,
+         "name" : "Pig 1",
+         "row_index" : 41,
+         "start_time" : 686
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 302,
+         "enabled" : true,
+         "entity_id" : "pig2",
+         "locked_for_edit" : false,
+         "name" : "Pig 2",
+         "row_index" : 44,
+         "start_time" : 686
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 302,
+         "enabled" : true,
+         "entity_id" : "pig3",
+         "locked_for_edit" : false,
+         "name" : "Pig 3",
+         "row_index" : 47,
+         "start_time" : 686
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 303,
+         "enabled" : true,
+         "entity_id" : "pig4",
+         "locked_for_edit" : false,
+         "name" : "Pig 4",
+         "row_index" : 50,
+         "start_time" : 686
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Tower2",
+         "row_index" : 33,
+         "start_time" : 883,
+         "transform" : {
+            "locator_name" : "fxtower1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 7",
+         "row_index" : 30,
+         "start_time" : 904,
+         "transform" : {
+            "locator_name" : "fx1_7",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 5",
+         "row_index" : 34,
+         "start_time" : 914,
+         "transform" : {
+            "locator_name" : "fx1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 6",
+         "row_index" : 30,
+         "start_time" : 853,
+         "transform" : {
+            "locator_name" : "fx1_6",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 1",
+         "row_index" : 30,
+         "start_time" : 922,
+         "transform" : {
+            "locator_name" : "fx1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 2",
+         "row_index" : 33,
+         "start_time" : 878,
+         "transform" : {
+            "locator_name" : "fx1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 3",
+         "row_index" : 32,
+         "start_time" : 893,
+         "transform" : {
+            "locator_name" : "fx1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Tower1",
+         "row_index" : 34,
+         "start_time" : 736,
+         "transform" : {
+            "locator_name" : "fxtower1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player1",
+               "optional" : false
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player2",
+               "optional" : true
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player3",
+               "optional" : true
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player4",
+               "optional" : true
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : -1.0,
+         "name" : "  AUD: Players",
+         "offset" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : true,
+         "row_index" : 13,
+         "start_time" : 20
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 1",
+         "row_index" : 32,
+         "start_time" : 758,
+         "transform" : {
+            "locator_name" : "fx1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 2",
+         "row_index" : 31,
+         "start_time" : 745,
+         "transform" : {
+            "locator_name" : "fx1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 3",
+         "row_index" : 30,
+         "start_time" : 766,
+         "transform" : {
+            "locator_name" : "fx1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 5",
+         "row_index" : 32,
+         "start_time" : 823,
+         "transform" : {
+            "locator_name" : "fx1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 4",
+         "row_index" : 31,
+         "start_time" : 775,
+         "transform" : {
+            "locator_name" : "fx1_4",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 6",
+         "row_index" : 31,
+         "start_time" : 808,
+         "transform" : {
+            "locator_name" : "fx1_6",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 2",
+         "row_index" : 33,
+         "start_time" : 844,
+         "transform" : {
+            "locator_name" : "fx1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 3",
+         "row_index" : 34,
+         "start_time" : 860,
+         "transform" : {
+            "locator_name" : "fx1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "destroy_entity",
+         "despawn" : false,
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "tower2",
+         "fixup_ids_hack" : true,
+         "locked_for_edit" : false,
+         "name" : "   Destroy Tower 2",
+         "row_index" : 34,
+         "start_time" : 883
+      },
+      {
+         "clip_type" : "destroy_entity",
+         "despawn" : false,
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "tower1",
+         "fixup_ids_hack" : true,
+         "locked_for_edit" : false,
+         "name" : "  Destroy Tower 1",
+         "row_index" : 35,
+         "start_time" : 736
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K3",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 860,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K2",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 844,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K5",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 823,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K1",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 922,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K2",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 878,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K7",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 904,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_7",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K6",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 853,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_6",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K5",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 778,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K4",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 775,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_4",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K3",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 766,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   Clear Area near Camera",
+         "range" : 5.0,
+         "row_index" : 37,
+         "start_time" : 901,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "knockback_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K2",
+         "range" : 5.0,
+         "row_index" : 36,
+         "start_time" : 745,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_grunter",
+         "clip_type" : "group_spawn_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 302,
+         "enabled" : true,
+         "entity_id" : "GPig",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "grid_gap" : 4,
+         "group_size_x" : 4,
+         "group_size_y" : 4,
+         "locked_for_edit" : false,
+         "name" : "  PIGS",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 39,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : false,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "piglin_team",
+         "transform" : {
+            "locator_name" : "pigG_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K3",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 893,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 7",
+         "row_index" : 31,
+         "start_time" : 868,
+         "transform" : {
+            "locator_name" : "fx1_7",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K7",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 868,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_7",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "camera_shake",
+         "do_debug_draw" : false,
+         "duration" : 144,
+         "enabled" : true,
+         "frequency" : 1.0,
+         "intensity" : 4.0,
+         "intensity_curve" : {
+            "blend_in" : {
+               "P0" : [ 0.0, 0.0 ],
+               "P1" : [ 0.750, 0.250 ],
+               "P2" : [ 0.250, 0.750 ],
+               "P3" : [ 1.0, 1.0 ]
+            },
+            "blend_in_duration" : 0.1000000014901161,
+            "blend_out" : {
+               "P0" : [ 0.0, 1.0 ],
+               "P1" : [ 0.750, 0.750 ],
+               "P2" : [ 0.250, 0.250 ],
+               "P3" : [ 1.0, 0.0 ]
+            },
+            "blend_out_duration" : 0.8000000119209290
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 12,
+         "start_time" : 845
+      },
+      {
+         "clip_type" : "camera_shake",
+         "do_debug_draw" : false,
+         "duration" : 144,
+         "enabled" : true,
+         "frequency" : 1.0,
+         "intensity" : 4.0,
+         "intensity_curve" : {
+            "blend_in" : {
+               "P0" : [ 0.0, 0.0 ],
+               "P1" : [ 0.750, 0.250 ],
+               "P2" : [ 0.250, 0.750 ],
+               "P3" : [ 1.0, 1.0 ]
+            },
+            "blend_in_duration" : 0.1000000014901161,
+            "blend_out" : {
+               "P0" : [ 0.0, 1.0 ],
+               "P1" : [ 0.750, 0.750 ],
+               "P2" : [ 0.250, 0.250 ],
+               "P3" : [ 1.0, 0.0 ]
+            },
+            "blend_out_duration" : 0.8000000119209290
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 11,
+         "start_time" : 779
+      },
+      {
+         "animation" : "cine_fire_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Fire",
+         "row_index" : 19,
+         "start_time" : 465,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 24,
+         "start_time" : 868,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_a",
+         "row_index" : 20,
+         "start_time" : 505,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "  TP:P1_1",
+         "row_index" : 25,
+         "snap_to_ground" : true,
+         "start_time" : 45,
+         "transform" : {
+            "locator_name" : "player1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "  TP:P1_3",
+         "row_index" : 26,
+         "snap_to_ground" : true,
+         "start_time" : 651,
+         "transform" : {
+            "locator_name" : "player1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "locked_for_edit" : false,
+         "name" : "  TP:P2_1",
+         "row_index" : 26,
+         "snap_to_ground" : true,
+         "start_time" : 45,
+         "transform" : {
+            "locator_name" : "player2_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player3",
+         "locked_for_edit" : false,
+         "name" : "  TP:P3_1",
+         "row_index" : 27,
+         "snap_to_ground" : true,
+         "start_time" : 45,
+         "transform" : {
+            "locator_name" : "player3_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "alliance_rule" : "any_team",
+         "behaviour" : "badger:behavior_zombie_happy",
+         "behaviour_radius" : 12.0,
+         "clear_actors" : false,
+         "clear_players" : false,
+         "clip_type" : "crowd_clearing",
+         "collect_entities_to_clear" : false,
+         "disable_spawners" : false,
+         "do_debug_draw" : false,
+         "duration" : 606,
+         "enabled" : true,
+         "exclude_tags" : null,
+         "include_tags" : null,
+         "locked_for_edit" : false,
+         "look_at_radius" : 11.0,
+         "name" : "CC Stage 01",
+         "navigate_radius" : 10.0,
+         "radius" : 9.0,
+         "restore_teleported_entities" : false,
+         "row_index" : 3,
+         "start_time" : 45,
+         "team" : "blue_team",
+         "transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:entity_struct_redstone_launcher",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 606,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "RSL Launcher",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 18,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 45,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "rsl1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "cine_fire_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_a",
+         "row_index" : 19,
+         "start_time" : 569,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "launcher",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 19,
+         "start_time" : 489,
+         "trigger_parents" : false
+      },
+      {
+         "archetype" : "badger:entity_struct_redstone_launcher",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 260,
+         "enabled" : true,
+         "entity_id" : "projectile_tower2",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "RSL Proj Tower 2",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 27,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "proj_tower2_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:entity_struct_redstone_launcher",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 260,
+         "enabled" : true,
+         "entity_id" : "projectile_1",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "RSL Proj 1",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 17,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "proj1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:entity_struct_redstone_launcher",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 260,
+         "enabled" : true,
+         "entity_id" : "projectile_2",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "RSL Proj 2",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 19,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "proj2_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:entity_struct_redstone_launcher",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 259,
+         "enabled" : true,
+         "entity_id" : "projectile_3",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "RSL Proj 3",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 21,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "proj3_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 18,
+         "start_time" : 853,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 20,
+         "start_time" : 873,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_3",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 22,
+         "start_time" : 840,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 18,
+         "start_time" : 860,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 20,
+         "start_time" : 878,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_3",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 22,
+         "start_time" : 848,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "spawn_vfx",
+         "color" : [ 0.9838709831237793, 0.04760667309165001, 0.5176978111267090, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "locked_for_edit" : false,
+         "name" : "  RSL Explosion 5",
+         "row_index" : 35,
+         "start_time" : 778,
+         "transform" : {
+            "locator_name" : "fx1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K5",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 914,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_5",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K6",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 808,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_6",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 18,
+         "start_time" : 687,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 20,
+         "start_time" : 687,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_3",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 22,
+         "start_time" : 687,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_tower2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 28,
+         "start_time" : 840,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 18,
+         "start_time" : 740,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 20,
+         "start_time" : 703,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_3",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 22,
+         "start_time" : 726,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_tower2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 28,
+         "start_time" : 846,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 24,
+         "start_time" : 815,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_3",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 22,
+         "start_time" : 799,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 20,
+         "start_time" : 823,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 18,
+         "start_time" : 787,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 18,
+         "start_time" : 795,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 20,
+         "start_time" : 831,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_3",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 22,
+         "start_time" : 809,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 24,
+         "start_time" : 823,
+         "trigger_parents" : false
+      },
+      {
+         "archetype" : "badger:entity_struct_redstone_launcher",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 260,
+         "enabled" : true,
+         "entity_id" : "projectile_4",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "RSL Proj 4",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 23,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 686,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "proj4_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:entity_struct_redstone_launcher",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 267,
+         "enabled" : true,
+         "entity_id" : "projectile_tower1",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "RSL Proj Tower 1",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 25,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 679,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "proj_tower1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 24,
+         "start_time" : 687,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "reload_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_tower1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Reload",
+         "row_index" : 26,
+         "start_time" : 679,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 24,
+         "start_time" : 719,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_fire_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "projectile_tower1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_fire_b",
+         "row_index" : 26,
+         "start_time" : 698,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "destroy_entity",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "0",
+         "fixup_ids_hack" : true,
+         "locked_for_edit" : false,
+         "name" : "REMOVE RSL STAGE",
+         "row_index" : 12,
+         "start_time" : 1020
+      },
+      {
+         "clip_type" : "set_gameplay_camera_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "",
+         "pitch" : 70.0,
+         "row_index" : 4,
+         "start_time" : 998,
+         "yaw" : -90.0
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   K1",
+         "range" : 2.0,
+         "row_index" : 36,
+         "start_time" : 758,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "fx1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   Clear Area near Camera",
+         "range" : 5.0,
+         "row_index" : 37,
+         "start_time" : 754,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "knockback_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   Clear Area near Camera",
+         "range" : 5.0,
+         "row_index" : 37,
+         "start_time" : 801,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "knockback_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "angle" : 70.0,
+         "clip_type" : "knockback",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "filter" : "any_team",
+         "force" : 30.0,
+         "locked_for_edit" : false,
+         "name" : "   Clear Area near Camera",
+         "range" : 5.0,
+         "row_index" : 37,
+         "start_time" : 853,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "knockback_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8000000119209290, 0.1599999964237213, 0.6554840207099915, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 198,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "angry shout",
+         "locked_for_edit" : false,
+         "name" : "angry shout",
+         "row_index" : 28,
+         "start_time" : 453
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8000000119209290, 0.1599999964237213, 0.6554840207099915, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 189,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "determined",
+         "locked_for_edit" : false,
+         "name" : "deter",
+         "row_index" : 28,
+         "start_time" : 256
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "color" : [ 0.8000000119209290, 0.1599999964237213, 0.6554840207099915, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 8,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "determined",
+         "locked_for_edit" : false,
+         "name" : "blink",
+         "row_index" : 28,
+         "start_time" : 445
+      }
+   ],
+   "extra_cast" : null,
+   "extra_entity_ids" : null,
+   "extra_world_requests" : null,
+   "interrupts_vo_sequences" : true,
+   "locators" : [
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "aud_towers",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -10.22408485412598, 1.006546020507812, -0.8353777527809143 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "fx1_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -2.242098093032837, 1.002517700195312, -5.936045169830322 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "fx1_2",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 5.116765975952148, 1.002517700195312, 6.352578163146973 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "fx1_3",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -11.12123394012451, 1.002517700195312, 3.860753297805786 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "fx1_4",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -2.060273408889771, 1.002515792846680, -1.558594942092896 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "fx1_5",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -7.048763275146484, 1.006546020507812, -4.726521015167236 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "fx1_6",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 1.812088012695312, 1.006683349609375, -10.59353637695312 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "fx1_7",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -3.965830087661743, 1.002517700195312, 9.131422042846680 ]
+      },
+      {
+         "attach_to_id" : "tower1",
+         "locator_name" : "fxtower1_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 1.311100959777832, 15.23831176757812, -2.499939441680908 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "fxtower1_2",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 18.74376296997070, 9.498088836669922, -1.499098062515259 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "knockback_2",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -7.710112094879150, 1.002517700195312, -7.476194858551025 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "knowback_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -1.30261230468750, 1.006546020507812, -0.7279840111732483 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "pig1_1",
+         "rotation" : [ 0.0, -180.0, -0.0 ],
+         "translation" : [ -3.003720760345459, 1.006546020507812, -2.285004615783691 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "pig2_1",
+         "rotation" : [ 0.0, -180.0, -0.0 ],
+         "translation" : [ 3.066293716430664, 1.006546020507812, -2.163213729858398 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "pig2_2",
+         "rotation" : [ 0.0, -180.0, -0.0 ],
+         "translation" : [ 3.066293716430664, 1.006546020507812, -2.163213729858398 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "pig3_1",
+         "rotation" : [ 0.0, -179.0, -0.0 ],
+         "translation" : [ -6.223196029663086, 1.006549835205078, -3.923701286315918 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "pig4_1",
+         "rotation" : [ 0.0, -179.0, -0.0 ],
+         "translation" : [ 0.7379798889160156, 1.006549835205078, -6.540187358856201 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "pig5_1",
+         "rotation" : [ 0.0, -179.0, -0.0 ],
+         "translation" : [ -6.545539855957031, 1.006542205810547, 1.667195081710815 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "pigG_1",
+         "rotation" : [ -0.0, 180.0, 0.0 ],
+         "translation" : [ 1.246633768081665, 1.002517700195312, 1.796926259994507 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "player1_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -0.3020523190498352, 3.700000047683716, -34.0 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "player1_2",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -0.2045189142227173, 3.004669189453125, -2.562118291854858 ]
+      },
+      {
+         "attach_to_id" : "2",
+         "locator_name" : "player1_3",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 16.0, 1.002517700195312, -2.0 ]
+      },
+      {
+         "attach_to_id" : "2",
+         "locator_name" : "player2_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -16.0, 1.002517700195312, -2.0 ]
+      },
+      {
+         "attach_to_id" : "2",
+         "locator_name" : "player3_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 19.0, 1.002515792846680, -2.0 ]
+      },
+      {
+         "attach_to_id" : "2",
+         "locator_name" : "player4_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -18.0, 1.002515792846680, -2.0 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "proj1_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -1.50, 1.100000023841858, -58.09999847412109 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "proj2_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 4.199999809265137, 4.599999904632568, -53.29999923706055 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "proj3_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -12.10000038146973, 2.799999952316284, -55.18618392944336 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "proj4_2",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -7.300000190734863, -0.9974822998046875, -64.80000305175781 ]
+      },
+      {
+         "attach_to_id" : "tower1",
+         "locator_name" : "proj_tower1_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 0.07944107055664062, 15.0, -57.16255950927734 ]
+      },
+      {
+         "attach_to_id" : "tower1",
+         "locator_name" : "proj_tower2_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 39.79999923706055, 4.199999809265137, -53.90000152587891 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "rsl1_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -0.4110791087150574, 5.504669189453125, -0.2135527282953262 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01_1",
+         "rotation" : [ 38.0, 139.0, 0.0 ],
+         "translation" : [ -20.54197883605957, 18.88723754882812, -53.65612792968750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01_2",
+         "rotation" : [ 38.0, 138.0, -0.0 ],
+         "translation" : [ -20.54197883605957, 18.88723754882812, -15.50 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s02_1",
+         "rotation" : [ 38.0, 35.0, -0.0 ],
+         "translation" : [ -5.60095214843750, 13.48174285888672, 7.293613433837891 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s02_2",
+         "rotation" : [ 38.0, 19.0, -0.0 ],
+         "translation" : [ -3.012897491455078, 13.48174285888672, 8.619712829589844 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s03_1",
+         "rotation" : [ 37.0, 0.0, 0.0 ],
+         "translation" : [ -0.3872165679931641, 9.843925476074219, 5.571670532226562 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s03_2",
+         "rotation" : [ 19.0, 0.0, 0.0 ],
+         "translation" : [ -0.3872165679931641, 9.054225921630859, 5.571670532226562 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s04_1",
+         "rotation" : [ 68.0, 90.0, -0.0 ],
+         "translation" : [ -3.685199737548828, 14.15486526489258, 0.6897888183593750 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s04_2",
+         "rotation" : [ 68.0, 90.0, -0.0 ],
+         "translation" : [ -2.871517181396484, 12.18638992309570, 0.6964912414550781 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s05_1",
+         "rotation" : [ 28.0, 156.0, -0.0 ],
+         "translation" : [ -2.651046752929688, 9.375787734985352, -4.260635375976562 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s05_2",
+         "rotation" : [ -29.0, 171.0, 0.0 ],
+         "translation" : [ -2.651046752929688, 9.375787734985352, -4.260635375976562 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "s06_1",
+         "rotation" : [ 47.0, 178.0, 2.0 ],
+         "translation" : [ -4.011318206787109, 43.82159423828125, -33.11346435546875 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "s06_2",
+         "rotation" : [ 74.0, 178.0, -3.0 ],
+         "translation" : [ -3.017621994018555, 7.037033081054688, -3.515274047851562 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "s07_1",
+         "rotation" : [ -5.0, 165.0, 0.0 ],
+         "translation" : [ -9.750946044921875, 2.660827636718750, -11.04969787597656 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "s07_2",
+         "rotation" : [ -18.0, 161.0, 0.0 ],
+         "translation" : [ -9.750946044921875, 2.660827636718750, -11.04969787597656 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "s07_3",
+         "rotation" : [ -9.0, 152.0, 0.0 ],
+         "translation" : [ -9.750946044921875, 2.660827636718750, -11.04969787597656 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "tesselation",
+         "rotation" : [ 38.0, -180.0, 0.0 ],
+         "translation" : [ -1.288290023803711, 25.74224472045898, -48.92243957519531 ]
+      },
+      {
+         "attach_to_id" : "1",
+         "locator_name" : "tesselation2",
+         "rotation" : [ 47.0, 179.0, -0.0 ],
+         "translation" : [ -3.473768234252930, 42.47143173217773, 90.94373321533203 ]
+      }
+   ],
+   "max_distance" : -1.0,
+   "proximity_range" : 200.0,
+   "requires_watcher" : false,
+   "sharing_policy" : "proximity",
+   "skip_condition_variable" : "",
+   "skip_to_cinematic" : "default_skip_cinematic",
+   "skippable" : true,
+   "stage" : "",
+   "version" : 9,
+   "wants_skip_queue" : true
+}

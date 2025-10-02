@@ -1,0 +1,26 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:buff_starting_weaker_walls",
+      "runtime_identifier": "badger:buff",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:buff": {
+        "buff_category": "defensive"
+      },
+      "badger:modifier_resistance": {
+        "resistances": {
+          "explosion": 7.5,
+          "crush": 1.5,
+          "spore": 1.0,
+          "ranged": 1.0,
+          "melee": 1.0,
+          "redstone": 1.0,
+          "creeper": 7.5
+        }
+      }
+    }
+  }
+}

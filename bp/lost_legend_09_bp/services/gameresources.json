@@ -1,0 +1,202 @@
+{
+    "badger:game_resources_service": {
+        "badger:template": {
+            "parent": "badger:game_resources_service",
+            "game_mode": "lost_legend_09"
+        },
+        "game_resources": [
+            //LL9 SPECIFIC
+            {
+                "resource": "rsl_resource",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 1,
+                "starting_cap": 1
+            },
+            {
+                "resource": "lure_cap",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "starting_cap": 0
+            },
+            {
+                "resource": "lure_type",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0
+            },
+            {
+                "resource": "lure_unlock",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0
+            },
+            {
+                "resource": "direct_unlock",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0
+            },
+            {
+                "resource": "advanced_direct_unlock",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0
+            },
+            {
+                "resource": "battle_view_unlock",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0
+            },
+            //core resources
+            {
+                "resource": "wood",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 0,
+                "telemetry_track": true
+                // "journal_category": "resources"
+            },
+            {
+                "resource": "stone",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 0,
+                "telemetry_track": true
+                // "journal_category": "resources"
+            },
+            {
+                "resource": "iron",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 0,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            {
+                "resource": "coal",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 0,
+                "telemetry_track": true
+            },
+            {
+                "resource": "gold",
+                "type": "team",
+                "archetype_name": "badger:item_gold",
+                "stack_size": 1,
+                "default_amount": 0,
+                "starting_cap": 0,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            {
+                "resource": "diamond",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 0,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            {
+                "resource": "redstone",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 1,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            //Misc Resources
+            //Common
+            {
+                "resource": "emerald",
+                "type": "team",
+                "archetype_name": "badger:item_lapis_lazuli",
+                "default_amount": 0,
+                "starting_cap": 0,
+                "stack_size": 5,
+                "has_hud_depleted_notification": true,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            //XP Drops
+            //Common
+            {
+                "resource": "xp_common",
+                // "type": "team",
+                "archetype_name": "badger:item_prismarine",
+                "default_amount": 0,
+                "starting_cap": 0,
+                "stack_size": 1,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            //Gather orders
+            {
+                "resource": "gather_stone",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "show_in_ui": false
+            },
+            {
+                "resource": "gather_wood",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "show_in_ui": false
+            },
+            {
+                "resource": "gather_uncommon_resource",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "show_in_ui": false
+            },
+            {
+                "resource": "gather_coal",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "show_in_ui": false
+            },
+            {
+                "resource": "gather_gold",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "show_in_ui": false
+            },
+            {
+                "resource": "gather_redstone",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "show_in_ui": false
+            },
+            {
+                "resource": "gather_rare_resource",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "show_in_ui": false
+            },
+            {
+                "resource": "clear_nether_resource",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false
+            },
+            {
+                "resource": "gather_surface_z_all",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 0,
+                "show_in_ui": false
+            }
+        ]
+    }
+}

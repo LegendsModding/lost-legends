@@ -1,0 +1,82 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Древесина	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_04.title=Сезон охоты	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+hbui.lobby.lost_legend_04.title=Сезон охоты	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_04.marketplaceDescription=Зверь носится по всему Верхнему миру и охотится на жителей деревень забавы ради. Добьетесь ли вы успеха в охоте на охотника, пока не поздно? Победа принесет вам скин героя «Сезона охоты».	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_04.objective=В этой легенде вам надо остановить неистового Зверя, пока он не разрушил все 5 деревень. Уничтоженные фонтаны уже не восстановить, так что защищайте их всеми силами. Удачи.	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_04.description=Свирепый Зверь завелся в Верхнем мире! Он сносит все на своем пути и охотится на селян ради забавы. Выследите чудовище, пока еще не слишком поздно. В награду вы получите скин героя «Преследователь пиглинов». 	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_04.reward.title=Герой — преследователь пиглинов	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+
+
+lost_legend_04.introMessage.title=Охота начинается	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.introMessage=|[space]|В этой легенде вам надо остановить неистового Зверя пока он не разрушил все 5 деревень.|[space]|Уничтоженные фонтаны уже не восстановить, так что защищайте их всеми силами.|[space]|Удачи.	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+
+lost_legend_04.monsterSighted.title=Замечен зверь	###Tiny/Title String: 0-30 characters. Title of the message when the action starts. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.monsterSighted=Зверь был замечен недалеко от этой деревни. Выстройте оборону, чтобы одержать верх.	###Long string: 60-250 characters. Message telling the player that the action has started. The Beast is a large Piglin that can destroy villages.
+
+lost_legend_04.villageDestroyed.title=Деревня потеряна	###Tiny/Title String: 0-30 characters. Title of the message for when one of the villages is destroyed. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.villageDestroyed=Деревень осталось: %1$d.	###Long string: 60-250 characters. Message for when one of the villages is destroyed. %1$d represents where the player will see the number of villages remaining.
+
+lost_legend_04.objective.4_remaining_villages.title=Охота продолжается	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.4_remaining_villages=|[space]|Остановите Зверя и спасите от уничтожения 4 оставшиеся деревни.|[space]|Скорее отправляйтесь в следующую деревню, чтобы выстроить оборону.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.3_remaining_villages.title=Охота продолжается	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.3_remaining_villages=|[space]|Остановите Зверя от уничтожения 3 оставшихся деревень.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.2_remaining_villages.title=Охота продолжается	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.2_remaining_villages=|[space]|Остановите Зверя и спасите от уничтожения 2 оставшиеся деревни. |[space]|Вы можете заручиться помощью Первых и башен силы, исследуя Верхний мир.	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+lost_legend_04.objective.1_remaining_villages.title=Охота продолжается	### Title of the objective reminder for when one of the villages is destroyed. Tiny/Title String: 0-30 characters {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.objective.1_remaining_villages=|[space]|Остановите Зверя и спасите от уничтожения последнюю деревню. |[space]|Селяне рассчитывают на вас!	### Objective reminder for when one of the villages is destroyed. Long string: 60-250 characters
+
+
+lost_legend_04.poi_tower_01_title=Разблокирована взрывобойная башня	###Tiny/Title String: 0-30 characters. Title announcement for collecting Blast Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_01_resource=Стреляет снарядами, отбрасывающими врагов. Нельзя восстановить после уничтожения.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.poi_tower_02_title=Разблокирована ледяная башня	###Tiny/Title String: 0-30 characters. Title announcement for collecting Frost Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_02_resource=Стреляет кубами льда, на время замедляющими врагов. Нельзя восстановить после уничтожения.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.poi_tower_04_title=Разблокирована оцепеняющая башня	###Tiny/Title String: 0-30 characters. Title announcement for collecting Stun Towers. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.poi_tower_04_resource=Звуковой волной оглушает врагов в пределах досягаемости. Нельзя восстановить после уничтожения.	###Long string: 60-250 characters. In-Game string. Description text for a center screen notification congratulating you when unlocking / collecting this POI/Host Tower. POI/Host Towers are powerful towers created by the Hosts that are unique collectibles throughout the world.
+
+lost_legend_04.victory.title=Победа	###Tiny/Title String: 0-30 characters. Title of the victory message.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.victory=Охота окончена. Зверь побежден. Поздравляем с заслуженной наградой.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_04.failure.title=Зверь ускользнул от вас	###Tiny/Title String: 0-30 characters. Title of the failure message. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.failure=Все деревни разрушены, а Зверь вернулся в Нижний мир. Однако легенды можно пересказать. Попробуйте еще раз!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+lost_legend_04.chest.collect.title=Награда из сундука	###Tiny/Title String: 0-30 characters. Title of the message showing the resources earned after opening a village chest. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish
+lost_legend_04.chest.collect=|[newline]|Вы нашли в сундуке |*[style.bold]|лазурит|+[key.item.lapis]||*[style]|: %1$d шт.	###Tiny/Title String: 0-30 characters. Message showing the resources earned after opening a village chest.
+
+lost_legend_04.wmap.default=Сейчас этой деревне ничего не угрожает, но Зверь непременно нападет на нее. Выстраивайте оборону пока не поздно.	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that is peaceful and currently neither under attack or destroyed by "The Beast" boss. This appears as a status update to the regular base tooltip.
+lost_legend_04.wmap.under_attack=Зверь атакует эту деревню. Им нужна ваша помощь!	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that is currently being attacked by "The Beast" boss.
+lost_legend_04.wmap.destroyed=Зверь уничтожил эту деревню.	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a village that has been destroyed by "The Beast" boss.
+
+
+tips.lost_legend_04.description=Победите Зверя, прежде чем он уничтожит все деревни, и получите награду.	### Description as seen from the loading screen. Long string: 60-250 characters

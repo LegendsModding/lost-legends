@@ -1,0 +1,23 @@
+{
+  "format_version": "1.13.0",
+  "code:place_block": {
+    "description": {
+      "identifier": "badger:feature_block_hazard_bramble_var01"
+    },
+    "may_replace": ["minecraft:air"],
+    "enforce_survivability_rules": false,
+    "enforce_placement_rules": false,
+    "may_attach_to": {
+      "auto_rotate": false,
+      "bottom": [
+        "badger:block_nylium",
+        "badger:block_nylium_var01",
+        "badger:block_nylium_var02",
+        "badger:block_nylium_grass",
+        "badger:block_nylium_grass_var01", 
+        "badger:block_nylium_grass_var01"      
+        ]
+    },
+    "places_block": "badger:block_deco_bramble_var01"
+  }
+}

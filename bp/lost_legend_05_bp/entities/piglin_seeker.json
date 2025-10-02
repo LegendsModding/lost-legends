@@ -1,0 +1,94 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:piglin_seeker",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "role": "Cavalry",
+      "type": "LL5"
+
+    },
+    "components": {
+      "badger:template": {
+        "parent": "badger:piglin_seeker",
+        "game_mode": "lost_legend_05"
+      },
+
+      "badger:target_actions": {
+        "actions": [
+          {
+            "name": "seeker_special_attack",
+            "on_hit_target_trigger": "on_piglin_seeker_aoe_attack_hit",
+			      "predictive_windup": false,
+            "range": {
+              "max_range": 1.5
+            },
+            "state_machine": {
+              "wind_up": 0.75,
+              "cooldown_time": 1,
+              "deactivates_on_cooldown": false
+            },
+            "interruptible": {},
+            "shape_area_damage": {
+              "shape": {
+                "type": "sphere",
+                "radius": 3.0,
+                "position": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "collision": {
+                "include_tags": [],
+                "exclude_tags": [],
+                "alliance_rule_filter": "enemy"
+              },
+              "damage": {
+                "damage_amount": 35,
+                "damage_types": [
+                  "explosion"
+                ]
+              },
+              "knockback": {
+                "angle": 65,
+                "force": 35
+              },
+              "apply_status": {
+                "rooted": {
+                  "strength": 1.0
+                },
+                "spore_damaged": {
+                  "strength": 1.0
+                }
+              }
+            },
+            "suicide_action": {}
+          },
+          {
+            "name": "seeker_special_fast",
+            "on_hit_target_trigger": "on_piglin_seeker_aoe_attack_hit",
+			      "predictive_windup": true,
+            "range": {
+              "max_range": 25
+            },
+            "interruptible": {},
+            "state_machine": {
+              "wind_up": 0,
+              "cooldown_time": 15,
+              "deactivates_on_cooldown": true
+            },
+            "apply_status_to_owner": {
+              "hastened": {
+                "strength": 5.0
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

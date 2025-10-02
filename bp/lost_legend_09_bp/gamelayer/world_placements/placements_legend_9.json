@@ -1,0 +1,188 @@
+{
+  "settings": {
+    "seconds_per_played_faction_card": 0.25
+  },
+  "factions": [
+    // WORLD center
+    {
+      "unique_card_id": "lg9_center",
+      "placement_name": "center",
+      "placement_type": "special",
+      "spawn_entity": "badger:world_center_locator",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 10,
+        "starting_pixels": 1,
+        "spread_priority": 1
+      },
+      "tags": [
+        "lg9",
+        "center"
+      ],
+      "placement_rules": [
+        {
+          "game_start": {}
+        }
+      ]
+    },
+    // OUTER BIOME
+    {
+      "unique_card_id": "lg9_outer_biome",
+      "placement_name": "outer_biome",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg9",
+        "outer_biome"
+      ],
+      "biome": {
+        "biome": "mountain_parent_valleys", //"brokenlands",
+        "total_pixels": 70,
+        "starting_pixels": 50,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "explicit": {
+            "block_x": 0,
+            "block_z": 0
+          }
+        }
+      ]
+    },
+    // FROSTLANDS BIOME
+    {
+      "unique_card_id": "lg9_frostlands",
+      "placement_name": "frostlands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg9",
+        "frostlands"
+      ],
+      "biome": {
+        "biome": "frostlands",
+        "total_pixels": 45,
+        "starting_pixels": 40,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "explicit": {
+            "block_x": 0,
+            "block_z": -350
+          }
+        }
+      ]
+    },
+    // piglin base
+    {
+      "unique_card_id": "lg9_piglin_base",
+      "map_data": "badger:piglin_attack_faction",
+      "village_data": "badger:piglin_attack_large",
+      "placement_name": "piglin_base",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "large": {
+          "count": 1,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 20,
+        "starting_pixels": 1,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_attack_large_01",
+          "manual_height": true,
+          "manual_height_range": [
+            -10,
+            0
+          ]
+        }
+      ],
+      "tags": [
+        "lg9",
+        "piglin_base"
+      ],
+      "placement_rules": [
+        {
+          "explicit": {
+            "block_x": 0,
+            "block_z": -350
+          }
+        }
+      ]
+    },
+    //FOUNTAIN VILLAGE
+    {
+      "unique_card_id": "lg9_fountain_village",
+      "map_data": "badger:villager_culture_001",
+      "village_data": "badger:villager_village_001",
+      "placement_name": "fountain_village",
+      "placement_type": "village",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": true,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "utopia_biome_village_stamp",
+          "manual_height": true,
+          "manual_height_range": [
+            30,
+            36
+          ]
+        }
+      ],
+      "tags": [
+        "lg9",
+        "fountain_village"
+      ],
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "explicit": {
+            "block_x": 0,
+            "block_z": 0//100
+          }
+        }
+        // {
+        //   "distance": {
+        //     "chunk_distance_from_parent": [
+        //       25,
+        //       28
+        //     ],
+        //     "distance_to_zero_score": 0,
+        //     "tag_parent": "piglin_base",
+        //     "weight": 100
+        //   }
+        // }
+      ]
+    }
+  ]
+}

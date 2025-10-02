@@ -1,0 +1,27 @@
+{
+  "badger:player_spawn_service": {
+    "player_archetype": "badger:player_llama_ll3_gameplay",
+    "default_mount_archetype": "",
+    "player_spawn_world_request_type": "player_spawn",
+    "respawn_seconds": 5.0,
+    "pending_villages": [
+      {
+        "name": "villager.culture.001.name",
+        "count": 1
+      },
+      {
+        "name": "Piglin Defend",
+        "count": 1
+      },
+      {
+        "name": "Piglin Obstacle",
+        "count": 1
+      },
+      {
+        "name": "Piglin Attack",
+        "count": 1
+      }
+    ]
+  }
+}
+  

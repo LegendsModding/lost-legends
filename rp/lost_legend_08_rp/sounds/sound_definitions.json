@@ -1,0 +1,228 @@
+{
+   "format_version": "1.14.0",
+   "sound_definitions": {
+      "BAE_cine_ll08_c01": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{99ee2553-532d-4faa-89cd-e4a706efd025}",
+               "external_event_name": "event:/cinematics/ll08/cine_ll08_c01"
+            }
+         ],
+         "category": "cinematic"
+      },
+      "BAE_cine_ll08_c01_stop": {
+         "actions": [
+            {
+               "action_type": "stop_event_on_target",
+               "name": "event:/cinematics/ll08/cine_ll08_c01",
+               "target": "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_ambience_start": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{7addf94a-50fe-407a-aafe-1ba45e24564b}",
+               "external_event_name": "event:/ambience/ambience_in_game"
+            },
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{fbe99e27-829a-43eb-b51c-b52c9f50c17c}",
+               "external_event_name": "event:/ambience/ll8/amb_ll8_colosseum_scatter"
+            }
+         ],
+         "category": "ambience"
+      },
+      "BAE_mus_stinger_ll8_wave_end" : {
+         "actions" : [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{c55f0bc0-4338-49d6-8009-e4054e307b75}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll8_wave_end"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_mus_stinger_ll8_wave_start" : {
+         "actions" : [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 2.0,
+               "target" : "global"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{03346c1a-4676-474b-a940-56cb168a42ef}",
+               "external_event_name" : "event:/music/stingers/rallyman/mus_stinger_rallyman_piglin_tactic_attack"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{0a597dff-af95-47e5-975b-491808fe8ea3}",
+               "external_event_name" : "event:/piglin_units/_generic/rallyman/rallyman_piglin_dx_tactic_attack"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{c81abce5-b6d2-4e42-bb97-c34ecf62b47d}",
+               "external_event_name" : "event:/music/stingers/campaign/invasion/mus_campaign_invasion_start"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_ll8_livecounter_decrease" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{808f05e2-7f04-4999-8714-b02bc50745d2}",
+               "external_event_name" : "event:/tu0/ui/in_game/legends/timeleft_popups/ui_timeleft_01"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_ll8_livecounter_increase" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{341a7e20-1341-43fe-ba05-8f20bd66c2fa}",
+               "external_event_name" : "event:/ui/in_game/ui_ig_ll8_livecounter_increase"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_ll8_livecounter_lastlive" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{3ec046e4-b46a-40e1-ad9a-64d75c4bf673}",
+               "external_event_name" : "event:/tu0/ui/in_game/legends/countdown_timer/ui_final_countdown_final"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_ll8_saved_game_load_endless" : {
+         "actions" : [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 4.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_ui_ig_ll8_defense_chest_proximity" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{91153120-ad85-4b9e-8610-c69d817b52ca}",
+               "external_event_name" : "event:/ui/in_game/ui_ig_ll8_defense_chest_proximity"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_ui_ig_ll8_combat_chest_proximity" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{11fd50d7-30a3-4561-a4ab-4067a5fa8b4f}",
+               "external_event_name" : "event:/ui/in_game/ui_ig_ll8_combat_chest_proximity"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_ui_ig_ll8_utility_chest_proximity" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{24303110-9312-4541-8ac4-477cd579a353}",
+               "external_event_name" : "event:/ui/in_game/ui_ig_ll8_utility_chest_proximity"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_ui_ig_ll8_exit_chest_proximity" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{4dc85cb4-a4c0-4186-b898-2ef14eb99a8e}",
+               "external_event_name" : "event:/ui/in_game/ui_ig_ll8_exit_chest_proximity"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_ui_ig_ll8_exit_unlocked_chest_proximity" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{84dac2f0-42b7-4e33-a6b5-28105d2a45f1}",
+               "external_event_name" : "event:/ui/in_game/ui_ig_ll8_exit_unlocked_chest_proximity"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_piglin_crate_ll8_open_combat" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{69523bd7-32ee-48e6-afe9-7f3670d064fb}",
+               "external_event_name" : "event:/structures/piglins/piglin_crate/piglin_crate_ll8_open_combat"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{164b3de8-115c-4ea0-847a-3701813a55f3}",
+               "external_event_name" : "event:/structures/piglin/piglin_crate/piglin_crate_open"
+            }
+         ],
+         "category" : "piglin_crate"
+      },
+      "BAE_piglin_crate_ll8_open_defense" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{65516817-37ed-4a01-9163-9ef85b0f4b94}",
+               "external_event_name" : "event:/structures/piglins/piglin_crate/piglin_crate_ll8_open_defense"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{164b3de8-115c-4ea0-847a-3701813a55f3}",
+               "external_event_name" : "event:/structures/piglin/piglin_crate/piglin_crate_open"
+            }
+         ],
+         "category" : "piglin_crate"
+      },
+      "BAE_piglin_crate_ll8_open_utility" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{bc657030-cb04-4c66-ab68-22a0dfcb4c37}",
+               "external_event_name" : "event:/structures/piglins/piglin_crate/piglin_crate_ll8_open_utility"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{164b3de8-115c-4ea0-847a-3701813a55f3}",
+               "external_event_name" : "event:/structures/piglin/piglin_crate/piglin_crate_open"
+            }
+         ],
+         "category" : "piglin_crate"
+      },
+      "BAE_piglin_crate_ll8_attractor" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{5c8bc679-044d-4712-81fa-dd51f1d27398}",
+               "external_event_name" : "event:/structures/piglins/piglin_crate/piglin_crate_ll8_attractor"
+            }
+         ],
+         "category" : "audio_attractor"
+      }
+   }
+}

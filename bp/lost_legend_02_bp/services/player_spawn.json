@@ -1,0 +1,31 @@
+{
+  "badger:player_spawn_service": {
+    "player_archetype": "minecraft:player",
+    "default_mount_archetype": "badger:mount_horse",
+    "player_spawn_world_request_type": "player_spawn",
+    "respawn_seconds": 5.0,
+    "pending_villages": [
+      {
+        "name": "villager.culture.001.name",
+        "count": 4 // max 4
+      },
+      {
+        "name": "Piglin Defend",
+        "count": 0 // max 3
+      },
+      {
+        "name": "Piglin Obstacle",
+        "count": 0 // max 3
+      },
+      {
+        "name": "Piglin Attack",
+        "count": 1 // max 4s
+      }
+    ],
+    "badger:template": {
+      "parent": "badger:player_spawn_service",
+      "game_mode": "lost_legend_02"
+    }
+  }
+}
+  

@@ -1,0 +1,110 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=木頭	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths:
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_05.title=試煉場	### Tiny/Title string: 0-30 characters. Title of the Lost Legend. Similar words for Crucible are Challenge, Test, Gauntlet, Trial.   {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.marketplaceDescription=一路戰鬥通過九個滿是危險豬布林的房間，獲得試煉場冠軍英雄外觀。	###Long string: 60-250 characters. This is a description for the Lost Legend pack in the the marketplace. 
+lost_legend_05.objective=一路搏鬥通過九個滿是豬布林的房間，在時間結束前到達位於試煉場中央的豬布林至尊。	###Long string: 60-250 characters. This is the objective of the legend. Players must make their way through several areas and make it to the center to defeat the boss before time runs out.
+lost_legend_05.reward.title=試煉場冠軍英雄外觀	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+
+lost_legend_05.timerAnnounceMins.title=計時更新	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.timerAnnounceMins=還剩 %1$d 分鐘	###Tiny/Title string: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+lost_legend_05.timerAnnounceSecs.title=計時更新	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_05.timerAnnounceSecs=還剩 %1$d 秒	###Tiny/Title string: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+
+lost_legend_05.objective.title=摧毀試煉場	###Tiny/Title string: 0-30 characters. Title that says to defeat the challenge or trial.
+lost_legend_05.objective.message=一路搏鬥通過九個滿是豬布林的房間，在時間結束前到達|+[key.item.greatHog]|位於試煉場中央的豬布林至尊。|[space]||+[key.item.piglinChamber]|進入第一個房間。|[space]||+[key.item.piglinRunt]|擊敗從坑洞中生成的豬布林。	###Long string: 60-250 characters. Gives instructions and the objective about what to do and that the player sword has been enhanced.
+
+lost_legend_05.spawnReminder=在沒有地獄腐敗的區域建造一個生成器，以生成更多的朋友並繼續戰鬥。	###Long string: 60-250 characters. Reminder to build a spawner before moving into the next chamber.
+
+lost_legend_05.swordReminder.title=傳奇之劍	###Tiny/Title string: 0-30 characters. Title that says the player sword is a powerful legendary sword.
+lost_legend_05.swordReminder=|+[key.item.toolbarOffense]|在傳說中你揮舞著一把超強的劍，讓你能一刀連斬那些討厭的地獄入侵者。	###Long string: 60-250 characters. Reminder that the sword is more powerful in this lost legend. It deals more damage and has knockback.
+
+lost_legend_05.noSpawnsWarning.title=生成盟友	###Tiny/Title string: 0-30 characters. Title that says to create more friends
+lost_legend_05.noSpawnsWarning=|+[key.item.warningIcon]|你還沒生成任何朋友。獨自前進很危險。	###Moderate string: 40-60 characters. Warning message if a player moves to the next chamber without spawning units. 
+
+lost_legend_05.respawnResourcesReminder.title=試煉場燃燒著...	###Tiny/Title string: 0-30 characters. Title for message window that appears when player dies.
+lost_legend_05.respawnResourcesReminder=但那團火只會讓你變得更強大。利用這些資源來匯集新的力量並繼續戰鬥！	###Long string: 60-250 characters. A note for the player when they die that they get some resources to help out.
+
+lost_legend_05.instructions.title=生成你的盟友	###Tiny/Title string: 0-30 characters. Short title saying to spawn more friends.
+lost_legend_05.instructions.message=使用海磷石|+[key.item.prismarine]|在不受地獄支配的區域建造生成器 (尋找光柱)。|[space]|使用青金石|+[key.item.lapis]|來生成朋友。|[space]||+[key.item.warningIcon]|每個生成器只能生成特定數量的朋友。建造更多的生成器可召喚更多朋友。	###Long string: 60-250 characters. Instructions on how to spawn more mobs and how to manipulate the spawners. Costs for mobs and spawners are also different from Campaign.
+
+lost_legend_05.trouble.title=萬一你「遇到麻煩」的話...	###Tiny/Title string: 0-30 characters. Title that implies that if anything bad happens to the player, like if they die or fall into lava...
+lost_legend_05.trouble.message=你將在足夠的資源之下重生，重新投入戰鬥。	###Moderate string: 40-60 characters. The players will receive resources after respawning.
+
+lost_legend_05.currentChamber.title=房間	###Tiny/Title string: 0-30 characters. Title for current chamber or area
+lost_legend_05.currentChamber.message=%1$s/9	###Tiny/Title string: 0-30 characters. This just shows a number fraction. No translation needed
+
+lost_legend_05.resourcesReceived.title=已獲得房間獎勵	###Tiny/Title string: 0-30 characters. Title for the resource reward earned by clearing a chamber
+lost_legend_05.resourcesReceived.message=|*[style.bold]|%1$s |+[key.item.lapis]||*[style]| 和 |*[style.bold]|%2$s |+[key.item.prismarine]||*[style]|	###Tiny/Title string: 0-30 characters. Shows two resource rewards, translation needed for the word "and"
+
+lost_legend_05.respawnResourcesReceived.title=應急物資	###Tiny/Title string: 0-30 characters. Title for resource window that shows up when a player respawns.
+lost_legend_05.respawnResourcesReceived.message=|*[style.bold]|%1$s |+[key.item.lapis]||*[style]|	###Tiny/Title string: 0-30 characters. Text for the resource given after a respawn. No translation needed, this is just an icon and a number.
+
+lost_legend_05.boss.title=最後的房間	###Tiny/Title string: 0-30 characters. This is the last chamber/area
+lost_legend_05.boss.message=打敗豬布林至尊	###Tiny/Title string: 0-30 characters. Player being told to defeat the boss.
+
+lost_legend_05.victory.title=已征服試煉場	###Tiny/Title string: 0-30 characters. Short title for successfully defeating the lost legend
+lost_legend_05.victory.message=恭喜你！你今天非常神勇，現在請領取獎勵並自豪地戴上吧。	###Long string: 60-250 characters. Congratulatory note and reminder to collect their reward.
+
+lost_legend_05.defeat.title=試煉場災難	###Tiny/Title string: 0-30 characters. Failed to defeat the Lost Legend title
+lost_legend_05.defeat.message=在這一天，豬布林獲勝了，但你可以重寫這段傳說...	###Long string: 60-250 characters. Piglins won, but the player can try again.
+
+lost_legend_05.spawner.cavalryGolem.description=與建築互動來生成生物，每個生物需要消耗以下資源：|[newline]||*[style.bold]|-6 個青金石 |+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 個造物烈焰 |+[key.item.allegianceFlame]||*[style]|	### Songbook + Placement Preview string. Long string: 60-250 characters. Description text in the songbook and Placement Preview for this structure. A player built structure that is used to spawn grindstone golems, fast charging and disruptive melee mobs. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once. Placement Preview is the mode the player enters when trying to construct structures.
+lost_legend_05.spawner.creeper.description=與建築互動來生成生物，每個生物需要消耗以下資源：|[newline]||*[style.bold]|-10 個青金石 |+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 個造物烈焰 |+[key.item.allegianceFlame]||*[style]|	### Songbookstring. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn creepers, mobs from original minecraft that run up to enemies/structures and explode. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.skeleton.description=與建築互動來生成生物，每個生物需要消耗以下資源：|[newline]||*[style.bold]|-10 個青金石 |+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 個造物烈焰 |+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn skeletons, mobs from original minecraft armed with a bow and arrow that excel at long range attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.stoneGolem.description=與建築互動來生成生物，每個生物需要消耗以下資源：|[newline]||*[style.bold]|-6 個青金石 |+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 個造物烈焰 |+[key.item.allegianceFlame]||*[style]|	### Songbookstring. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn cobblestone golems, melee mobs that are excellent at dealing damage to structures. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.supportGolem.description=與建築互動來生成生物，每個生物需要消耗以下資源：|[newline]||*[style.bold]|-6 個青金石 |+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 個造物烈焰 |+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn mossy golems, support oriented mobs that heal your other units. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.woodGolem.description=與建築互動來生成生物，每個生物需要消耗以下資源：|[newline]||*[style.bold]|-6 個青金石 |+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 個造物烈焰 |+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn plank golems, ranged mobs with short range but high rate of fire. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.zombie.description=與建築互動來生成生物，每個生物需要消耗以下資源：|[newline]||*[style.bold]|-10 個青金石 |+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 個造物烈焰 |+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn zombies, melee mobs from original minecraft that are very resilient to most attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.vindicator.pvp.description=與戰士棚屋互動來生成戰士，每個戰士需要消耗：|[newline]||*[style.bold]|-15 個青金石|+[key.item.emerald]||*[style]||[newline]||*[style.bold]|-1 個造物烈焰|+[key.item.allegianceFlame]||*[style]|	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn zombies, melee mobs from original minecraft that are very resilient to most attacks. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+lost_legend_05.spawner.vindicator.pvp.tactical_description=生成一個戰士|+[key.item.vindicatorSpawner]|，一個熱衷於擊敗豬布林入侵的強大生物。	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. A player built structure that is used to spawn warriors, mobs that excel at destroying other mobs. They cost resources to spawn including Flames of Creation that are the representation of how many mobs you can have at once.
+
+
+###BIOME NAME OVERRIDES
+biome.nether_piglin_chamber_00=前廳	###Tiny/Title string: 0-30 characters. Title for starting chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_01=一號房間	###Tiny/Title string: 0-30 characters. Title for Chamber 1  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_02=二號房間	###Tiny/Title string: 0-30 characters. Title for Chamber 2  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_chamber_03=三號房間	###Tiny/Title string: 0-30 characters. Title for Chamber 3  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_04=四號房間	###Tiny/Title string: 0-30 characters. Title for Chamber 4  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_05=五號房間	###Tiny/Title string: 0-30 characters. Title for Chamber 5  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_chamber_06=六號房間	###Tiny/Title string: 0-30 characters. Title for Chamber 6  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_chamber_07=七號房間	###Tiny/Title string: 0-30 characters. Title for Chamber 7  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_chamber_08=八號房間	###Tiny/Title string: 0-30 characters. Title for Chamber 8  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_piglin_final_chamber=頭目房間	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_rotters_final_chamber=頭目房間	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+biome.nether_horderunner_final_chamber=頭目房間	###Tiny/Title string: 0-30 characters. Title for last chamber  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+
+###MAIN GAME STRING OVERRIDES
+resources.emerald.description=青金石是造物烈焰的燃料，可以讓你生成魔像和生物。在這個失落的傳說中，青金石是有限的，並且只能在各個房間之間使用。	### In-Game string. Journal Description String: Up to 400 characters. The description text of a unique resource that can be found in village chests or dropped from piglins. Lapis is required in order to spawn mobs at spawners, making it a pre-requisite for effective combat. This string appears as an entry in the journal.
+resources.xp_common.description=在這個失落的傳說中，海磷石用來建造生成器，生成更多的朋友來幫助你在各個房間前進。你只能在每場戰鬥之間建造生成器，如果有需要，還可以將其拆解後建造不同的生成器。	### In-Game string. Journal String: Up to 400 characters. The description text of a unique resource that can be found from destroying piglin structures, in some chests and as a reward for destroying their bases. Prismarine is required to construct Well of Fate improvements, which grant the player and their army unique bonuses that increase their power. E.g. You can gather new resources, spawn more mobs, etc. This string appears in the Journal. 
+messages.spawner_cap_limit_reached=此生成器無法支援額外的生物。	###Moderate string: 40-60 characters. This is an error message that appears when a spawner cannot spawn additional mobs and the player is still trying to spawn more.
+
+tips.lost_legend_05.description=在時間結束前擊敗位於試煉場中央的豬布林至尊後，即可獲得獎勵。	###Long string: 60-250 characters. Loading screen tip to defeat the boss before time runs out in order to earn a reward.

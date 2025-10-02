@@ -1,0 +1,29 @@
+{
+  "moat_cards": [
+    {
+      "unique_card_id": "defMediumLavaMoat",
+      "cost": 0,
+      "tags": [
+       "defMediumLavaMoat"
+      ],
+      "biome": "lava_moat",
+      "width_in_blocks": 15,
+      "distance_in_zones": 0,
+      "filling_depth": 5,
+      "block_filling": "block_lava",
+      "edge_biome": "nether_piglin_lava_border",
+      "edge_width_in_blocks": 1
+    }
+  ],
+  "placement_preference_cards": [
+    {
+      "unique_card_id": "place_far_from_piglin",
+      "cost": 0,
+      "tags": [
+        "placeFarFromPiglin"
+      ],
+      "placement_preference": "far_from_buildable",
+      "buildable": "piglin"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:decorative_mushroom_cover",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:buildable_requirement": {
+        "invalid_blocks": [
+          "block_lava",
+          "water"
+        ]
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "prop_piglin_attack_tree_sml"
+      },
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "buildable_structure",
+          "cover",
+          "donotattack"
+        ]
+      }
+    }
+  }
+}

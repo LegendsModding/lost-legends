@@ -1,0 +1,45 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:zoner_piglin_obstacle_territory_low_health",
+            "runtime_identifier": "badger:buildable",
+            "is_summonable": true
+        },
+        "mushroom_data": {
+            "function": "Military",
+            "type": "Piglin"
+        },
+        "components": {
+            "badger:loot": {
+                "table": "piglin_portal_large"
+            },
+            "badger:health": {
+                "max_health": 1000
+            },
+            "badger:waypoint_marker_visibility": {
+                "waypoint_min_range": 20,
+                "waypoint_max_range": 20,
+                "compass_max_range": "infinite",
+                "filter_tagsets": [
+                    {
+                        "include_tags": [],
+                        "exclude_tags": []
+                    }
+                ]
+            },
+            "badger:waypoint_marker": {
+                "path": "waypoint_piglinbase_rotters_small",
+                "label": "",
+                "world_position_offset": [0, 3, 0]
+            },
+            "badger:tags": {
+                "tags": ["buildable", "buildable_combat", "buildable_structure", "portal_piglin_large", "portal_piglin", "piglinStructure", "portalAudioTag", "UnendingFactionPortal", "cine_portal_large", "piglin"]
+            },
+            "badger:destruction_vfx": {
+                "always_play_vfx": true
+            },
+            "badger:template": "badger:template_piglin_obstacle_territory"
+        }
+    }
+}

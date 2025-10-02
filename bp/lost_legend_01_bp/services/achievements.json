@@ -1,0 +1,33 @@
+{
+    "badger:game_achievements_service": {
+        "badger:template": {
+            "parent": "badger:game_achievements_service",
+            "game_mode": "lost_legend_01"
+        },
+        "global_events": [],
+        "game_achievements": [
+            {
+                "id": 1004,
+                "debug_name": "Challenge Mode 2 - Victory",
+                "conditions": [
+                    {
+                        "event": "cm_success_event",
+                        "progress": 1,
+                        "properties": []
+                    }
+                ]
+            },
+            {
+                "id": 1005,
+                "debug_name": "Challenge Mode 2 - Failure",
+                "conditions": [
+                    {
+                        "event": "cm_failure_event",
+                        "progress": 1,
+                        "properties": []
+                    }
+                ]
+            }
+        ]
+    }
+}

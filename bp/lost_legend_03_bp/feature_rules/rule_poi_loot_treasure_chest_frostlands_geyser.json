@@ -1,0 +1,50 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "badger:rule_poi_loot_treasure_chest_frostlands_geyser",
+      "places_feature": "badger:feature_frostlands_treasurechest_and_geysers_aggregate"
+    },
+    "conditions": {
+      "enabled": true,
+      "placement_pass": 5,
+      "minecraft:biome_filter": [
+        {
+          "all_of": [
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "frostlands"
+            },
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "plains"
+            }
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "early_out": "math.mod(math.floor(v.originx / 16), 4) != 0 || math.mod(math.floor(v.originz / 16), 4) != 0",
+      "iterations": 0,
+      "scatter_chance": 0.1,
+      "coordinate_eval_order": "zxy",
+      "y": "query.heightmap(variable.worldx, variable.worldz)",
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      }
+    }
+  }
+}

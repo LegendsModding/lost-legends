@@ -1,0 +1,69 @@
+{
+  "badger:in_game_ui": {
+    "badger:template": {
+      "parent": "badger:in_game_ui",
+      "game_mode": "lost_legend_06"
+    },
+    "max_hotbar_size": 8,
+    "show_locked_recipes": false,
+    "toolbar_items": [
+      {
+        // resourcing
+        "toolbar_id": "resourcing",
+        "initial_hotbar_items": [
+          "badger:terraform_gather_surface_denether"
+        ]
+      },
+      {
+        // combat
+        "toolbar_id": "mobs",
+        "initial_hotbar_items": [
+          "badger:spawner_wood_golem",
+          "badger:spawner_stone_golem"
+        ]
+      },
+      {
+        // structure
+        "toolbar_id": "utility",
+        "initial_hotbar_items": [
+          "badger:chunk_drag_wall",
+          "badger:stairs_wood",
+          "badger:gate",
+          "badger:zoner_regen_structures",
+          "badger:tower_arrow",
+          "badger:zoner_fort_outpost",
+          "badger:tower_anti_siege",
+          "badger:redstone_launcher"
+        ]
+      },
+      {
+        // village
+        "toolbar_id": "village",
+        "initial_hotbar_items": []
+      }
+    ],
+    "songbook_categories": [
+      "resourcing",
+      "mobs",
+      "utility"
+    ],
+    "hud_initial_visible_elements": [
+      "hud_hearts",
+      "hud_compass",
+      "hud_toolbar",
+      "hud_hotbar",
+      "hud_quickslot",
+      "hud_spawner_bar_flames",
+      "hud_spawner_bar_spawners",
+      "hud_spawner_bar_build_allays",
+      "hud_spawner_bar_gather_allays",
+      "hud_map",
+      "hud_face_buttons",
+      "hud_resource_bar_core",
+      "hud_resource_bar_other",
+      "hud_objective_health_bars",
+      "songbook",
+      "hud_global_timer"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:wmap_piglin_defend_faction_tooltip",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:map3_tooltip": {
+        "title": "faction.piglin_defend_faction.name",
+        "description": "lost_legend_03.map.piglinBaseDescription",
+        "banner": "map_screen/banners/legend_banner_horde_defend.png",
+        "priority": 0
+      }
+    }
+  }
+}

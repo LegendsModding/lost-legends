@@ -1,0 +1,2763 @@
+{
+  "settings": {
+    "seconds_per_played_faction_card": 0.25
+  },
+  "factions": [
+    // WORLD center
+    {
+      "unique_card_id": "lg0_wellOfFate_legend0",
+      "map_data": "badger:xp_well_of_fate_culture",
+      "village_data": "badger:xp_well_of_fate",
+      "placement_name": "wellOfFate",
+      "placement_type": "special",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "wellOfFate"
+      ],
+      "biome": {
+        "biome": "fateful_land_campaign",
+        "total_pixels": 45,
+        "starting_pixels": 45
+      },
+      "add_to_poi_graph": true,
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              35
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_center",
+      "placement_name": "center",
+      "placement_type": "special",
+      "spawn_entity": "badger:world_center_locator",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 10,
+        "starting_pixels": 10,
+        "spread_priority": 1
+      },
+      "tags": [
+        "lg0",
+        "center"
+      ],
+      "placement_rules": [
+        {
+          "game_start": {}
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_piglin_bases_large_1",
+      "map_data": "badger:piglin_defend_faction",
+      "village_data": "badger:ll07_piglin_defend_large",
+      "placement_name": "piglin_bases_large",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 1,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 40,
+        "starting_pixels": 1,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_defend_outpost_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_defend_large",
+        "starting_base"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              8
+            ],
+            "distance_to_zero_score": 1,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              40,
+              300
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // defend horde bases
+    {
+      "unique_card_id": "lg0_piglin_bases_small_1",
+      "map_data": "badger:piglin_defend_faction",
+      "village_data": "badger:piglin_defend_small",
+      "placement_name": "piglin_bases_small",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 1,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 40,
+        "starting_pixels": 40,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_biome_defend_small",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_defend_small"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              300
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              40,
+              200
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_piglin_bases_medium_1",
+      "map_data": "badger:piglin_defend_faction",
+      "village_data": "badger:piglin_defend_medium",
+      "placement_name": "piglin_bases_medium",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 1,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_biome_defend_medium",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_defend_medium"
+      ],
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 40,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // defend tutorial-size vanguard
+    {
+      "unique_card_id": "lg0_piglin_bastion_bases_vanguard_1",
+      "map_data": "badger:piglin_defend_faction",
+      "village_data": "badger:piglin_defend_outpost",
+      "placement_name": "bastion_bases_vanguard",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "vanguardA": {
+          "count": 1,
+          "invasion": 0
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_vanguard_outpost_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_defend_vanguard"
+      ],
+      "placement_rules": [
+        {
+          "precise_distance": {
+            "chunk_distance_from_parent": [
+              10,
+              15
+            ],
+            "distance_to_zero_score": 2,
+            "jitter_angle": 0.0,
+            "tag_parent": "piglin_bases_large",
+            "initial_direction": 240
+          }
+        }
+      ]
+    },
+    // defend outpost
+    {
+      "unique_card_id": "lg0_piglin_bastion_bases_outpost_1",
+      "map_data": "badger:piglin_defend_faction",
+      "village_data": "badger:piglin_defend_outpost",
+      "placement_name": "bastion_bases_outpost",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 3,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 20,
+        "starting_pixels": 1,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_defend_outpost_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_defend_large"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              80
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              40,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // obstacle horde bases
+    {
+      "unique_card_id": "lg0_piglin_obstacle_bases_small_1",
+      "map_data": "badger:piglin_obstacle_faction",
+      "village_data": "badger:piglin_obstacle_small",
+      "placement_name": "obstacle_bases_small",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 1,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_biome_obstacle_small",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_obstacle_small"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_piglin_obstacle_medium_1",
+      "map_data": "badger:piglin_obstacle_faction",
+      "village_data": "badger:piglin_obstacle_medium",
+      "placement_name": "obstacle_bases_medium",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 1,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 40,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_biome_obstacle_medium",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_obstacle_medium"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_piglin_obstacle_large_1",
+      "map_data": "badger:piglin_obstacle_faction",
+      "village_data": "badger:piglin_obstacle",
+      "placement_name": "obstacle_bases_large",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_biome_obstacle_large",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_obstacle_large"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // obstacle tutorial-size vanguard
+    {
+      "unique_card_id": "lg0_piglin_obstacle_bases_vanguard_1",
+      "map_data": "badger:piglin_obstacle_faction",
+      "village_data": "badger:piglin_obstacle_outpost",
+      "placement_name": "obstacle_bases_vanguard",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "vanguardA": {
+          "count": 1,
+          "invasion": 0
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_obstacle_vanguard_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_obstacle_vanguard"
+      ],
+      "placement_rules": [
+        {
+          "precise_distance": {
+            "chunk_distance_from_parent": [
+              10,
+              15
+            ],
+            "distance_to_zero_score": 2,
+            "jitter_angle": 0.0,
+            "tag_parent": "piglin_bases_large",
+            "initial_direction": 60
+          }
+        }
+      ]
+    },
+    // obstacle outpost
+    {
+      "unique_card_id": "lg0_piglin_obstacle_bases_outpost_1",
+      "map_data": "badger:piglin_obstacle_faction",
+      "village_data": "badger:piglin_obstacle_outpost",
+      "placement_name": "obstacle_bases_outpost",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 3,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 20,
+        "starting_pixels": 1,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_obstacle_outpost_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_obstacle_large"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              100
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              40,
+              300
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // Attack horde
+    {
+      "unique_card_id": "lg0_piglin_horderunners_bases_small_1",
+      "map_data": "badger:piglin_attack_faction",
+      "village_data": "badger:piglin_attack_small",
+      "placement_name": "horderunners_bases_small",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 1,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_attack_small_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_horderunners_small"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // attack med
+    {
+      "unique_card_id": "lg0_piglin_horderunners_bases_medium_1",
+      "map_data": "badger:piglin_attack_faction",
+      "village_data": "badger:piglin_attack_medium",
+      "placement_name": "horderunners_bases_medium",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 1,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 40,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_attack_medium_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_horderunners_medium"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 55,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // attack large
+    {
+      "unique_card_id": "lg0_piglin_horderunners_bases_large_1",
+      "map_data": "badger:piglin_attack_faction",
+      "village_data": "badger:piglin_attack_large",
+      "placement_name": "horderunners_bases_large",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_attack_large_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_horderunners_large"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              80
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              40,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // attack tutorial-size vanguard
+    {
+      "unique_card_id": "lg0_piglin_horderunners_bases_vanguard_1",
+      "map_data": "badger:piglin_attack_faction",
+      "village_data": "badger:piglin_attack_outpost",
+      "placement_name": "horderunners_bases_vanguard",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "vanguardA": {
+          "count": 1,
+          "invasion": 0
+        }
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_attack_vanguard_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_horderunners_vanguard"
+      ],
+      "placement_rules": [
+        {
+          "precise_distance": {
+            "chunk_distance_from_parent": [
+              10,
+              15
+            ],
+            "distance_to_zero_score": 2,
+            "jitter_angle": 0.0,
+            "tag_parent": "piglin_bases_large",
+            "initial_direction": 180
+          }
+        }
+      ]
+    },
+    // attack outpost
+    {
+      "unique_card_id": "lg0_piglin_horderunners_bases_outpost_1",
+      "map_data": "badger:piglin_attack_faction",
+      "village_data": "badger:piglin_attack_outpost",
+      "placement_name": "horderunners_bases_outpost",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        },
+        "frontlineA": {
+          "count": 3,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 20,
+        "starting_pixels": 1,
+        "spread_priority": 1
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_attack_outpost_01",
+          "manual_height": true,
+          "manual_height_range": [
+            10,
+            20
+          ]
+        }
+      ],
+      "tags": [
+        "lg0",
+        "piglin_horderunners_large"
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              100
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              40,
+              300
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    // WETLANDS BIOME 1
+    {
+      "unique_card_id": "lg0_wetlands",
+      "placement_name": "wetlands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "wetlands"
+      ],
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 16,
+        "starting_pixels": 8,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              300
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        }
+      ]
+    },
+    // GRASSLANDS BIOME
+    {
+      "unique_card_id": "lg0_grasslands",
+      "placement_name": "grasslands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "grasslands"
+      ],
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 16,
+        "starting_pixels": 12,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              40
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 100
+          }
+        }
+      ]
+    },
+    // JUNGLE BIOME
+    {
+      "unique_card_id": "lg0_jungle",
+      "placement_name": "jungle",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "jungle"
+      ],
+      "biome": {
+        "biome": "jungle",
+        "total_pixels": 8,
+        "starting_pixels": 8,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              300
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        }
+      ]
+    },
+    // BROKENLANDS BIOME
+    {
+      "unique_card_id": "lg0_brokenlands",
+      "placement_name": "brokenlands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "brokenlands"
+      ],
+      "biome": {
+        "biome": "brokenlands",
+        "total_pixels": 18,
+        "starting_pixels": 18,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              300
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        }
+      ]
+    },
+    // Drylands
+    {
+      "unique_card_id": "lg0_drylands",
+      "placement_name": "drylands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "drylands"
+      ],
+      "biome": {
+        "biome": "drylands",
+        "total_pixels": 18,
+        "starting_pixels": 18,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        }
+      ]
+    },
+    // MOUNTAINS BIOME
+    {
+      "unique_card_id": "lg0_mountains",
+      "placement_name": "mountains",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "mountains"
+      ],
+      "biome": {
+        "biome": "mountain_parent_valleys",
+        "total_pixels": 8,
+        "starting_pixels": 8,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              300
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        }
+      ]
+    },
+    // FOREST BIOME
+    {
+      "unique_card_id": "lg0_forest",
+      "placement_name": "forest",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "forest"
+      ],
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 18,
+        "starting_pixels": 18,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              300
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        }
+      ]
+    },
+    // FROSTLANDS BIOME
+    {
+      "unique_card_id": "lg0_frostlands",
+      "placement_name": "frostlands",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "frostlands"
+      ],
+      "biome": {
+        "biome": "frostlands",
+        "total_pixels": 12,
+        "starting_pixels": 12,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              300
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_poi_tower_1_poi_towers_poi_tower_01",
+      "map_data": "badger:poi_tower_faction_01",
+      "village_data": "badger:poi_tower_village_01",
+      "placement_name": "poi_tower_1",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_geology_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 0
+      },
+      "tags": [
+        "lg0",
+        "poi_tower_01"
+      ],
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "poi_tower_01_biome",
+          "manual_height": false
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_poi_tower_2_poi_towers_poi_tower_02",
+      "map_data": "badger:poi_tower_faction_02",
+      "village_data": "badger:poi_tower_village_02",
+      "placement_name": "poi_tower_2",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_geology_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 0
+      },
+      "tags": [
+        "lg0",
+        "poi_tower_02"
+      ],
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "poi_tower_01_biome",
+          "manual_height": false
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_poi_tower_4_poi_towers_poi_tower_04",
+      "map_data": "badger:poi_tower_faction_04",
+      "village_data": "badger:poi_tower_village_04",
+      "placement_name": "poi_tower_4",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_geology_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 0
+      },
+      "tags": [
+        "lg0",
+        "poi_tower_04"
+      ],
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "poi_tower_01_biome",
+          "manual_height": false
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_ally_1_poi_deck",
+      "map_data": "badger:poi_ally_01_faction",
+      "village_data": "badger:poi_ally_01_village",
+      "placement_name": "ally_1",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_geology_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "poi_ally_01"
+      ],
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "poi_ally_giantgolem_home_biome",
+          "manual_height": false,
+          "auto_rotate": false
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_ally_2_poi_deck",
+      "map_data": "badger:poi_ally_02_faction",
+      "village_data": "badger:poi_ally_02_village",
+      "placement_name": "ally_2",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_geology_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "poi_ally_02"
+      ],
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "poi_ally_carriergolem_home_biome",
+          "manual_height": false
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_ally_4_poi_deck",
+      "map_data": "badger:poi_ally_04_faction",
+      "village_data": "badger:poi_ally_04_village",
+      "placement_name": "ally_4",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_geology_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "poi_ally_04"
+      ],
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "poi_ally_shieldgolem_home_biome",
+          "manual_height": false,
+          "manual_height_range": [
+            24,
+            25
+          ],
+          "auto_rotate": false
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_5_poi_deck",
+      "map_data": "badger:poi_ally_05_faction",
+      "village_data": "badger:poi_ally_05_village",
+      "placement_name": "ally_5",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "poi_ally_05"
+      ],
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "poi_ally_rangedgolem_home_biome",
+          "manual_height": true,
+          "manual_height_range": [
+            43,
+            45
+          ],
+          "auto_rotate": false
+        }
+      ],
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_forest_1_village_culture_required",
+      "map_data": "badger:villager_culture_001",
+      "village_data": "badger:villager_village_001",
+      "placement_name": "forest_1_village",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "forest",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [],
+      "tags": [
+        "lg0",
+        "village_01"
+      ],
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              15
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_frostlands_1_village_culture_required",
+      "map_data": "badger:villager_culture_001",
+      "village_data": "badger:villager_village_001",
+      "placement_name": "frostlands_1_village",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [],
+      "tags": [
+        "lg0",
+        "village_02"
+      ],
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_drylands_1_village_culture_required",
+      "map_data": "badger:villager_culture_001",
+      "village_data": "badger:villager_village_001",
+      "placement_name": "drylands_1_village",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [],
+      "tags": [
+        "lg0",
+        "village_03"
+      ],
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_wetlands_1_village_culture_required",
+      "map_data": "badger:villager_culture_001",
+      "village_data": "badger:villager_village_001",
+      "placement_name": "wetlands_1_village",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "wetlands",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [],
+      "tags": [
+        "lg0",
+        "village_04"
+      ],
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_grasslands_1_village_culture_required",
+      "map_data": "badger:villager_culture_001",
+      "village_data": "badger:villager_village_001",
+      "placement_name": "grasslands_1_village",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "textures": [],
+      "tags": [
+        "lg0",
+        "village_05"
+      ],
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              65
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "center",
+            "weight": 50
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              48
+            ],
+            "distance_to_zero_score": 0,
+            "tag_parent": "biome",
+            "weight": 55
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              25,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_skeleton_alliance_mob_alliance_factions",
+      "map_data": "badger:mob_alliance_skeleton_faction",
+      "village_data": "badger:mob_alliance_skeleton_village",
+      "placement_name": "skeleton_alliance",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "priority": 1,
+      "tags": [
+        "skeleton_alliance",
+        "lg0"
+      ],
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "ma_skeleton_homestead_biome",
+          "manual_height": true,
+          "manual_height_range": [
+            33,
+            36
+          ],
+          "auto_rotate": false
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              60,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "center",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              30,
+              300
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_zombie_alliance_mob_alliance_factions",
+      "map_data": "badger:mob_alliance_zombie_faction",
+      "village_data": "badger:mob_alliance_zombie_village",
+      "placement_name": "zombie_alliance",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "priority": 1,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "zombie_alliance",
+        "lg0"
+      ],
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "ma_zombie_homestead_biome",
+          "manual_height": true,
+          "manual_height_range": [
+            30,
+            40
+          ],
+          "auto_rotate": false
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              60,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "center",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              30,
+              300
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_creeper_alliance_mob_alliance_factions",
+      "map_data": "badger:mob_alliance_creeper_faction",
+      "village_data": "badger:mob_alliance_creeper_village",
+      "placement_name": "creeper_alliance",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "priority": 1,
+      "tags": [
+        "creeper_alliance",
+        "lg0"
+      ],
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "ma_creeper_homestead_biome",
+          "manual_height": true,
+          "manual_height_range": [
+            42,
+            46
+          ]
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              60,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "center",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              30,
+              300
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "lg0_giant_nest",
+      "map_data": "badger:poi_ally_shieldgolem_giantnest_biome",
+      "placement_name": "lg0_giant_nest",
+      "placement_type": "special",
+      "add_to_poi_graph": true,
+      "allow_rivers_nearby": false,
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "priority": 1,
+      "tags": [
+        "giant_nest",
+        "lg0"
+      ],
+      "biome": {
+        "biome": "generic",
+        "total_pixels": 30,
+        "starting_pixels": 30,
+        "spread_priority": 1
+      },
+      "jitter": 0,
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "ma_creeper_homestead_biome",
+          "manual_height": true,
+          "manual_height_range": [
+            42,
+            46
+          ]
+        }
+      ],
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              60,
+              200
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "center",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              30,
+              100
+            ],
+            "distance_to_zero_score": [
+              0,
+              10
+            ],
+            "tag_parent": "special",
+            "weight": 50,
+            "mandatory_threshold": 0.1
+          }
+        }
+      ]
+    }
+  ]
+}

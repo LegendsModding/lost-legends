@@ -1,0 +1,26 @@
+{
+  "custom_game_rules": {
+    "rules": {
+      "campaignbasesenabled": true,
+      "matchstartbyhqsbuilt": false,
+      "matchendbylasthqstanding": false,
+      "autoplacehqsontimer": false,
+      "teamcount": 1,
+      "mapenabled": false,
+      "invasionenabled": false,
+      "custom_stone_density": 5,
+      "custom_iron_density": 2,
+      "custom_redstone_density": 2,
+      "custom_coal_density": 2,
+      "custom_diamond_density": 2,
+      "roaming_animals": false,
+      "roaming_piglins": false,
+      "piglins_guard_resources": false,
+      "world_mobs": false
+    },
+    "badger:template": {
+      "parent": "custom_game_rules",
+      "game_mode": "challenge_mode"
+    }
+  }
+}

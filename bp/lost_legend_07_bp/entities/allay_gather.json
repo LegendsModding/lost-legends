@@ -1,0 +1,39 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:allay_gather",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "type": "LL7"
+    },
+    "components": {
+      "badger:tags": {
+        "tags": [
+          "allay"
+        ]
+      },
+      "badger:allay": {
+        "spin_speed": 0,
+        "bounce_speed": 0,
+        "radius_scale": 0,
+        "bounce_scale": 0,
+        "travel_time": 0.125,
+        "between_blocks_travel_time": 0.125,
+        "max_range": 100.0,
+        "landed_position": [
+          0,
+          1,
+          0
+        ],
+        "spawn_offset": [
+          0,
+          2.5,
+          2
+        ]
+      }
+    }
+  }
+}

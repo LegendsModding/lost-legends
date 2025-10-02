@@ -1,0 +1,29 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:piglin_defend_faction"
+    },
+    "components": {
+      "badger:faction": {
+        "id": "faction.pig.defend",
+        "name": "faction.piglin_defend_faction.name",
+        "description": "faction.piglin_defend_faction.description",
+        "icon": "ui_map_biomelegend_piglin",
+        "color": [ 0.95, 0.8, 0.09, 1.0 ],
+        "health_bar_color": [ 0.74, 0.22, 0.77, 1.0 ],
+        "known": true,
+        "appearance_name": "generic",
+        "appearance_index": 1,
+        "is_default_appearance": false
+      },
+      "badger:campaign_team": {
+        "team_tag": "piglin_team"
+      },
+      "badger:template": "badger:template_faction_piglin",
+        "badger:tags": {
+          "tags": [ "legend5" ]
+        }
+    }
+  }
+}

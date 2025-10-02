@@ -1,0 +1,88 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "badger:orbit_camera"
+    },
+    "components": {
+      "minecraft:camera": {
+        "name": "orbit",
+        "field_of_view": 65.0,
+        "near_clipping_plane": 0.025,
+        "far_clipping_plane": 2500.0,
+        "render_player_model": true,
+        "priority": 1
+      },
+      "minecraft:camera_blend_in_default": {
+        "blend_time": 1.0,
+        "ease": "in_out_cubic",
+        "camera_to_accepts_input": true,
+        "input_dampening_coefficient": 0.25
+      },
+      "badger:boom_camera": {
+        "boom_length": 15.8,
+        "control_react_spring": 15.0,
+        "control_stop_spring": 15.0,
+        "follow_spring": 7,
+        "max_pitch": 105.0,
+        "min_pitch": 30.0,
+        "target_vertical_offset": 3.5,
+        "starting_pitch": 80,
+        "starting_relative_yaw": 45
+      },
+      "badger:clamp_camera": {
+        "horizontal_clamp": 0.5,
+        "vertical_clamp": 0.5
+      },
+      "badger:camera_avoidance": {
+        "camera_disk_radius": 5.0,
+        "target_disk_radius": 1.5,
+        "min_distance_from_target": 1.0,
+        "distance_from_obstacle": 3.5,
+        "snap": 5,
+        "ease": 0.45,
+        "target_vertical_offset": 2.5
+      },
+      "badger:camera_locomotion": {
+        "ticks_to_average_velocity_over": 75,
+        "default_seconds_ahead": 0.0,
+        "pitch_modifiers": [
+          {
+            "angle": 0.0, // Camera angle flattened (rotated) to the XY plane is same direction as player movement (Think side view)
+            "yaw_modifiers": [
+              {
+                "angle": 0.0, // Camera angle flattened to the XZ plane is looking in the same direction as player is moving (i.e. camera is right behind the player moving forward)
+                "seconds_ahead_delta": 0.0
+              },
+              {
+                "angle": 180.0,
+                "seconds_ahead_delta": 0.35 //  Camera angle flattened to the XZ plane is looking in opposite direction to player movement (i.e. player is moving towards the camera)
+              }
+            ]
+          }
+        ],
+        "speed_modifiers": [
+          {
+            "speed": 0.0,
+            "seconds_ahead_multiplier": 0.0
+          },
+          {
+            "speed": 5.0,
+            "seconds_ahead_multiplier": 0.3
+          },
+          {
+            "speed": 14.0,
+            "seconds_ahead_multiplier": 0.7
+          },
+          {
+            "speed": 19.25,
+            "seconds_ahead_multiplier": 1.0
+          }
+        ]
+      },
+      "minecraft:look_target": {},
+      "minecraft:follow_target": {},
+      "badger:cam_overrides_look_orientation": {}
+    }
+  }
+}

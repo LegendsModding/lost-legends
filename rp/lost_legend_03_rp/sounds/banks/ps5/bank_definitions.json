@@ -1,0 +1,14 @@
+{
+  "format_version": "1.0.0",
+  "banks": {
+    "DLC Master Bank": {      
+      "file_name": "sounds/banks/vorbis/tu0_ll03_llama_master",
+      "uses_bank_separation_postfix": true,
+      "load_behaviour_non_blocking": false
+    },
+    "DLC Master Bank Strings": {
+    "file_name": "sounds/banks/vorbis/tu0_ll03_llama_master.strings.bank",      
+      "load_behaviour_non_blocking": false
+    }
+  }
+}

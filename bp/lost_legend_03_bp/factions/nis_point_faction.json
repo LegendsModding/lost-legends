@@ -1,0 +1,19 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:nis_point_faction"
+        },
+        "components": {
+            "badger:faction": {
+                "id": "faction.poi.nis.01",
+                "name": "poi.nis.name",
+                "description": "poi.nis.01.faction.description",
+                "known": true
+            },
+            "badger:campaign_team": {
+                "team_tag": "campaign_team"
+            }
+        }
+    }
+}

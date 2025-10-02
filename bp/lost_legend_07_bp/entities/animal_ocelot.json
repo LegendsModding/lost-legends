@@ -1,0 +1,147 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:animal_ocelot",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "role": "Animal"
+    },
+    "components": {
+      "badger:aabb": {
+        "width": 0.8,
+        "length": 0.8,
+        "height": 1.3
+      },
+      "badger:loot": {
+        "table": "common_animal"
+      },
+      "badger:movement": {
+        "move_speed": 3.0,
+        "air_control_factor": 0.0
+      },
+      "badger:physics": {
+        "gravity": -30,
+        "friction": 0.1
+      },
+      "badger:world_collision": {
+        "has_collision": true,
+        "auto_step": 3.6,
+        "interpolation_speed": 10,
+        "buoyancy": 80,
+        "gravity": -60
+      },
+      "badger:collision_weight": {
+        "weight": 2
+      },
+      "badger:wander": {
+        "wander_frequency": 0.1,
+        "wander_radius": 48
+      },
+      "badger:tags": {
+        "tags": [ 
+          "ocelot",
+          "luredirect",
+          "animal", 
+          "mob", 
+          "neutral",
+          "donotattack"
+        ]
+      },
+      "badger:health": {
+        "max_health": 99999999
+      },
+      "badger:targeting": {
+        "targeting_priorities": [
+          //Pat Pat
+          {
+            "name": "pat_pat",
+            "max_range": 15,
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly",
+            "actions": [
+              "pat_pat"
+            ]
+          }
+        ]
+      },
+      "badger:damage_receiver": {
+        "auto_generate_shape": "cylinder",
+        "damage_resistances": {
+          "hazard": 0.0
+        }
+      },
+      "badger:resist_status": {
+        "burning": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "slowed_thorns": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "water": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "wet": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        }
+      },
+      "badger:action_tickets": {
+        "action_tickets": {
+          "cc": 2,
+          "sc": 1,
+          "rc": 1
+        }
+      },
+      "badger:target_actions": {
+        "actions": [
+          {
+            "name": "evade",
+            "range": {
+              "min_range": 10,
+              "max_range": 15
+            },
+            "state_machine": {
+              "cooldown_time": 1.0,
+              "deactivates_on_cooldown": true
+            },
+            "apply_status_to_owner": {
+              "feared": {
+                "chance": 1.0,
+                "strength": 1.0
+              }
+            }
+          }
+        ]
+      },
+      "badger:knockback_resistance": {
+        "affected_scale": 1.2
+      },
+      "badger:mount": {
+        "include_tags": [ 
+          "rider"
+        ],
+        "alliance_rule_filter": "friendly"
+      },
+      "badger:conditionally_solid_blocks": {
+        "include_tags": [
+          "barrier_waterfall"
+        ],
+        "exclude_tags": []
+      },
+      "badger:template": "badger:template_animal"
+    }
+  }
+}

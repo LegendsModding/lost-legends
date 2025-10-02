@@ -1,0 +1,49 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "badger:rule_spawner_animal_ocelot",
+      "places_feature": "badger:feature_spawner_animal_ocelot"
+    },
+    "conditions": {
+      "enabled": true,
+      "placement_pass": 5,
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "wetlands"
+            },
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "forests"
+            }
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": "1",
+      //"early_out": "query.get_game_rule_value('roaming_animals') == false",
+      "scatter_chance": "10",
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          4,
+          12
+        ]
+      },
+      "y": "query.heightmap(variable.worldx, variable.worldz)",
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          4,
+          12
+        ]
+      }
+    }
+  }
+}

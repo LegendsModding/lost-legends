@@ -1,0 +1,28 @@
+{
+  "format_version": "1.8.0",
+  "mat_entity_struct_treasure_chest_var02_closed:base_entity": {
+    "stencilstate": {
+      "enabled": true,
+      "stencilref": 0,
+      "stencilmask": 255,
+      "frontface": {
+        "stencilfailop": "keep",
+        "stencildepthfailop": "keep",
+        "stencilpassop": "replace",
+        "stencilfunc": "always"
+      },
+      "backface": {
+        "stencilfailop": "keep",
+        "stencildepthfailop": "keep",
+        "stencilpassop": "replace",
+        "stencilfunc": "always"
+      }
+    },
+    "textures": {
+      "diffuseMap": "textures/entity/tex_entity_struct_treasure_chest_var02_d",
+      "emissiveMap": "textures/entity/tex_entity_struct_treasure_chest_var02_e",
+      "coeffMap": "textures/entity/tex_entity_struct_treasure_chest_var02_mr",
+      "normalMap": "textures/entity/tex_entity_struct_treasure_chest_var02_n"
+    }
+  }
+}

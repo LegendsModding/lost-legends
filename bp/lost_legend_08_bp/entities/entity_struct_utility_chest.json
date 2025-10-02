@@ -1,0 +1,55 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:entity_struct_utility_chest",
+            "is_summonable": true,
+            "runtime_identifier": "badger:badger_mob"
+        },
+        "mushroom_data": {
+            "function": "Entity_Struct"
+        },
+        "components": {
+            "badger:aabb": {
+                "height": 5.0,
+                "length": 4.0,
+                "width": 4.0
+            },
+            "badger:waypoint_marker_visibility": {
+                "waypoint_min_range": 20,
+                "waypoint_max_range": 20,
+                "compass_max_range": "close"
+            },
+            "badger:waypoint_marker": {
+                "path": "waypoint_chest_allay",
+                "label": "resources.unlock_journal_fate_bank.name",
+                "pvp_only": false,
+                "important": true,
+                "world_position_offset": [0, 3, 0]
+            },
+            "badger:tags": {
+              "tags": [
+                "block",
+                "utility_chest_interact",
+                "stats_chest"
+              ]
+            },
+            "badger:interactable": {
+                "interactions": [
+                    {
+                        "alliance_rule_filter": "any_team",
+                        "exclude_tags": [],
+                        "include_tags": ["player"],
+                        "input_layout_override": "overlay_gameplay_chest_interaction_hold",
+                        "name": "interaction_zone",
+                        "range": 4
+                    }
+                ]
+            },
+            "badger:campaign_team": {
+                "team_tag": "campaign_team"
+            },
+            "badger:exclude_from_spatial_partition": {}
+        }
+    }
+}

@@ -1,0 +1,129 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Dřevo	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_02.title=Průlom	###Tiny/Title string: 0-30 characters. Title, to release from prison
+lost_legend_02.marketplaceDescription=Zachraňte své přátele a porazte Nezlomného dřív, než bude příliš pozdě. Uspějte a budete odměněni skinem jezdeckého zvířete Útěk z vězení velký zobák.	### Moderate string: 40-60 characters. This is a description for the marketplace. Player must create an army and defeat the Unbreakable before they are able to imprison others from the Overworld
+lost_legend_02.objective=Sestavte svůj tým zničením portálů a zlikvidujte Nezlomné.	### Moderate string: 40-60 characters. This is the objective of the legend. The player must put together their army and defeat the Unbreakable.
+lost_legend_02.reward.title=Útěk z vězení velký zobák	###Tiny/Title string: 0-30 characters. The name of the reward (bird mount skin) for completing this Lost Legend.
+
+lost_legend_02.objectiveMessage=V této legendě musíte zachránit své nepřátele a porazit Nezlomné dříve, než vyprší čas. Vaše mapa vám řekne, která základna má kterého z vašich spojenců, a nikdy nezapomenete na časový limit.	###Long string: 60-250 characters. Appears when the player first starts this Lost Legend.
+lost_legend_02.timerStart.title=Odpočítávání začalo	### Short string: 20-40 characters. Title of a UI element that informs the player that a clock has started on screen. This clock informs them of how much time they have left.
+
+lost_legend_02.timerAnnounceMins.title=Aktualizace časomíry	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceMins=%1$d minut zbývá k poražení Nezlomného a získání odměny.	### Tiny String: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+
+lost_legend_02.timerAnnounceSecs.title=Aktualizace časomíry	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceSecs=%1$d sekund zbývá k poražení Nezlomného a získání odměny.	### Tiny String: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+lost_legend_02.bossBase.title=Nezlomný čeká	###Tiny/Title string: 0-30 characters. The unbreakable is a named Piglin Boss character
+lost_legend_02.bossBase=Zničte ho dřív, než bude pozdě.	### Short string: 20-40 characters. Message that appears when player is near the boss base. Reminds player to defeat the boss before time expires.
+
+lost_legend_02.timerAnnounceAttemptBoss.title=Zbývá 30 minut	### Tiny String: 0-20 characters. Title message showing 30 minutes left
+lost_legend_02.timerAnnounceAttemptBoss=Čas na porážku Nezlomného se krátí.	### Short string: 20-40 characters. Reminder that time is running out to beat the boss
+
+lost_legend_02.timerAnnounceEnd.title=Nezlomný unikl	###Tiny/Title string: 0-30 characters. The Unbreakable boss has escaped, player has lost
+lost_legend_02.timerAnnounceEnd=Vyčerpali jste čas vyhrazený k porážce Nezlomného, ale legendy se dají převyprávět. Zkuste to znovu!	### Long string: 60-250 characters. Informs the player that they did not earn the reward, but can continue playing because the boss is still alive.
+
+lost_legend_02.startAnnounce.title=Porazte Nezlomného	###Tiny/Title string: 0-30 characters. Defeat the boss named Unbreakable
+lost_legend_02.startAnnounce=|[space]|Piglini zajali vaše přátele a uvěznili je na různých základnách po celém světě.|[space]|Zachraňte je a shromážděte svůj tým, abyste Nezlomného zlikvidovali.|[space]|Máte 60 minut.	### Long string: 60-250 characters. Objectives for the player to rescue frieds from around the map and defeat the Unbreakable within 60 minutes.{Placeholder="|[space]|","|[space]|","|[space]|"}
+
+lost_legend_02.creeper.title=Portál zničen	###Tiny/Title string: 0-30 characters. Title: Portal Destroyed. Portals are a piglin structure key to piglin bases
+lost_legend_02.creeper=Odemkli jste schopnost vytvářet plíživce.	### Moderate string: 40-60 characters. Informs the player they can create creepers
+lost_legend_02.creeper.cage.title=Plíživci zachráněni, nyní...	### Short string: 20-40 characters. Title indicates that the player has unlocked creepers
+lost_legend_02.creeper.cage=Zničte portál a získáte schopnost sbírat uhlí a tvořit další plíživce.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock creepers and coal gathering.
+
+lost_legend_02.zombie.title=Portál zničen	###Tiny/Title string: 0-30 characters. Title string. Portal Destroyed
+lost_legend_02.zombie=Odemkli jste schopnost vytvářet zombie.	### Moderate string: 40-60 characters. Informs the player that they can create zombies
+lost_legend_02.zombie.cage.title=Zombie zachráněny, nyní...	### Short string: 20-40 characters. Title string.
+lost_legend_02.zombie.cage=Zničte portál a získáte možnost sbírat rudit a vytvářet další zombie.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock zombies and redstone gathering.
+
+lost_legend_02.skeleton.title=Portál zničen	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.skeleton=Odemkli jste schopnost vytvářet kostlivce.	### Moderate string: 40-60 characters. Informs the player that they can create skeletons
+lost_legend_02.skeleton.cage.title=Kostlivci zachráněni, nyní...	### Short string: 20-40 characters. Title string.
+lost_legend_02.skeleton.cage=Zničte portál a získáte možnost sbírat diamanty a vytvářet další kostlivce.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock skeletons and diamond gathering.
+
+lost_legend_02.mossy.title=Portál zničen	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.mossy=Odemkli jste schopnost vytvářet mechové golemy.	### Moderate string: 40-60 characters. Informs the player that they can create mossy golems
+lost_legend_02.mossy.cage.title=Mechoví golemové, nyní...	### Short string: 20-40 characters. Title string.
+lost_legend_02.mossy.cage=Zničte portál a získáte schopnost sbírat železo a vytvářet další mechové golemy.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock mossy golems and iron gathering.
+
+lost_legend_02.grindstone.title=Portál zničen	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.grindstone=Odemkli jste si schopnost vytvářet golemy z brusného kamene.	### Moderate string: 40-60 characters Informs the player that they can create grindstone golems
+lost_legend_02.grindstone.cage.title=Golemové z brusného kamene zachránění, nyní...	### Short string: 20-40 characters. Title string.
+lost_legend_02.grindstone.cage=Zničte portál a získáte možnost sbírat železo a vytvářet další golemy z brusného kamene.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock grindstone golems and iron gathering.
+
+lost_legend_02.foBrick.title=Portál zničen	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foBrick=Nyní máte možnost nalákat a řídit Prvního z cihel.	### Short string: 20-40 characters. Informs the player that they can now control the First of Brick
+lost_legend_02.foBrick.cage.title=První z cihel osvobozen, ale...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foBrick.cage=Váš velký nový přítel se k vám nemůže plně připojit, dokud nebude zničen blízký portál. Nezapomeňte se vrátit k Prvnímu, jakmile portál přestane existovat.	### Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foOak.title=Portál zničen	###Tiny/Title string: 0-30 characters.	Portal Destroyed. Title string.
+lost_legend_02.foOak=Nyní máte schopnost nalákat a řídit Prvního z dubu.	### Short string: 20-40 characters. Informs the player that they can now control the First of Oak
+lost_legend_02.foOak.cage.title=První z dubu osvobozen, ale...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foOak.cage=Váš velký nový přítel se k vám nemůže plně připojit, dokud nebude zničen blízký portál. Nezapomeňte se vrátit k Prvnímu, jakmile portál přestane existovat.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foDiorite.title=Portál zničen	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foDiorite=Nyní máte schopnost nalákat a řídit Prvního z dioritu.	### Short string: 20-40 characters. Informs the player that they can now control the First of Diorite
+lost_legend_02.foDiorite.cage.title=První z dioritu osvobozen, ale...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foDiorite.cage=Váš velký nový přítel se k vám nemůže plně připojit, dokud nebude zničen blízký portál. Nezapomeňte se vrátit k Prvnímu, jakmile portál přestane existovat.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foStone.title=Portál zničen	###Tiny/Title string: 20-40 characters. Portal Destroyed. Title string.
+lost_legend_02.foStone=Nyní máte schopnost nalákat a řídit Prvního z kamene.	### Short string: 20-40 characters. Informs the player that they can now control the First of Stone
+lost_legend_02.foStone.cage.title=První z kamene osvobozen, ale...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foStone.cage=Váš velký nový přítel se k vám nemůže plně připojit, dokud nebude zničen blízký portál. Nezapomeňte se vrátit k Prvnímu, jakmile portál přestane existovat.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.creeperBase=Malá základna|[divider]||[newline]||*[style.centered]||+[key.item.creeperSpawner]||*[style]||[divider]||[newline]|Na této základně jsou uvězněni plíživci. Osvoboďte je a zničte portál, abyste mohli vygenerovat více přátel.	### Moderate string: 40-60 characters. Informs the player that the creeper is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.creeperSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.zombieBase=Malá základna|[divider]||[newline]||*[style.centered]||+[key.item.zombieSpawner]||*[style]||[divider]||[newline]|Na této základně jsou uvězněny zombie. Osvoboďte je a zničte portál, abyste mohli vytvořit více přátel.	### Moderate string: 40-60 characters. Informs the player that the zombie is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][]|","|*[style.centered]|","|+[key.item.zombieSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.skeletonBase=Malá základna|[divider]||[newline]||*[style.centered]||+[key.item.skeletonSpawner]||*[style]||[divider]||[newline]|Na této základně jsou uvězněni kostlivci. Osvoboďte je a zničte portál, abyste mohli vygenerovat více přátel.	### Moderate string: 40-60 characters. Informs the player that the skeleton is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.skeletonSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.mossyBase=Střední základna|[divider]||[newline]||*[style.centered]||+[key.item.supportGolemSpawner]||*[style]||[divider]||[newline]|Na této základně jsou uvězněni mechoví golemové. Osvoboďte je a zničte portál, abyste mohli vygenerovat více přátel.	### Moderate string: 40-60 characters. Informs the player that the mossy golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.supportGolemSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.grindstoneBase=Střední základna|[divider]||[newline]||*[style.centered]||+[key.item.cavalryGolemSpawner]||*[style]||[divider]||[newline]|Na této základně jsou uvězněni golemové z brusného kamene. Osvoboďte je a zničte portál, abyste mohli vygenerovat více přátel.	### Moderate string: 40-60 characters. Informs the player that the grindstone golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.cavalryGolemSpawner]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foBrickBase.title=Nejdříve uvěznění	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foBrickBase.message=První z cihel je držen v kleci na této základně. Osvoboďte ho a zničte portál a on se k vám připojí v boji.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foBrickBase=Velká základna|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstBrick]||*[style]||[divider]||[newline]|Na této základně je uvězněn První z cihel. Osvoboďte ho a zničte portál a on se k vám připojí v boji.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstBrick]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foOakBase.title=Nejdříve uvěznění	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foOakBase.message=První z dubu je držen v kleci na této základně. Osvoboďte ho a zničte portál a on se k vám připojí v boji.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foOakBase=Velká základna|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstOak]||*[style]||[divider]||[newline]|Na této základně je uvězněn První z dubu. Osvoboďte ho a zničte portál a on se k vám připojí v boji.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstOak]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foDioriteBase.title=Nejdříve uvěznění	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foDioriteBase.message=První z dioritu je držen v kleci na této základně. Osvoboďte ho a zničte portál a on se k vám připojí v boji.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foDioriteBase=Velká základna|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstDiorite]||*[style]||[divider]||[newline]|Na této základně je uvězněn První z dioritu. Osvoboďte ho a zničte portál a on se k vám připojí v boji.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstDiorite]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foStoneBase.title=Nejdříve uvěznění	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foStoneBase.message=První z kamene je držen v kleci na této základně. Osvoboďte ho a zničte portál a on se k vám připojí v boji.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foStoneBase=Střední základna|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstStone]||*[style]||[divider]||[newline]|Na této základně je uvězněn První z kamene. Osvoboďte ho a zničte portál a on se k vám připojí v boji.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstStone]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.victory.title=Vítězství	###Tiny/Title string: 0-30 characters. Player wins
+lost_legend_02.victory=Nezlomný byl poražen. Gratulujeme k zasloužené odměně.	###Short string: 20-40 characters. Success message for beating Unbreakable, a piglin boss, congratulations for earning the reward
+
+lost_legend_02.village.chest.collect.title=Odměny z truhly	###Tiny/Title String: 0-30 characters Title of the message showing the resources after opening the chest. 
+lost_legend_02.village.chest.collect=|[newline]|Obdrželi jste |*[style.bold]|%1$d lapis|+[key.item.lapis]||*[style]| .	###Tiny/Title String: 0-30 characters. Message showing the resources earned from opening a chest{Placeholder="|[newline]|","|*[style.bold]|","|+[key.item.lapis]|","|*[style]|"}
+
+
+tips.lost_legend_02.description=Porazte Nezlomného za 60 minut nebo méně a získejte svou odměnu.	##Description as seen from the loading screen. Long string: 60-250 characters

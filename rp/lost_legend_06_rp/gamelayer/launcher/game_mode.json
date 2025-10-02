@@ -1,0 +1,23 @@
+{
+  "game_modes": [
+    {
+      "name": "lost_legend_06",
+      "parent": "lost_legend",
+      "level_name": "lost_legend_06.levelname",
+      "behavior_pack": "ad3b5725-0e92-46bb-84ba-f5dd3eee9bb5",
+      "resource_pack": "d057d5c0-aa97-46b4-bdcd-bdac09d2af1a",
+      "loading_tip_set": "lost_legend_06",
+      "marketplace_reward": "f514caa5-cea1-4f4f-a168-0f3aeb531cda",
+      "marketplace_reward_dev": "4224eb35-c3c9-4545-8dd4-6f657fba9980",
+      "telemetry_name": "Legends_legend_006",
+      "end_of_match_enter_sound": "BAE_ll6_endOfMatch_enter",
+      "end_of_match_exit_sound": "BAE_ll6_endOfMatch_exit",
+      "requires_intro_nis": true
+    }
+  ],
+  "lost_legend_hub_host_list": [
+    {
+      "name": "lost_legend_06"
+    }
+  ]
+}

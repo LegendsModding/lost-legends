@@ -1,0 +1,1 @@
+// In LL07, do not override loot tables for outposts

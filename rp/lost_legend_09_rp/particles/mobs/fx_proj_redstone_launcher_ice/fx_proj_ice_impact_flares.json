@@ -1,0 +1,92 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "badger:fx_proj_ice_impact_flares",
+      "basic_render_parameters": {
+        "materials_list": ["mat_badger_fx_blend_e_flares"]
+      },
+      "optimizations": {
+        "do_not_spawn_distance": 150.01
+      }
+    },
+    "components": {
+      "minecraft:emitter_rate_instant": {
+        "num_particles": "Math.random(25, 35)"
+      },
+      "minecraft:emitter_lifetime_once": {
+        "active_time": 3
+      },
+      "badger:emitter_shape_cylinder": {
+        "offset": [
+          0,
+          1,
+          0
+        ],
+        "arc_offset": 0,
+        "arc": 360.0,
+        "radius": 4.0,
+        "length": 10.0,
+        "vertical_angle": 50.0,
+        "thickness_ratio": 0.0,
+        "emission_mode": "base",
+        "direction_mode": "aligned"
+      },
+      "minecraft:particle_initial_speed": 0,
+      "minecraft:particle_initial_spin": {
+        "rotation": 90,
+        "rotation_rate": 0
+      },
+      "minecraft:particle_lifetime_expression": {
+        "max_lifetime": 0.1
+      },
+      "badger:particle_appearance_billboard": {
+        "size": [
+          5.0,
+          3.0
+        ],
+        "initial_scale": [
+          0.5,
+          1.25
+        ],
+        "animated_scale": "1 + (query.particle_normalized_age* 0.5)",
+        "facing_camera_mode": "direction_y",
+        "flipbook": {
+          "layout": {
+            "columns_count": 2,
+            "rows_count": 4,
+            "frame_iteration": "page",
+            "frame_start": 0
+          },
+          "time_integration": {
+            "mode": "cycle",
+            "cycles_count": 1
+          }
+        }
+      },
+      "minecraft:particle_appearance_tinting": {
+        "gradient": {
+          "0.0": [
+            0.741,
+            0.875,
+            1.000,
+            1
+          ],
+          "0.5": [
+            0.420,
+            0.710,
+            0.980,
+            1
+          ],
+          "1.0": [
+            0.020,
+            0.506,
+            0.961,
+            1
+          ]
+        },
+        "interpolant": "query.particle_normalized_age"
+      }
+    }
+  }
+}

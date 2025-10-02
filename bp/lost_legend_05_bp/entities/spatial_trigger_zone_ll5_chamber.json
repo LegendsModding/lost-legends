@@ -1,0 +1,30 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:spatial_trigger_zone_ll5_chamber",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:aabb": {
+        "width": 100.0,
+        "height": 50.0
+      },
+      "badger:trigger_criteria": {
+        "filters": [
+          {
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "enemy"
+          }
+        ]
+      },
+      "badger:tags": {
+        "tags": ["ll5_audio_tv"]
+      }
+    }
+  }
+}

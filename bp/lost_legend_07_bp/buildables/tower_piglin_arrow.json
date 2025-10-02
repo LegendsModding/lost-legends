@@ -1,0 +1,80 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:tower_piglin_arrow",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Military",
+      "type": "LL7"
+    },
+    "components": {
+      "badger:netherrack_spreading": {
+        "denether_spreader_distance": 5
+      },
+      "badger:buildable_requirement": {},
+      "badger:telemetry_category": {
+        "category_name": "Piglin Structure"
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "tower_piglin_arrow_defend",
+        "build_time": 10,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end",
+        "faction_variations": {
+          "faction.pig.defend": "tower_piglin_arrow_defend",
+          "faction.pig.attack": "tower_piglin_arrow_attack",
+          "faction.pig.obstacle": "tower_piglin_arrow_obstacle",
+          "faction.pig.wof": "tower_piglin_arrow_attack",
+          "faction.pig.dbb": "tower_piglin_arrow_attack"
+        }
+      },
+      "badger:health": {
+        "max_health": 175
+      },
+      "badger:buildable_destruction": {
+        "particle_effect": "badger:fx_destruction_neather_tower"
+      },
+      "badger:ranged_target": {
+        "target_positions": [
+          [
+            0, 
+            3, 
+            0
+          ],
+          [
+            0, 
+            14, 
+            0
+          ]
+        ]
+      },
+      "badger:generate_ruins": {
+        "max": 0,
+        "min": 0
+      },
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "buffable-crows_nest",
+          "pigTower",
+          "piglinStructure",
+          "pigTowerOuter",
+          "piglin",
+          "pigArrowTower"
+        ]
+      },
+      "badger:loot": {
+        "table": "uncommon_piglin_loot"
+      },
+      "badger:template": [
+        "badger:template_tower_with_foundation",
+        "badger:template_structure_piglin"
+      ]
+    }
+  }
+}

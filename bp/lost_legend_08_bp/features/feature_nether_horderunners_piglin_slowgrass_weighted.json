@@ -1,0 +1,13 @@
+{
+  "format_version": "1.13.0",
+  "code:place_weighted_random": {
+    "description": {
+    "identifier": "badger:feature_nether_horderunners_piglin_slowgrass_weighted"
+    },
+    "features": [
+      ["badger:feature_block_hazard_bramble", 1.0],
+      ["badger:feature_block_hazard_bramble_var01", 1.0],
+      ["badger:feature_block_hazard_bramble_var02", 1.0]
+    ]
+  }
+}

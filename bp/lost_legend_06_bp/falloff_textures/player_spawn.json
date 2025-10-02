@@ -1,0 +1,28 @@
+{
+  "id": "player_spawn",
+  "textures": [
+    {
+      "texture": "villages/utopian_village_biome",
+      "channels": {
+        "r": "blend",
+        "g": "terrain_height",
+        "b": "biome"
+      }
+    }
+  ],
+  "additional_data": {
+    "lock_rotation": false,
+    "village_texture_stamp": true
+  },
+  "biome_map": [
+    {
+      "biome": "jungle",
+      "value": 131
+    },
+    {
+      "biome": "jungle",
+      "value": 100,
+      "borderBiome": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+	"format_version": "1.8.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "badger:status_effect_player_jump",
+			"runtime_identifier": "badger:status_effect"
+		},
+		"components": {
+			"badger:modifier_resistance": {
+				"resistances": {
+				  "fall_damage": 0
+				}
+			},
+			"badger:modifier_jump_height": {
+				"post_multiply": 7.0
+			}
+		}
+	}
+}

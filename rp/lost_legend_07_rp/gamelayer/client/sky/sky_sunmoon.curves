@@ -1,0 +1,166 @@
+{
+	"badger:settings" : {
+		"renderer" : {
+			"sunmoon_ambient_color" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.5519999861717224, 0.2417759746313095, 0.0, 1.0 ]
+					}
+				]
+			},
+			"sunmoon_ambient_sparkle" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 9.468999862670898, 5.0, 1.0, 1.0 ]
+					}
+				]
+			},
+			"sunmoon_atmosphere_params" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.593, 0.0, 0.0, 0.0 ]
+					}
+				]
+			},
+			"sunmoon_cloud_color" : {
+				"value" : [
+					{
+						"time" : 0.2,
+						"value" : [ 0.297, 0.297, 0.297, 0.5 ]
+					}
+				]
+			},
+			"sunmoon_cloud_shadows" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.9, 0.9, 0.9, 0.9 ]
+					}
+				]
+			},
+			"sunmoon_direct_color" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.77, 0.7170239686965942, 0.1679999679327011, 0.5 ]
+					}
+				]
+			},
+			"sunmoon_emissive_scale" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 2.0, 4.0, 4.0, 1.0 ]
+					}
+				]
+			},
+			"sunmoon_fog_color" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.7519999742507935, 0.6610000133514404, 0.196, 0.0 ]
+					}
+				]
+			},
+			"sunmoon_fog_params" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 50.92, 408.0, 0.0, 0.0 ]
+					}
+				]
+			},
+			"sunmoon_horizon_params" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.0, 0.27, 0.107, 0.24 ]
+					}
+				]
+			},
+			"sunmoon_moon_color" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.479, 0.4751920104026794, 0.241, 50.0 ]
+					}
+				]
+			},
+			"sunmoon_particle_emissive_scale" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 4.0, 4.0, 4.0, 1.0 ]
+					}
+				]
+			},
+			"sunmoon_particle_light" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 1.0, 1.0, 1.0, 1.0 ]
+					}
+				]
+			},
+			"sunmoon_post_params" : {
+				"value" : [
+					{
+						"time" : 0.0,
+						"value" : [ 0.0, 0.0, 1.0, 1.0 ]
+					}
+				]
+			},
+			"sunmoon_sky_color" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.024, 0.01963200047612190, 0.01963200047612190, 1.0 ]
+					}
+				]
+			},
+			"sunmoon_sky_horizon_color" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.8909999728202820, 0.759, 0.232, 1.0 ]
+					}
+				]
+			},
+			"sunmoon_sparkle_params" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 3.832999944686890, 2.0, 0.11, 0.01 ]
+					}
+				]
+			},
+			"sunmoon_stars_color" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.0, 0.0, 0.0, 0.0 ]
+					}
+				]
+			},
+			"sunmoon_stars_position" : {
+				"value" : [
+					{
+						"time" : 0.0,
+						"value" : [ 0.0, 0.7509999871253967, 0.0, 0.0 ]
+					}
+				]
+			},
+			"sunmoon_sun_color" : {
+				"value" : [
+					{
+						"time" : 0.3,
+						"value" : [ 0.4480000138282776, 0.365, 0.095, 50.0 ]
+					}
+				]
+			}
+		}
+	}
+}

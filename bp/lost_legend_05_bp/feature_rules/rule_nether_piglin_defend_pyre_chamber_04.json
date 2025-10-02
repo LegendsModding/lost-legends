@@ -1,0 +1,45 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "badger:rule_nether_piglin_defend_pyre_chamber_04",
+      "places_feature": "badger:feature_nether_piglin_defend_pyre"
+    },
+    "conditions": {
+      "enabled": true,
+      "placement_pass": 3,
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "nether_piglin_chamber_04"
+            }
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": 3,
+      "scatter_chance":100,
+      "early_out": "q.water_distance(v.scatteredx, v.scatteredz) <= 2",
+      "coordinate_eval_order": "xzy",
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "y": "q.heightmap(v.worldx, v.worldz) - 1",
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      }
+    }
+  }
+}

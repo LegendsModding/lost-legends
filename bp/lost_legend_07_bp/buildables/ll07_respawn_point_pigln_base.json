@@ -1,0 +1,31 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:ll07_respawn_point_piglin_base",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:buildable_structure": {
+        "nbt_file": "nature/buff_poi_health_01"
+      },
+      "badger:omit_blocks_outline": {},
+      "badger:buildable_foundation": {
+        "style": "generic"
+      },
+      "badger:respawn_point": {
+        "alliance_rule": "enemy"
+      },
+      "badger:template": "badger:template_poi",
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "marmot",
+          "lost_legend",
+          "respawn_point"
+        ]
+      }
+    }
+  }
+}

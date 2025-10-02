@@ -1,0 +1,95 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Madera	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+
+lost_legend_09.title=Nieve contra hocicos	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+hbui.lobby.lost_legend_04.title=Nieve contra hocicos	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+
+lost_legend_09.marketplaceDescription=En esta leyenda, el regalo que todo piglin desearía recibir es un lanzador de redstone. Siembra la destrucción sin sentido para obtener el aspecto de héroe Guardián de la nieve.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+
+lost_legend_09.objective=Destruye la base del portal	###The greeting message when the legend is loaded. Details the objective from a narrative perspective. Long string: 60-250 characters
+lost_legend_09.description=Ábrete paso por la base piglin y destruye el portal para ganar.	###The description of the lost legend as seen from the marketplace.Long string: 60-250 characters
+lost_legend_09.reward.title=Aspecto de héroe Guardián de nieve	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend.
+
+
+lost_legend_09.introMessage.title=¡Dispara!	###Tiny/Title String: 0-30 characters. Title for the Intro message.
+lost_legend_09.introMessage=|[space]|Solo tienes un lanzador de redstone. ¡Aprovéchalo! |[space]||+[key.item.piglinPortal]| Destruye el portal para ganar |[space]||+[key.item.village]| Protege la fuente |[space]||+[key.item.error]| Sin congregar criaturas  |[space]||+[key.item.shieldTower]|Destruye las torres acorazadas para conseguir mejoras 	### Details the objectives from a narrative and gameplay perspective. Long string: 60-250 characters
+
+lost_legend_09.rsl_destroyed.title=Lanzador de redstone destruido	###Tiny/Title String: 0-30 characters. Title of the notification  for losing the redstone launcher
+lost_legend_09.rsl_destroyed=Recoge más redstone en la aldea y fabrica otro.	###Moderate string: 40-60 characters. Notification  for losing the redstone launcher
+
+lost_legend_09.rsl_destroyed_village_chest_pending.title=Redstone disponible	###Tiny/Title String: 0-30 characters. Title of the notification for missing the village chest for more than 5 minutes
+lost_legend_09.rsl_destroyed_village_chest_pending=|[space]||+[key.item.redstoneLauncher]|Al perder el lanzador de redstone, te quedarás sin el mineral. Consigue más en el cofre de la aldea.	###Long string: 60-250 characters. Body of the notification for missing the village chest for more than 5 minutes
+
+lost_legend_09.redstone_replenished.title=Redstone reabastecido	###Tiny/Title String: 0-30 characters. Title of the message informing players they can build redstone launchers again.
+lost_legend_09.redstone_replenished=Puedes volver a construir un lanzador de redstone.	###Tiny/Title String: 0-30 characters. Informs players they can build redstone launchers again. 
+
+lost_legend_09.buff_batch_size_2.title=Torre acorazada destruida	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_2=Ahora los generadores desplegarán a las criaturas de dos en dos.	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_rsl_range.title=Torre acorazada destruida	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_rsl_range=El lanzador de redstone tiene un 40 % más de alcance	###Tiny/Title String: 0-30 characters. Title of the global buff.
+
+lost_legend_09.buff_spawn_rate.title=Torre acorazada destruida	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_spawn_rate=Los refuerzos se generan un 30 % más rápido	###Tiny/Title String: 0-30 characters. Description of the global buff.
+
+lost_legend_09.buff_batch_size_3.title=Torre acorazada destruida	###Tiny/Title String: 0-30 characters. Title of the global buff.
+lost_legend_09.buff_batch_size_3=Ahora los generadores desplegarán a las criaturas de tres en tres.	###Moderate string: 40-60 characters. Description of the global buff.
+
+lost_legend_09.spawners_under_attack.title=Aldea bajo ataque	###Tiny/Title String: 0-30 characters. Title of the warning for when the spawners are being attacked
+lost_legend_09.spawners_under_attack=|[space]|Protege los generadores y la fuente de la aldea a toda costa.	###Moderate string: 40-60 characters. Description of the warning for thwen the spawners are being attacked
+
+lost_legend_09.lava_coil_destroyed_1.title=Nuevos pozos piglin	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_1=|[space]||+[key.item.warningIcon]| Los piglins están construyendo cinco pozos piglin para contraatacar.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_2.title=Actualizando la base…	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_2=|[space]||+[key.item.warningIcon]|Los constructores piglin están esforzándose en mejorar la base para pararte los pies.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_3.title=¡Se detectó a la Bestia!	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_3=|[space]||+[key.item.warningIcon]|La Bestia está aquí. No dejes que se acerque a la fuente de la aldea.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.lava_coil_destroyed_4.title=Última batalla	###Tiny/Title String: 0-30 characters. Title of the message for when players destroy a lava coil. 
+lost_legend_09.lava_coil_destroyed_4=|[space]||+[key.item.warningIcon]|¡Los piglins se abalanzan desde el portal! |[space]|Tus generadores mejoraron para tener la capacidad máxima.	###Message for when players destroy a lava coil.  Long string: 60-250 characters
+
+lost_legend_09.invulnerable_portal_nudge.title=Portal invulnerable	### Warning popup title. Tiny/Title String: 0-30 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+lost_legend_09.invulnerable_portal_nudge=|[space]||+[key.item.lavaCoil]|Tienes que destruir las bobinas de lava antes que el portal.	### Suggestion popup message body. Long string: 60-250 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+
+lost_legend_09.RSL_nudge.title=Construye un lanzador de redstone	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+lost_legend_09.RSL_nudge=|[space]||+[key.item.redstoneLauncher]|Usa un lanzador de redstone para atacar a los piglins.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player if they haven't figured out how to place the Redstone launcher.
+
+lost_legend_09.ll9_power_up_nudge.title=Mejoras	### Tutorial Nudge Title. Tiny/Title String: 0-30 characters. A nudge to the player to destroy shield towers to get powerups.
+lost_legend_09.ll9_power_up_nudge=Destruye torres acorazadas para mejorar los generadores de la aldea y el lanzador de redstone.	### Tutorial Nudge body. Long string: 60-250 characters. A nudge to the player to destroy shield towers to get powerups.
+
+lost_legend_09.victory.title=Victoria	###Tiny/Title String: 0-30 characters. Title of the victory message. 
+lost_legend_09.victory=Se te da muy bien apuntar con el redstone. Enhorabuena, te ganaste la recompensa.	###Victory message.  Long string: 60-250 characters
+
+lost_legend_09.failure.title=La fuente cayó…	###Tiny/Title String: 0-30 characters. Title of the failure message.
+lost_legend_09.failure=Tu lanzador de redstone no pudo con la voracidad de los piglins, pero las leyendas se pueden volver a contar. ¡Inténtalo de nuevo!	###Moderate string: 40-60 characters. Failure message. The failure condition is all villages have been destroyed.
+
+
+tips.lost_legend_09.description=En esta leyenda, lo más importante es el lanzador de redstone. No puedes construir generadores ni congregar criaturas para que te ayuden.	### Description as seen from the loading screen. Long string: 60-250 characters

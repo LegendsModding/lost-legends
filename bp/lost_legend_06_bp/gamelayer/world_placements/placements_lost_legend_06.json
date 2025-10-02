@@ -1,0 +1,474 @@
+{
+  "settings": {
+    "seconds_per_played_faction_card": 0.25
+  },
+  "factions": [
+    // WORLD CENTER
+    {
+      "unique_card_id": "badger_wellOfFate_wellOfFate_legend0",
+      "map_data": "badger:xp_well_of_fate_culture",
+      "village_data": "badger:ll06_xp_well_of_fate",
+      "placement_name": "wellOfFate",
+      "placement_type": "special",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "wellOfFate"
+      ],
+      "biome": {
+        "biome": "jungle",
+        "total_pixels": 15,
+        "starting_pixels": 15
+      },      
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "player_spawn",
+          "manual_height": true,
+          "manual_height_range": [
+            20,
+            26
+          ]
+        }
+      ],
+      "add_to_poi_graph": true,
+      "jitter": 0,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              0,
+              8
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "badger_center_campaign_center_legend0",
+      "placement_name": "center",
+      "placement_type": "special",
+      "spawn_entity": "badger:world_center_locator",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "center"
+      ],
+      "placement_rules": [
+        {
+          "game_start": {}
+        }
+      ]
+    },
+    // JUNGLE BIOME
+    {
+      "unique_card_id": "legend_06_jungle",
+      "placement_name": "jungle_01",
+      "placement_type": "biome",
+      "initial_villages": {
+        "small": {
+          "count": 1
+        }
+      },
+      "tags": [
+        "lg0",
+        "jungle_01"
+      ],
+      "biome": {
+        "biome": "jungle",
+        "total_pixels": 45,
+        "starting_pixels": 45,
+        "spread_priority": 1
+      },
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              10,
+              35
+            ],
+            "distance_to_zero_score": 20,
+            "tag_parent": "center",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    ///////////////////////////
+    //// PIGLIN BASES /////////
+    ///////////////////////////
+    {
+      "unique_card_id": "legend_6_piglin_start_base",
+      "map_data": "badger:piglin_obstacle_faction",
+      "village_data": "badger:piglin_obstacle_medium",
+      "placement_name": "piglin_start_base",
+      "placement_type": "base",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 1,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "jungle",
+        "total_pixels": 20,
+        "starting_pixels": 9,
+        "spread_priority": 9
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_biome_obstacle_medium",
+          "manual_height": true,
+          "manual_height_range": [
+            4,
+            8
+          ]
+        }
+      ],
+      "tags": [
+        "lg3",
+        "piglin_start_base"
+      ],
+      "priority": 1,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              50,
+              80
+            ],
+            "distance_to_zero_score": 10,
+            "jitter_angle": 0.0,
+            "tag_parent": "center",
+            "weight": 100
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              30,
+              80
+            ],
+            "distance_to_zero_score": 10,
+            "jitter_angle": 0.0,
+            "tag_parent": "special",
+            "weight": 100
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              16,
+              56
+            ],
+            "distance_to_zero_score": 10,
+            // "jitter_angle": 0.0,
+            "tag_parent": "biome",
+            "mandatory_threshold": 0.1,
+            "weight": 20
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "legend_6_piglin_second_base",
+      "map_data": "badger:piglin_obstacle_faction",
+      "village_data": "badger:piglin_obstacle_medium",
+      "placement_name": "piglin_start_base",
+      "placement_type": "base",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 1,
+          "invasion": 0
+        },
+        "large": {
+          "count": 0,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "jungle",
+        "total_pixels": 20,
+        "starting_pixels": 9,
+        "spread_priority": 9
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_biome_obstacle_medium",
+          "manual_height": true,
+          "manual_height_range": [
+            4,
+            8
+          ]
+        }
+      ],
+      "tags": [
+        "lg3",
+        "piglin_second_base"
+      ],
+      "priority": 1,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              60,
+              80
+            ],
+            "distance_to_zero_score": 10,
+            "jitter_angle": 0.0,
+            "tag_parent": "base",
+            "mandatory_threshold": 0.1,
+            "weight": 20
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              30,
+              80
+            ],
+            "distance_to_zero_score": 10,
+            "jitter_angle": 0.0,
+            "tag_parent": "special",
+            "weight": 100
+          }
+        },
+         {
+          "distance": {
+            "chunk_distance_from_parent": [
+              60,
+              80
+            ],
+            "distance_to_zero_score": 10,
+            "jitter_angle": 0.0,
+            "tag_parent": "center",
+            "weight": 60
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              1,
+              16
+            ],
+            "distance_to_zero_score": 10,
+            // "jitter_angle": 0.0,
+            "tag_parent": "biome",
+            "weight": 20
+          }
+        }
+      ]
+    },
+    {
+      "unique_card_id": "legend_6_piglin_third_base",
+      "map_data": "badger:piglin_obstacle_faction",
+      "village_data": "badger:piglin_obstacle_large",
+      "placement_name": "piglin_start_base",
+      "placement_type": "base",
+      "add_to_poi_graph": true,
+      "initial_villages": {
+        "small": {
+          "count": 0,
+          "invasion": 0
+        },
+        "medium": {
+          "count": 0,
+          "invasion": 0
+        },
+        "large": {
+          "count": 1,
+          "invasion": 0
+        }
+      },
+      "biome": {
+        "biome": "jungle",
+        "total_pixels": 40,
+        "starting_pixels": 9,
+        "spread_priority": 9
+      },
+      "textures": [
+        {
+          "enabled": true,
+          "texture_key": "primary_texture",
+          "texture_name": "piglin_biome_obstacle_large",
+          "manual_height": true,
+          "manual_height_range": [
+            4,
+            8
+          ]
+        }
+      ],
+      "tags": [
+        "lg3",
+        "piglin_third_base"
+      ],
+      "priority": 1,
+      "placement_rules": [
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              70,
+              200
+            ],
+            "distance_to_zero_score": 10,
+            "jitter_angle": 0.0,
+            "tag_parent": "center",
+            "weight": 100
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              40,
+              130
+            ],
+            "distance_to_zero_score": 10,
+            "jitter_angle": 0.0,
+            "tag_parent": "base",
+            "mandatory_threshold": 0.1,
+            "weight": 20
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              30,
+              80
+            ],
+            "distance_to_zero_score": 10,
+            "jitter_angle": 0.0,
+            "tag_parent": "special",
+            "weight": 100
+          }
+        },
+        {
+          "distance": {
+            "chunk_distance_from_parent": [
+              8,
+              32
+            ],
+            "distance_to_zero_score": 10,
+            // "jitter_angle": 0.0,
+            "tag_parent": "biome",
+            "mandatory_threshold": 0.1,
+            "weight": 20
+          }
+        }
+      ]
+    }
+    // {
+    //   "unique_card_id": "legend_6_piglin_second_base",
+    //   "map_data": "badger:piglin_obstacle_faction",
+    //   "village_data": "badger:piglin_obstacle",
+    //   "placement_name": "piglin_second_base",
+    //   "placement_type": "base",
+    //   "add_to_poi_graph": true,
+    //   "initial_villages": {
+    //     "small": {
+    //       "count": 0,
+    //       "invasion": 0
+    //     },
+    //     "medium": {
+    //       "count": 1,
+    //       "invasion": 0
+    //     },
+    //     "large": {
+    //       "count": 0,
+    //       "invasion": 0
+    //     }
+    //   },
+    //   "biome": {
+    //     "biome": "jungle",
+    //     "total_pixels": 24,
+    //     "starting_pixels": 24
+    //   },
+    //   "textures": [
+    //     {
+    //       "enabled": true,
+    //       "texture_key": "primary_texture",
+    //       "texture_name": "piglin_biome_obstacle_medium",
+    //       "manual_height": true,
+    //       "manual_height_range": [
+    //         4,
+    //         8
+    //       ]
+    //     }
+    //   ],
+    //   "tags": [
+    //     "lg3",
+    //     "piglin_second_base"
+    //   ],
+    //   "priority": 1,
+    //   "placement_rules": [
+    //     {
+    //       "distance": {
+    //         "chunk_distance_from_parent": [
+    //           30,
+    //           999
+    //         ],
+    //         "distance_to_zero_score": 10,
+    //         "jitter_angle": 0.0,
+    //         "tag_parent": "center",
+    //         "weight": 20
+    //       }
+    //     },
+    //     {
+    //       "distance": {
+    //         "chunk_distance_from_parent": [
+    //           30,
+    //           45
+    //         ],
+    //         "distance_to_zero_score": 10,
+    //         // "jitter_angle": 0.0,
+    //         "tag_parent": "jungle_01",
+    //         "mandatory_threshold": 0.1,
+    //         "weight": 20
+    //       }
+    //     },
+    //     {
+    //       "distance": {
+    //         "chunk_distance_from_parent": [
+    //           30,
+    //           40
+    //         ],
+    //         "distance_to_zero_score": 10,
+    //         // "jitter_angle": 0.0,
+    //         "tag_parent": "base",
+    //         "mandatory_threshold": 0.1,
+    //         "weight": 20
+    //       }
+    //     }
+    //   ]
+    // }
+  ]
+}

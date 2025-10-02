@@ -1,0 +1,123 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:piglin_dbb_three_outposts",
+            "is_summonable": true
+        },
+        "components": {
+			"badger:waypoint_marker": {
+                "path": "waypoint_piglinbase_horde_outpost",
+                "priority": 0,
+                "label": "faction.piglin_dbb_faction.name"
+            },
+            "badger:waypoint_marker_visibility": {
+                "waypoint_min_range": 500,
+                "waypoint_max_range": 0,
+                "compass_max_range": "short"
+            },
+			"badger:village_district_path": {
+                "path_blocks": ["block_path_netherrack_dried_var01"],
+                "edge_blocks": ["block_path_netherrack_dried"],
+                "edge_decoration_blocks": ["air", "air", "block_deco_netherwart_dried_large", "air", "air", "block_deco_netherwart_dried_small", "air", "air", "air", "block_deco_nether_grass_tall_dried", "air", "air", "air", "block_deco_nether_grass_dried", "air", "air", "block_deco_nether_grass_dried_small", "air", "air"],
+                "path_width": 3.0,
+                "edge_width": 2.0,
+                "path_noise_scale_factor": 0.02,
+                "path_deco_noise_scale_factor": 1.0,
+                "path_noise_amplitude": 1.0,
+                "edge_noise_amplitude": 2.0,
+                "diagonal_path_degree_tolerance": 45,
+                "prevent_buildable_placement": false,
+                "can_plan_under_buildables": false,
+                "can_place_under_buildables": false,
+                "can_place_bridge_for_height_changes": false,
+                "can_reuse_existing_paths": false,
+                "height_change_needs_bridge": 1000.0
+            },
+            "badger:village_zone": {
+                "expansion_distance": 1000.0
+            },
+            "badger:village_building_path": {
+                "path_blocks": ["block_path_netherrack_dried_var01"],
+                "edge_blocks": ["block_path_netherrack_dried"],
+                "edge_decoration_blocks": ["air", "air", "block_deco_netherwart_dried_large", "air", "air", "block_deco_netherwart_dried_small", "air", "air", "air", "block_deco_nether_grass_tall_dried", "air", "air", "air", "block_deco_nether_grass_dried", "air", "air", "block_deco_nether_grass_dried_small", "air", "air"],
+                "path_width": 3.0,
+                "edge_width": 2.0,
+                "path_noise_scale_factor": 0.02,
+                "path_deco_noise_scale_factor": 1.0,
+                "path_noise_amplitude": 1.0,
+                "edge_noise_amplitude": 2.0,
+                "diagonal_path_degree_tolerance": 45,
+                "prevent_buildable_placement": false,
+                "can_plan_under_buildables": false,
+                "can_place_under_buildables": false,
+                "can_place_bridge_for_height_changes": false,
+                "can_reuse_existing_paths": false,
+                "height_change_needs_bridge": 1000.0
+            },
+			"badger:village_heart_destruction": {
+				"groups": {
+					"structures": { 
+						"delay": 0.1,
+						"interval": 0.1,
+						"amount": 1,
+						"disable_vfx": false
+					},
+					"walls": {
+						"delay": 0.1,
+						"interval": 0.1,
+						"amount": 5,
+						"disable_vfx": true
+					},
+					"cages": {
+						"delay": 1,
+						"interval": 0.2,
+						"amount": 1,
+						"disable_vfx": false
+					},
+					"units": {
+						"delay": 3.0,
+						"interval": 1.0,
+						"amount": 10,
+						"disable_vfx": false
+					}
+				}
+			},
+            "badger:destroy_on_village_destruction" : {
+                "group": "structures"
+            },
+            "badger:village_weathering": {
+                "is_overhanging_edge": true,
+                "position_noise_scale": 0.6,
+                "wave_depth_max": 5,
+                "wave_depth_min": 0.3,
+                "wave_period_scale": 0.8,
+                "wave_noise_scale": 0.2,
+                "gradient_passes": [
+                {
+                    "gradient_depths": [6.0, 4.0, 3.0, 0.8],
+                    "gradient_weight_heights": [0.2, 0.4, 0.7, 0.9],
+                    "gradient_2d_noise_scale": 2.8,
+                    "gradient_3d_noise_scale": 0.5,
+                    "gradient_affected_by_wave": true
+                },
+                {
+                    "gradient_depths": [3.0, 0.8],
+                    "gradient_weight_heights": [0.1, 0.3],
+                    "gradient_2d_noise_scale": 1.8,
+                    "gradient_3d_noise_scale": 0.2,
+                    "gradient_affected_by_wave": false
+                },
+                {
+                    "gradient_depths": [3.0, 2.0],
+                    "gradient_weight_heights": [0.1, 0.2],
+                    "gradient_2d_noise_scale": 1.8,
+                    "gradient_3d_noise_scale": 0.2,
+                    "gradient_affected_by_wave": false
+                }
+                ]
+            },
+            "badger:template": "badger:piglin_dbb"
+        }
+    }
+}

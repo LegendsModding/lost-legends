@@ -1,0 +1,22 @@
+{
+  "render_controllers": {
+    "controller.render.entity_struct_pigcratedef": {
+      "arrays": {
+        "materials": {
+          "Array.base": ["MetaMaterial.mat_entity_struct_pigcratedef_closed","MetaMaterial.mat_entity_struct_pigcratedef_open"]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials":  [
+        {
+          "mat_entity_struct_pigcratedef_closed": "Array.base[variable.change_material]"
+        },
+        {
+          "mat_entity_struct_pigcratedef_open": "MetaMaterial.mat_entity_struct_pigcratedef_open"
+        }
+      ],
+      "textures": ["Texture.default"]
+    }
+  },
+  "format_version": "1.8.0"
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "badger:gate_piglin_inner"
+    },
+    "components": {
+      "badger:template": "badger:gate_piglin",
+      "badger:invulnerability_heartbeat_view":{
+        "audio_bae_event": "BAE_piglin_structure_ll05_invulnerable_lp"
+    },
+      "badger:visual_only_invulnerability_decal":{
+        "states" : [
+          {
+            "max_aabb_subtractive_offset": [-2, -2, -2],
+            "min_aabb_additive_offset" : [-2, -2, -2]
+          }
+        ]
+      }
+    }
+  }
+}

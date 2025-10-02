@@ -1,0 +1,50 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:proj_lava_tower_spike",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "components": {
+      "badger:projectile": {
+        "horizontal_speed": 15.0,
+        "min_flight_time": 8.5
+      },
+      "badger:projectile_physics": {
+        "gravity": -3
+      },
+      "badger:health": {
+        "max_health": 1
+      },
+      "badger:aabb": {
+        "width": 2.0,
+        "length": 2.0,
+        "height": 2.0
+      },
+      "badger:damage_receiver": {
+        "auto_generate_shape": "cylinder",
+        "damage_resistances": {}
+      },
+      "badger:tags": {
+        "tags": [
+          "siege_projectile"
+        ]
+      },
+      "badger:presentation_event": {
+        "on_world_hit": {
+          "spawn_entity": [
+            "badger:piglin_lava_thrower_spike",
+            "badger:proj_lava_tower_spike_impact"
+          ]
+        },
+        "on_entity_hit": {
+          "spawn_entity": [
+            "badger:piglin_lava_thrower_spike",
+            "badger:proj_lava_tower_spike_impact"
+          ]
+        }
+      }
+    }
+  }
+}

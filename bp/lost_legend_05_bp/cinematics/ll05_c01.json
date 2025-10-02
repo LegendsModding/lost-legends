@@ -1,0 +1,2652 @@
+{
+   "audio_snapshot" : "snapshot:/cinematic/STATE_cinematic_nis_ll",
+   "cine_id" : "ll05_c01",
+   "clips" : [
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s03",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 144,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 40.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s03",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 619,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "locator_name" : "tesselation",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 1126,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s01",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 206,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 38.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s01",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 180,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 171,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "locator_name" : "tesselation",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 9,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s02",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 167,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 70.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s02",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 419,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s04",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 146,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 21.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s04",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 796,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "s05",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 151,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 41.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s05",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 975,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : false,
+         "blend_in" : 0,
+         "camera_id" : "s06",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 243,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 50.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "s06",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 5,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 1159,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "locator_name" : "tesselation",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 386,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "locator_name" : "tesselation",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 586,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "locator_name" : "tesselation",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 763,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "blend_from" : true,
+         "blend_in" : 0,
+         "camera_id" : "tesselation",
+         "clip_type" : "camera_clip",
+         "dd_camera" : true,
+         "dd_grid_rays" : true,
+         "dd_world_grid" : true,
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "ease" : "linear",
+         "enabled" : true,
+         "field_of_view" : 80.0,
+         "ignore_camera_shake" : false,
+         "locked_for_edit" : false,
+         "name" : "Tesselation Camera",
+         "near_plane" : 0.02500000037252903,
+         "priority" : 9,
+         "row_index" : 8,
+         "spawn_transform" : {
+            "locator_name" : "tesselation",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "start_time" : 942,
+         "wants_attach_to" : false,
+         "wants_fov_change" : false,
+         "wants_look_at" : false,
+         "wants_obstruction_detection" : false,
+         "wants_pan" : false
+      },
+      {
+         "camera_id" : "s06",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 243,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s06_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s06_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 1159,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s01",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 76,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 0.4650005102157593, 0.9950000047683716 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "0.1",
+         "pan_end_transform" : {
+            "locator_name" : "s01_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s01_0",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 180,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s02",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 190,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s02_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s02_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 10,
+         "start_time" : 419,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s03",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 144,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s03_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s03_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 619,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s04",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 146,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s04_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s04_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 796,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s05",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 151,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 1.0, 1.0 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s05_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s05_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 975,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s02",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 42,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 0.4650005102157593, 0.9950000047683716 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "2.2",
+         "pan_end_transform" : {
+            "locator_name" : "s01_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s01_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 296,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s01",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 29,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.0, 0.0 ],
+            "P2" : [ 0.4650005102157593, 0.9950000047683716 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.1",
+         "pan_end_transform" : {
+            "locator_name" : "s01_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s01_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 357,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s01",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 40,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.4550000131130219, 0.02999999932944775 ],
+            "P2" : [ 0.3300001621246338, 0.9799999594688416 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "pan_end_transform" : {
+            "locator_name" : "s01_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s01_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 256,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "camera_id" : "s01",
+         "clip_type" : "camera_pan",
+         "do_debug_draw" : false,
+         "duration" : 19,
+         "enabled" : true,
+         "interpolation_curve" : {
+            "P0" : [ 0.0, 0.0 ],
+            "P1" : [ 0.4550000131130219, 0.02999999932944775 ],
+            "P2" : [ 0.5149999856948853, 0.9549999833106995 ],
+            "P3" : [ 1.0, 1.0 ]
+         },
+         "locked_for_edit" : false,
+         "name" : "2.1",
+         "pan_end_transform" : {
+            "locator_name" : "s01_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "pan_start_transform" : {
+            "locator_name" : "s01_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "row_index" : 9,
+         "start_time" : 338,
+         "use_transform_orientation" : true,
+         "use_transform_position" : true
+      },
+      {
+         "clip_type" : "screen_text",
+         "do_debug_draw" : false,
+         "duration" : 1482,
+         "enabled" : false,
+         "locked_for_edit" : false,
+         "name" : "[REF]Candidates:: 0:Portal, 1:Player",
+         "row_index" : 0,
+         "start_time" : 0,
+         "text" : ""
+      },
+      {
+         "audio_event_on_skip" : "BAE_cine_ll05_c01_stop",
+         "audio_event_on_start" : "BAE_cine_ll05_c01",
+         "audio_event_on_stop" : "BAE_cine_ll05_c01_end",
+         "clip_type" : "audio_clip",
+         "do_debug_draw" : false,
+         "duration" : 1468,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "Audio Track - Should never run to the end of the sequence",
+         "row_index" : 2,
+         "start_time" : 0
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "hud_visibility_clip",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 1482,
+         "enabled" : true,
+         "hud_visibility" : "hidden",
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "HIDE HUD - Hidden for NISs",
+         "out_duration" : 0,
+         "row_index" : 1,
+         "start_time" : 0,
+         "toggle_state" : ""
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 1096,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 1126,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 60,
+         "enabled" : false,
+         "in_duration" : 60,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 1341,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 141,
+         "enabled" : true,
+         "in_duration" : 60,
+         "locked_for_edit" : false,
+         "name" : "[FTB] Nis Normal in - Quick Out",
+         "out_duration" : 30,
+         "row_index" : 7,
+         "start_time" : 1341,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 93,
+         "enabled" : true,
+         "in_duration" : 30,
+         "locked_for_edit" : false,
+         "name" : "[FTB] In out Quick",
+         "out_duration" : 30,
+         "row_index" : 7,
+         "start_time" : 1096,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 21,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 1401,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 60,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 1422,
+         "toggle_state" : "none"
+      },
+      {
+         "clip_type" : "transition_clip",
+         "do_debug_draw" : false,
+         "duration" : 60,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "[ Transition Cam :: OUT NIS Quick ]",
+         "rate" : 0.2000000029802322,
+         "row_index" : 8,
+         "start_time" : 1422,
+         "time_to_reach_rate" : 0.3000000119209290,
+         "transition_out" : true
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "cavalry" ],
+               "index" : "horse4",
+               "optional" : true
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : 2.0,
+         "name" : "   AUDITION Horse",
+         "offset" : {
+            "locator_name" : "p4_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : false,
+         "row_index" : 42,
+         "start_time" : 855
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 1375,
+         "enabled" : true,
+         "entity_id" : "",
+         "locked_for_edit" : false,
+         "name" : " PLAYER 4",
+         "row_index" : 40,
+         "start_time" : 27
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player4",
+         "locked_for_edit" : false,
+         "name" : "  TP P4_1",
+         "row_index" : 41,
+         "snap_to_ground" : true,
+         "start_time" : 838,
+         "transform" : {
+            "locator_name" : "p4_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 240,
+         "enabled" : true,
+         "in_duration" : 30,
+         "locked_for_edit" : false,
+         "name" : "[FTB] Lost Legend FTB - Starts ON always",
+         "out_duration" : 60,
+         "row_index" : 6,
+         "start_time" : 0,
+         "toggle_state" : "off"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 60,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 180,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 1159,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 180,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 5,
+         "start_time" : 0,
+         "toggle_state" : "none"
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pig6",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig6",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 21,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 404,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pig6_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 64,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "row_index" : 13,
+         "should_pathfind" : true,
+         "start_time" : 180,
+         "transform" : {
+            "locator_name" : "p1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 556,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 586,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 619,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 93,
+         "enabled" : true,
+         "in_duration" : 30,
+         "locked_for_edit" : false,
+         "name" : "[FTB] In out Quick",
+         "out_duration" : 30,
+         "row_index" : 7,
+         "start_time" : 556,
+         "toggle_state" : "none"
+      },
+      {
+         "archetype" : "badger:piglin_final_boss",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 278,
+         "enabled" : true,
+         "entity_id" : "boss2",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "BOSS2",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 16,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 1123,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "boss_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_grunter_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pig4",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.obstacle",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig4",
+         "remove_physics" : true,
+         "role" : "",
+         "row_index" : 19,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : false,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 404,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pig4_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pig8",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig8",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 29,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 404,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pig8_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 284,
+         "enabled" : true,
+         "entity_id" : "pig8",
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "row_index" : 30,
+         "should_pathfind" : true,
+         "start_time" : 419,
+         "transform" : {
+            "locator_name" : "pig8_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 38,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 348,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 386,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 101,
+         "enabled" : true,
+         "in_duration" : 30,
+         "locked_for_edit" : false,
+         "name" : "[FTB] In out Quick",
+         "out_duration" : 30,
+         "row_index" : 7,
+         "start_time" : 348,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 419,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 733,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 763,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 796,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 93,
+         "enabled" : true,
+         "in_duration" : 30,
+         "locked_for_edit" : false,
+         "name" : "[FTB] In out Quick",
+         "out_duration" : 30,
+         "row_index" : 7,
+         "start_time" : 733,
+         "toggle_state" : "none"
+      },
+      {
+         "archetype" : "badger:piglin_grenadier",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pig1",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.obstacle",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig1",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 17,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 764,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pig1_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 180,
+         "enabled" : true,
+         "entity_id" : "pig1",
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "row_index" : 18,
+         "should_pathfind" : true,
+         "start_time" : 779,
+         "transform" : {
+            "locator_name" : "pig1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_piggo_warboar",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pig2",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig2",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 20,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 764,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pig2_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 255,
+         "enabled" : true,
+         "entity_id" : "pig2",
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "row_index" : 21,
+         "should_pathfind" : true,
+         "start_time" : 779,
+         "transform" : {
+            "locator_name" : "pig2_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_portal_guard",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pigportal",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pigportal",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 26,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 764,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pigportal_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 255,
+         "enabled" : true,
+         "entity_id" : "pig3",
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "row_index" : 24,
+         "should_pathfind" : true,
+         "start_time" : 779,
+         "transform" : {
+            "locator_name" : "pig3_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE In Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 912,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 9.999999974752427e-07, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 33,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF] On Black",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 942,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "color" : [ 0.8000000119209290, 0.7793548107147217, 0.1599999964237213, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 30,
+         "enabled" : false,
+         "in_duration" : 0,
+         "locked_for_edit" : false,
+         "name" : "[REF]FADE OUT Duration",
+         "out_duration" : 0,
+         "row_index" : 6,
+         "start_time" : 975,
+         "toggle_state" : "none"
+      },
+      {
+         "broadcast" : false,
+         "clip_type" : "fade_to_black",
+         "do_debug_draw" : false,
+         "duration" : 93,
+         "enabled" : true,
+         "in_duration" : 30,
+         "locked_for_edit" : false,
+         "name" : "[FTB] In out Quick",
+         "out_duration" : 30,
+         "row_index" : 7,
+         "start_time" : 912,
+         "toggle_state" : "none"
+      },
+      {
+         "animation" : "idle_e",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "boss2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  idle_e",
+         "row_index" : 17,
+         "start_time" : 1139,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "bash_attack_windup",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.50,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : false,
+         "entity_id" : "boss2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  bash_attack_windup",
+         "row_index" : 18,
+         "start_time" : 1139,
+         "trigger_parents" : false
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pig5",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig5",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 23,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 404,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pig5_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 180,
+         "enabled" : true,
+         "entity_id" : "pig5",
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "row_index" : 24,
+         "should_pathfind" : true,
+         "start_time" : 419,
+         "transform" : {
+            "locator_name" : "pig5_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "archetype" : "badger:piglin_runt_nis",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pig7",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig7",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 26,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 404,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pig7_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "avoidance_lookahead" : 10.0,
+         "clip_type" : "navigate_to",
+         "do_debug_draw" : false,
+         "duration" : 230,
+         "enabled" : true,
+         "entity_id" : "pig7",
+         "locked_for_edit" : false,
+         "name" : "1.2",
+         "row_index" : 27,
+         "should_pathfind" : true,
+         "start_time" : 419,
+         "transform" : {
+            "locator_name" : "pig7_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "cine_pvp_intro_hero_c",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.8999999761581421, 1.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_pvp_intro_hero_c",
+         "row_index" : 41,
+         "start_time" : 959,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_defend_intro_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "pigportal",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_intro_jumpturn_a",
+         "row_index" : 27,
+         "start_time" : 779,
+         "trigger_parents" : false
+      },
+      {
+         "archetype" : "badger:piglin_seeker",
+         "clip_type" : "spawn_entity_clip",
+         "despawn" : true,
+         "do_debug_draw" : false,
+         "duration" : 195,
+         "enabled" : true,
+         "entity_id" : "pig3",
+         "entity_owner_id" : "",
+         "faction_selector" : {
+            "id" : "faction.pig.attack",
+            "mode" : "by_name"
+         },
+         "locked_for_edit" : false,
+         "name" : "pig3",
+         "remove_physics" : false,
+         "role" : "",
+         "row_index" : 23,
+         "skip_spawn_state" : true,
+         "snap_to_ground" : true,
+         "spawn_client_only" : true,
+         "spawn_tags" : null,
+         "start_time" : 764,
+         "team" : "blue_team",
+         "transform" : {
+            "locator_name" : "pig3_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "cine_turn_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "pig6",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_intro_jumpturn_a",
+         "row_index" : 22,
+         "start_time" : 436,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "camera_shake",
+         "do_debug_draw" : false,
+         "duration" : 106,
+         "enabled" : true,
+         "frequency" : 3.0,
+         "intensity" : 0.05000000074505806,
+         "intensity_curve" : {
+            "blend_in" : {
+               "P0" : [ 0.0, 0.0 ],
+               "P1" : [ 0.750, 0.250 ],
+               "P2" : [ 0.250, 0.750 ],
+               "P3" : [ 1.0, 1.0 ]
+            },
+            "blend_in_duration" : 0.2000000029802322,
+            "blend_out" : {
+               "P0" : [ 0.0, 1.0 ],
+               "P1" : [ 0.750, 0.750 ],
+               "P2" : [ 0.250, 0.250 ],
+               "P3" : [ 1.0, 0.0 ]
+            },
+            "blend_out_duration" : 0.2000000029802322
+         },
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 11,
+         "start_time" : 232
+      },
+      {
+         "clip_type" : "camera_shake",
+         "do_debug_draw" : false,
+         "duration" : 263,
+         "enabled" : true,
+         "frequency" : 3.0,
+         "intensity" : 0.07000000029802322,
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 11,
+         "start_time" : 1139
+      },
+      {
+         "clip_type" : "camera_shake",
+         "do_debug_draw" : false,
+         "duration" : 180,
+         "enabled" : true,
+         "frequency" : 3.0,
+         "intensity" : 0.05000000074505806,
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 10,
+         "start_time" : 779
+      },
+      {
+         "animation" : "cine_intro_turnlook_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "pig4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_intro_turnlook_a",
+         "row_index" : 20,
+         "start_time" : 462,
+         "trigger_parents" : false
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player1",
+               "optional" : false
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player2",
+               "optional" : true
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player3",
+               "optional" : true
+            },
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "player" ],
+               "index" : "player4",
+               "optional" : true
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : -1.0,
+         "name" : "   AUDITION PLAYERS",
+         "offset" : {
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : true,
+         "row_index" : 10,
+         "start_time" : 9
+      },
+      {
+         "animation" : "cine_pvp_intro_c",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.9450981020927429, 0.3893738985061646, 0.1960784941911697, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "horse4",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Horse : cine_pvp_intro_hero_a",
+         "row_index" : 42,
+         "start_time" : 959,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "camera_shake",
+         "do_debug_draw" : false,
+         "duration" : 180,
+         "enabled" : true,
+         "frequency" : 3.0,
+         "intensity" : 0.05000000074505806,
+         "locked_for_edit" : false,
+         "name" : "",
+         "row_index" : 11,
+         "start_time" : 419
+      },
+      {
+         "animation" : "nis_victory_3_1_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.8999999761581421, 1.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  nis_victory_3_1_a",
+         "row_index" : 14,
+         "start_time" : 619,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "mst03_c00_opening_horse",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.9450981020927429, 0.3893738985061646, 0.1960784941911697, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "horse",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Horse : mst03_c00_opening_horse",
+         "row_index" : 15,
+         "start_time" : 619,
+         "trigger_parents" : false
+      },
+      {
+         "clip_type" : "set_gameplay_camera_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "name" : "",
+         "pitch" : 70.0,
+         "row_index" : 4,
+         "start_time" : 1301,
+         "yaw" : -90.0
+      },
+      {
+         "animation" : "idle_mounted_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.8999999761581421, 1.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_rearback",
+         "row_index" : 14,
+         "start_time" : 338,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_rearback",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.9450981020927429, 0.3893738985061646, 0.1960784941911697, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "horse",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Horse : cine_rearback",
+         "row_index" : 15,
+         "start_time" : 244,
+         "trigger_parents" : false
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "do_debug_draw" : false,
+         "duration" : 6,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "neutral blink",
+         "locked_for_edit" : false,
+         "name" : "Blink",
+         "row_index" : 13,
+         "start_time" : 1028
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "do_debug_draw" : false,
+         "duration" : 69,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "not impressed",
+         "locked_for_edit" : false,
+         "name" : "Not impressed",
+         "row_index" : 13,
+         "start_time" : 959
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "do_debug_draw" : false,
+         "duration" : 360,
+         "enabled" : true,
+         "entity_id" : "player4",
+         "face_expression" : "not impressed",
+         "locked_for_edit" : false,
+         "name" : "Not impressed",
+         "row_index" : 43,
+         "start_time" : 870
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 1375,
+         "enabled" : true,
+         "entity_id" : "",
+         "locked_for_edit" : false,
+         "name" : " PLAYER 1",
+         "row_index" : 12,
+         "start_time" : 27
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "  TP P1_1",
+         "row_index" : 13,
+         "snap_to_ground" : true,
+         "start_time" : 80,
+         "transform" : {
+            "locator_name" : "p1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "cavalry" ],
+               "index" : "horse",
+               "optional" : false
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : 5.0,
+         "name" : "   AUDITION Horse",
+         "offset" : {
+            "locator_name" : "p1_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : false,
+         "row_index" : 14,
+         "start_time" : 101
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 1375,
+         "enabled" : true,
+         "entity_id" : "",
+         "locked_for_edit" : false,
+         "name" : " PLAYER 2",
+         "row_index" : 32,
+         "start_time" : 27
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player4",
+         "locked_for_edit" : false,
+         "name" : "  TP P4 Dump",
+         "row_index" : 41,
+         "snap_to_ground" : true,
+         "start_time" : 80,
+         "transform" : {
+            "locator_name" : "p_dump",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "cavalry" ],
+               "index" : "horse2",
+               "optional" : true
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : 2.0,
+         "name" : "   AUDITION Horse",
+         "offset" : {
+            "locator_name" : "p2_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : false,
+         "row_index" : 34,
+         "start_time" : 780
+      },
+      {
+         "clip_type" : "cinematic_mode",
+         "color" : [ 1.0, 0.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 1375,
+         "enabled" : true,
+         "entity_id" : "",
+         "locked_for_edit" : false,
+         "name" : " PLAYER 3",
+         "row_index" : 36,
+         "start_time" : 27
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player3",
+         "locked_for_edit" : false,
+         "name" : "  TP P3_1",
+         "row_index" : 37,
+         "snap_to_ground" : true,
+         "start_time" : 796,
+         "transform" : {
+            "locator_name" : "p3_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "audition" : [
+            {
+               "exclude_tags" : null,
+               "include_tags" : [ "cavalry" ],
+               "index" : "horse3",
+               "optional" : true
+            }
+         ],
+         "clip_type" : "audition_clip",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "locked_for_edit" : false,
+         "max_distance" : 2.0,
+         "name" : "   AUDITION Horse",
+         "offset" : {
+            "locator_name" : "p3_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         },
+         "prioritize_host" : false,
+         "row_index" : 38,
+         "start_time" : 813
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player3",
+         "locked_for_edit" : false,
+         "name" : "  TP P3_2",
+         "row_index" : 37,
+         "snap_to_ground" : true,
+         "start_time" : 1230,
+         "transform" : {
+            "locator_name" : "p3_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "locked_for_edit" : false,
+         "name" : "  TP P2 Dump",
+         "row_index" : 33,
+         "snap_to_ground" : true,
+         "start_time" : 80,
+         "transform" : {
+            "locator_name" : "p_dump",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player3",
+         "locked_for_edit" : false,
+         "name" : "  TP P3 Dump",
+         "row_index" : 37,
+         "snap_to_ground" : true,
+         "start_time" : 80,
+         "transform" : {
+            "locator_name" : "p_dump",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "animation" : "nis_victory_3_1_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.8999999761581421, 1.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : true,
+         "locked_for_edit" : false,
+         "name" : "  cine_additive_take_a",
+         "row_index" : 14,
+         "start_time" : 975,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "mst03_c00_opening_horse",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.9450981020927429, 0.3893738985061646, 0.1960784941911697, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "horse",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Horse : mst03_c00_opening_horse",
+         "row_index" : 15,
+         "start_time" : 975,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_pvp_intro_hero_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.8999999761581421, 1.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_pvp_intro_hero_a",
+         "row_index" : 33,
+         "start_time" : 959,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_pvp_intro_hero_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.8999999761581421, 1.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player3",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_pvp_intro_hero_b",
+         "row_index" : 37,
+         "start_time" : 959,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_pvp_intro_a",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.9450981020927429, 0.3893738985061646, 0.1960784941911697, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "horse2",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Horse : cine_pvp_intro_a",
+         "row_index" : 34,
+         "start_time" : 959,
+         "trigger_parents" : false
+      },
+      {
+         "animation" : "cine_pvp_intro_b",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.0,
+         "clip_type" : "play_animation",
+         "color" : [ 0.9450981020927429, 0.3893738985061646, 0.1960784941911697, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "horse3",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  Horse : cine_pvp_intro_a",
+         "row_index" : 38,
+         "start_time" : 959,
+         "trigger_parents" : false
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "do_debug_draw" : false,
+         "duration" : 105,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "face_expression" : "not impressed",
+         "locked_for_edit" : false,
+         "name" : "Not impressed",
+         "row_index" : 13,
+         "start_time" : 1034
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "do_debug_draw" : false,
+         "duration" : 360,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "face_expression" : "not impressed",
+         "locked_for_edit" : false,
+         "name" : "Not impressed",
+         "row_index" : 35,
+         "start_time" : 870
+      },
+      {
+         "archetype_hint" : "badger:hero_ranger_bg_01",
+         "clip_type" : "face_animation",
+         "do_debug_draw" : false,
+         "duration" : 360,
+         "enabled" : true,
+         "entity_id" : "player3",
+         "face_expression" : "not impressed",
+         "locked_for_edit" : false,
+         "name" : "Not impressed",
+         "row_index" : 39,
+         "start_time" : 870
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "locked_for_edit" : false,
+         "name" : "  TP P2_1",
+         "row_index" : 33,
+         "snap_to_ground" : true,
+         "start_time" : 763,
+         "transform" : {
+            "locator_name" : "p2_1",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "locked_for_edit" : false,
+         "name" : "  TP P4_2",
+         "row_index" : 41,
+         "snap_to_ground" : true,
+         "start_time" : 1230,
+         "transform" : {
+            "locator_name" : "p4_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "locked_for_edit" : false,
+         "name" : "  TP P2_2",
+         "row_index" : 13,
+         "snap_to_ground" : true,
+         "start_time" : 1230,
+         "transform" : {
+            "locator_name" : "p1_3",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "clip_type" : "teleport",
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player2",
+         "locked_for_edit" : false,
+         "name" : "  TP P2_2",
+         "row_index" : 33,
+         "snap_to_ground" : true,
+         "start_time" : 1230,
+         "transform" : {
+            "locator_name" : "p2_2",
+            "rotation" : [ 0.0, 0.0, 0.0 ],
+            "translation" : [ 0.0, 0.0, 0.0 ]
+         }
+      },
+      {
+         "audio_event_on_skip" : "",
+         "audio_event_on_start" : "",
+         "audio_event_on_stop" : "",
+         "clip_type" : "audio_clip",
+         "do_debug_draw" : false,
+         "duration" : 95,
+         "enabled" : false,
+         "locked_for_edit" : false,
+         "name" : "ITSAVED2",
+         "row_index" : 4,
+         "start_time" : 668
+      },
+      {
+         "animation" : "cine_rearback",
+         "blend_in_time" : 0.0,
+         "blend_time" : 0.1000000014901161,
+         "clip_type" : "play_animation",
+         "color" : [ 0.8999999761581421, 1.0, 0.0, 1.0 ],
+         "do_debug_draw" : false,
+         "duration" : 0,
+         "enabled" : true,
+         "entity_id" : "player1",
+         "is_additive" : false,
+         "locked_for_edit" : false,
+         "name" : "  cine_rearback",
+         "row_index" : 14,
+         "start_time" : 244,
+         "trigger_parents" : false
+      }
+   ],
+   "extra_cast" : null,
+   "extra_entity_ids" : null,
+   "extra_world_requests" : null,
+   "interrupts_vo_sequences" : true,
+   "locators" : [
+      {
+         "attach_to_id" : "",
+         "locator_name" : "boss2_1",
+         "rotation" : [ -0.0, 119.0, 0.0 ],
+         "translation" : [ 14.4426269531250, 1.0, 13.59314918518066 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "boss_1",
+         "rotation" : [ 0.0, -122.0, -0.0 ],
+         "translation" : [ 3.868118286132812, 2.299999952316284, 15.97099971771240 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "boss_2",
+         "rotation" : [ -0.0, 123.0, 0.0 ],
+         "translation" : [ 17.23519897460938, 1.000549316406250, 5.699258804321289 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p1_1",
+         "rotation" : [ 0.0, -124.0, -0.0 ],
+         "translation" : [ -10.4006347656250, 1.000549316406250, -8.579806327819824 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p1_2",
+         "rotation" : [ 18.0, -95.0, 0.0 ],
+         "translation" : [ -16.5642089843750, 1.000549316406250, -2.583074331283569 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p1_3",
+         "rotation" : [ 18.0, 180.0, -0.0 ],
+         "translation" : [ -2.099273681640625, 1.000549316406250, -10.50351238250732 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p2_1",
+         "rotation" : [ 0.0, -124.0, -0.0 ],
+         "translation" : [ -11.31272888183594, 1.000549316406250, -6.769565582275391 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p2_2",
+         "rotation" : [ 18.0, 180.0, -0.0 ],
+         "translation" : [ -4.38073730468750, 1.000549316406250, -8.020437240600586 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p3_1",
+         "rotation" : [ 0.0, -124.0, -0.0 ],
+         "translation" : [ -11.13485717773438, 1.000549316406250, -11.81482982635498 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p3_2",
+         "rotation" : [ 18.0, 180.0, -0.0 ],
+         "translation" : [ 0.9668273925781250, 1.000549316406250, -7.512153625488281 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p4_1",
+         "rotation" : [ 0.0, -123.0, -0.0 ],
+         "translation" : [ -13.29753112792969, 1.000549316406250, -10.44940948486328 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p4_2",
+         "rotation" : [ 18.0, 180.0, -0.0 ],
+         "translation" : [ -2.169387817382812, 1.000549316406250, -4.163259983062744 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "p_dump",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -0.185058593750, 1.000549316406250, -21.28097724914551 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig1_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -18.82336425781250, 1.000549316406250, 6.362491607666016 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig1_2",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -2.067153930664062, 1.000549316406250, 19.46344184875488 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig2_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -22.05744934082031, 1.250549316406250, 1.377091288566589 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig2_2",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ 0.2917633056640625, 1.000549316406250, 14.51793861389160 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig3_1",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -24.50010681152344, 1.614906311035156, 2.393895626068115 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig3_2",
+         "rotation" : [ 0.0, 0.0, 0.0 ],
+         "translation" : [ -3.178680419921875, 1.000549316406250, 19.40062904357910 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig4_1",
+         "rotation" : [ 0.0, -142.0, -0.0 ],
+         "translation" : [ 16.20000076293945, 1.500549316406250, -9.699999809265137 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig5_1",
+         "rotation" : [ 0.0, 49.0, 0.0 ],
+         "translation" : [ 13.11956787109375, 1.000549316406250, -14.51528835296631 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig5_2",
+         "rotation" : [ 0.0, 49.0, 0.0 ],
+         "translation" : [ 4.285385131835938, 1.000549316406250, -10.16752338409424 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig6_1",
+         "rotation" : [ -0.0, 175.0, 0.0 ],
+         "translation" : [ 13.89999961853027, 3.000549316406250, -11.69999980926514 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig7_1",
+         "rotation" : [ 0.0, 87.0, 0.0 ],
+         "translation" : [ 16.40547180175781, 1.000549316406250, -14.69484806060791 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig7_2",
+         "rotation" : [ 0.0, 87.0, 0.0 ],
+         "translation" : [ 3.447799682617188, 1.000549316406250, -13.31961727142334 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig8_1",
+         "rotation" : [ 0.0, 87.0, 0.0 ],
+         "translation" : [ 18.70437622070312, 1.500549316406250, -15.58067798614502 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pig8_2",
+         "rotation" : [ 0.0, 87.0, 0.0 ],
+         "translation" : [ 5.108718872070312, 1.000549316406250, -13.81920146942139 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "pigportal_1",
+         "rotation" : [ 0.0, -74.0, -0.0 ],
+         "translation" : [ -15.59226989746094, 2.900000095367432, 12.70276546478271 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01_0",
+         "rotation" : [ -1.0, -100.0, 20.0 ],
+         "translation" : [ -7.250396728515625, 1.734909057617188, -8.606430053710938 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01_1",
+         "rotation" : [ -8.0, -80.0, 20.0 ],
+         "translation" : [ -7.250396728515625, 1.734909057617188, -8.606430053710938 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s01_2",
+         "rotation" : [ -12.0, -80.0, 20.0 ],
+         "translation" : [ -7.250396728515625, 1.734909057617188, -8.606430053710938 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s02_1",
+         "rotation" : [ -1.0, 85.0, 0.0 ],
+         "translation" : [ 8.243484497070312, 2.201164245605469, -11.479003906250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s02_2",
+         "rotation" : [ -1.0, 74.0, 0.0 ],
+         "translation" : [ 9.008209228515625, 2.216201782226562, -10.91893005371094 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s03_1",
+         "rotation" : [ 36.0, 111.0, -0.0 ],
+         "translation" : [ -13.92195129394531, 3.894844055175781, -9.229476928710938 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s03_2",
+         "rotation" : [ 33.0, 77.0, -0.0 ],
+         "translation" : [ -12.94000244140625, 3.06311035156250, -7.870712280273438 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s04_1",
+         "rotation" : [ -2.0, -146.0, -0.0 ],
+         "translation" : [ -7.221511840820312, 2.842788696289062, -1.393768310546875 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s04_2",
+         "rotation" : [ -2.0, -146.0, -0.0 ],
+         "translation" : [ -3.738601684570312, 2.842788696289062, 0.969238281250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s05_1",
+         "rotation" : [ -6.0, -91.0, -0.0 ],
+         "translation" : [ -5.904312133789062, 2.35754394531250, -9.489044189453125 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s05_2",
+         "rotation" : [ -6.0, -91.0, -0.0 ],
+         "translation" : [ -6.12121582031250, 2.379493713378906, -9.485427856445312 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s06_1",
+         "rotation" : [ 1.0, 132.0, 0.0 ],
+         "translation" : [ 9.97692871093750, 8.452400207519531, -0.2543029785156250 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "s06_2",
+         "rotation" : [ -25.0, 132.0, 0.0 ],
+         "translation" : [ 9.97692871093750, 3.715332031250, -0.2543182373046875 ]
+      },
+      {
+         "attach_to_id" : "",
+         "locator_name" : "tesselation",
+         "rotation" : [ 90.0, 180.0, 0.0 ],
+         "translation" : [ -2.837707519531250, 35.87792968750, 3.794433593750 ]
+      }
+   ],
+   "max_distance" : -1.0,
+   "proximity_range" : 200.0,
+   "requires_watcher" : false,
+   "sharing_policy" : "proximity",
+   "skip_condition_variable" : "",
+   "skip_to_cinematic" : "default_skip_cinematic",
+   "skippable" : true,
+   "stage" : "",
+   "version" : 9,
+   "wants_skip_queue" : true
+}

@@ -1,0 +1,56 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:status_effect_thorns_aoe_10",
+      "runtime_identifier": "badger:status_effect"
+    },
+    "components": {
+      "badger:status": {
+        "applied_name": "thorns_aoe_10",
+        "default_resistance": {
+          "resisted": false,
+          "time": 0.3,
+          "resistance_persist_time": 1
+        }
+      },
+      "badger:granted_actions": {
+        "actions": [
+          {
+            "name": "thorns_aoe",
+            "self_trigger": true,
+            "state_machine": {
+              "wind_up": 0.0
+            },
+            "shape_area_damage": {
+              "shape": {
+                "type": "sphere",
+                "radius": 10,
+                "position": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "collision": {
+                "include_tags": [
+                  "piglin"
+                ],
+                "exclude_tags": [
+                  "buildable_combat"
+                ],
+                "alliance_rule_filter": "enemy"
+              },
+              "damage": {
+                "damage_amount": 2.5,
+                "damage_types": [
+                  "explosion"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

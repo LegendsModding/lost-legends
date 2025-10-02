@@ -1,0 +1,8 @@
+{
+  "settings": {
+    "first_world_placement_name": "",
+    "generic_biome_name": "generic",
+    "poi_mesh_expansion_factor": 0.3,
+    "boundary_pad_pixels": 5
+  }
+}

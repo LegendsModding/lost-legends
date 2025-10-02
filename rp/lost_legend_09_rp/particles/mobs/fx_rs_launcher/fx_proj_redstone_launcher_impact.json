@@ -1,0 +1,122 @@
+{
+   "format_version" : "1.10.0",
+   "particle_effect" : {
+      "description" : {
+         "identifier" : "badger:fx_proj_redstone_launcher_impact",
+         "basic_render_parameters" : {
+            "materials_list" : [ "mat_badger_fx_blend_empty" ]
+         },
+         "optimizations" : {
+            "do_not_spawn_distance" : 150.01
+         }
+      },
+      "events" : {
+         "impact_flares" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_ice_impact_flares",
+               "type" : "emitter_bound"
+            }
+         },
+         "impact_parts" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_snow_parts04",
+               "type" : "emitter_bound"
+            }
+         },
+         "impact_shockwave" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_shockwave_ice",
+               "type" : "emitter_bound"
+            }
+         },
+         "lingering" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_snow_lingering",
+               "type" : "emitter_bound"
+            }
+         },
+         "mesh_ice_dust" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_mesh_dust_ice",
+               "type" : "emitter_bound"
+            }
+         },
+         "mesh_ice_dust_02" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_mesh_dust02_ice",
+               "type" : "emitter_bound"
+            }
+         },
+         "parts01" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_snow_parts01",
+               "type" : "emitter_bound"
+            }
+         },
+         "parts02" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_snow_parts02",
+               "type" : "emitter_bound"
+            }
+         },
+         "parts04" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_snow_parts04",
+               "type" : "emitter_bound"
+            }
+         },
+         "projectile_decorations_collision" : {
+            "game_effects" : {
+               "badger:decal_spawner" : {
+                  "size" : [ 16.0, 16.0, 16.0 ],
+                  "apply_to_owned" : false,
+                  "color" : [ 0.357, 0.492, 0.776, 1.0 ],
+                  "fade_out_start" : -1.0,
+                  "lifetime" : 9.0,
+                  "random_yaw" : true,
+                  "texture" : "decal_ice_block_impact"
+               },
+               "badger:decoration_collider" : {
+                  "decoration_collider_id" : "badger:fx_deco_collider_ice_tower_impact"
+               }
+            },
+            "max_count" : 3
+         },
+         "shockwave_circle" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_launcher_shockwave_ice",
+               "type" : "emitter_bound"
+            }
+         },
+         "smoke" : {
+            "particle_effect" : {
+               "effect" : "badger:fx_proj_redstone_impact_smoke_ring_ice",
+               "type" : "emitter_bound"
+            }
+         }
+      },
+      "components" : {
+         "minecraft:emitter_lifetime_events" : {
+            "creation_event" : [
+               "impact_flares",
+               "impact_parts",
+               "impact_shockwave",
+               "parts01",
+               "parts02",
+               "parts04",
+               "smoke",
+               "mesh_ice_dust",
+               "mesh_ice_dust_02",
+               "shockwave_circle",
+               "lingering"
+            ],
+            "timeline" : {
+               "0.200000" : [ "projectile_decorations_collision" ]
+            }
+         },
+         "minecraft:emitter_lifetime_once" : {
+            "active_time" : 2.0
+         }
+      }
+   }
+}

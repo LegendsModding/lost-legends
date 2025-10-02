@@ -1,0 +1,74 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=木	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_06.title=運命のツリートップ トランポリン!	###Tiny/Title String: 0-30 characters. Title of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+hbui.lobby.lost_legend_06.title=運命のツリートップ トランポリン!	###Tiny/Title String: 0-30 characters. Title of the Lost Legend.
+lost_legend_06.marketplaceDescription=森にピグリンがいます! 信頼できる鳥のマウントに乗って、最も高いところで繰り広げられる胞子の大群とのバトルに参加しましょう。梢で侵略者を倒し、黒曜石カブトムシのスキンを獲得してください。	### Marketplace description. Long string: 60-250 characters. Marketplace description
+tips.lost_legend_06.description=バウンス キャップを使って、胞子の大群とのバトルに飛び込みましょう。枝に隠された財宝チェストを見つけて、戦いをサポートしましょう。すべてのピグリン基地を破壊して報酬を獲得してください。	### Loading screen message. Long string: 60-250 characters.
+lost_legend_06.objective=この失われた伝説では、あなたはジャングルの樹木の頂上を渡って胞子の大群がいる基地に到達し、倒す必要があります。	### Pause and end screen objective message. Long string: 60-250 characters.
+lost_legend_06.reward.title=黒曜石カブトムシのスキン	###Tiny/Title string: 0-30 characters. The name of the reward for completing this Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+
+lost_legend_06.timer_update.title=タイマー アップデート	### Timer update popup title. Tiny/Title string: 0-30 characters. The title for the message that pops up when there is a X amount of minutes remaining to complete the legend.
+lost_legend_06.timer_update.messsage=残り %1$d 分	### Timer update popup message. Tiny/Title string: 0-30 characters. The title for the message that pops up when there is a X amount of minutes remaining to complete the legend.
+lost_legend_06.defeat.message=ピグリンはまだ上にいます… 再戦の準備はできていますか?	### End screen message body. Moderate string: 40-60 characters. The message body that shows up when the time runs out and the player is defeated.
+lost_legend_06.defeat.title=梢での乱闘…	### End screen message title. Tiny/Title string: 0-30 characters. The message title that shows up when the time runs out and the player is defeated.
+lost_legend_06.objective.message=バウンス キャップを使って、胞子の大群とのバトルに飛び込みましょう。|[space]||+[key.item.allayChest]|枝に隠された財宝チェストを見つけて、戦いをサポートしましょう。|[space]||+[key.item.piglinPortal]|すべてのピグリン基地を破壊して報酬を獲得してください。	### Objective message body. Moderate string: 40-60 characters. The message body for the objective.
+lost_legend_06.objective.title=勝利への跳躍	### Objective message title. Tiny/Title string: 0-30 characters. The message body for the objective.  {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_06.reminder.collect_chests=梢にあるチェストを集めて、追加のリソースを手に入れましょう。	### Reminder popup message. Moderate string: 40-60 characters. Reminder popup that shows up to remind players to pickup the chests in the treetops if the players don't collect any
+lost_legend_06.suggestion.glide.title=梢と梢の間をグライドする	### Suggestion popup title. Tiny/Title string: 0-30 characters. Suggestion popup that details how players can glide with the Big Beak mount.
+lost_legend_06.suggestion.glide.message=|$[key.jump]| を長押しして大きなくちばしでグライドし、ジャングルの樹木の頂上を進んで行きましょう。	### Suggestion popup message. Moderate string: 40-60 characters. Suggestion popup that details how players can glide with the Big Beak mount.
+lost_legend_06.suggestion.make_spawners=スポナーを建てることができる緑豊かで開けた場所を探しましょう。空に橋を建てられるのはピグリンだけでないことをお忘れなく。	### Suggestion popup message. Moderate string: 40-60 characters. Suggestion popup that players should build spawners in the trees when they approach a base.
+lost_legend_06.victory.message=胞子の大群を退け、崖から突き落としました。おめでとうございます、あなたにピッタリの報酬です!	### End screen message body. Moderate string: 40-60 characters. Suggestion popup that players should build spawners in the trees when they approach a base.
+lost_legend_06.victory.title=勝利	### End screen message title. Tiny/Title string: 0-30 characters. Suggestion popup that players should build spawners in the trees when they approach a base.
+lost_legend_06.wmap.obstacle_village_description=胞子の大群が最も高い基地を建設しました。	### World map village description body. Moderate string: 40-60 characters. Describes the village when the player hovers over the village in the world map.
+lost_legend_06.wmap.medium.description=中程度の基地、中程度の報酬。|[divider]|リソースの報酬:|[newline]||*[style.centered]||+[key.item.prismarine]||*[style]||[divider]|胞子の大群は、狩人の大群からピグリン ランチャーを借りました。	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a medium piglin base. This a core part of the tooltip that never changes. It is used to highlight the rewards you receive from sieging/destroying this base, as well as how this base is different in this specific Lost Legend.
+lost_legend_06.wmap.large.description=大きな基地、大きな報酬。|[divider]|リソースの報酬:|[newline]||*[style.centered]||+[key.item.prismarine]||*[style]||[divider]|胞子の大群は、狩人の大群からピグリン ランチャーを借りました。	### World Map string. Moderate string: 40-60 characters. Description text for a tooltip featured on the world map when hovering over a large piglin base. This a core part of the tooltip that never changes. It is used to highlight the rewards you receive from sieging/destroying this base, as well as how this base is different in this specific Lost Legend.
+lost_legend_06.suggestion.bridge.title=ギャップにかける橋	### Suggestion popup title. Tiny/Title String: 0-30 characters. Suggestion to get players to build bridges if they haven't in a while.
+lost_legend_06.suggestion.bridge.message=ピグリンだけが空中に橋を建てることができるわけではありません。自分が建設した長い橋を使って彼らの基地に近づきましょう。	###  Suggestion popup message body. Long string: 60-250 characters. Suggestion to get players to build bridges if they haven't in a while.
+lost_legend_06.piglin_portal.destroyed.title=ピグリン ポータルが破壊された	### Notification popup title. Tiny/Title String: 0-30 characters. Notification telling players they have destroyed a certain number of portals
+lost_legend_06.piglin_portal.destroyed.message=残り %1$d ポータルです。頑張ってください!	### Notification popup message body. Moderate string: 40-60 characters. Notification telling players they have destroyed a certain number of portals
+lost_legend_06.piglin_portal.destroyed_one_remaining.title=ピグリン ポータルが破壊された	### Notification popup message body. Tiny/Title String: 0-30 characters. Notification telling players they have one more portal to destroy.
+lost_legend_06.piglin_portal.destroyed_one_remaining.message=残りのポータルは 1 つだけです。勝利へ進みましょう!	### Notification popup message body. Moderate string: 40-60 characters. Notification telling players they have one more portal to destroy.
+lost_legend_06.rewards.treasure_chest.title=チェスト報酬	### Reward notification popup title. Tiny/Title String: 0-30 characters. Notification that highlights the individual resources and amounts the player has found
+lost_legend_06.rewards.treasure_chest.message_3=あなたは %1$d %2$s|+[%3$s]| を見つけました	### Reward notification popup message body. Short string: 20-40 characters. Highlights the individual resources and amounts the player has found
+lost_legend_06.rewards.treasure_chest.message_6=あなたは %1$d %2$s|+[%3$s]| 、 %4$d %5$s|+[%6$s]| を見つけました	### Reward notification popup message body. Short string: 20-40 characters. Highlights the individual resources and amounts the player has found
+lost_legend_06.rewards.treasure_chest.message_9=あなたは %1$d %2$s|+[%3$s]| と、 %4$d %5$s|+[%6$s]| 、 %7$d %8$s|+[%9$s]| を見つけました	### Reward notification popup message body. Short string: 20-40 characters. Highlights the individual resources and amounts the player has found
+lost_legend_06.rewards.treasure_chest.message_12=あなたは %1$d %2$s|+[%3$s]| 、 %4$d %5$s|+[%6$s]| 、 %7$d %8$s|+[%9$s]| 、 %10$d %11$s|+[%12$s]| を見つけました	### Reward notification popup message body. Short string: 20-40 characters. Highlights the individual resources and amounts the player has found
+lost_legend_06.suggestion.build_wellhouse.title=泉小屋を建てる	### Suggestion popup title. Tiny/Title String: 0-30 characters. Suggestion for players to build a wellhouse, triggers after they've destroyed their first piglin portal and if they don't have a wellhouse.
+lost_legend_06.suggestion.build_wellhouse.message=あなたは |*[style.bold]|泉小屋|+[buildables.zone.housing]||*[style]| を建てるのに十分なリソースを持っています	### Suggestion popup message body. Moderate string: 40-60 characters. Suggestion for players to build a wellhouse, triggers after they've destroyed their first piglin portal and if they don't have a wellhouse.
+lost_legend_06.suggestion.destroy_nether_spreaders.title=攻撃を計画する	### Suggestion popup title. Tiny/Title String: 0-30 characters. Suggestion for players to destroy nether spreaders in order to build be able to establish a forward base. Only triggers if they player is in the base and hasn't destroyed a nether spreader.
+lost_legend_06.suggestion.destroy_nether_spreaders.message=ネザー スプレッダーを破壊すると、前線基地のスペースを確保するために暗黒石の除去メロディーを使うことができます。	### Suggestion popup message body. Long string: 60-250 characters. Suggestion for players to destroy nether spreaders in order to build be able to establish a forward base. Only triggers if they player is in the base and hasn't destroyed a nether spreader.
+lost_legend_06.suggestion.on_death_wellhouse.title=泉小屋を使った高速移動	### Suggestion popup title. Tiny/Title String: 0-30 characters. Suggestion for players to build a wellhouse, triggers when they've died without building a wellhouse.
+lost_legend_06.suggestion.on_death_wellhouse.message=注意: 泉小屋 |+[buildables.zone.housing]| は、あなたが死亡した場合にリスポーン地点として機能します。また、そこへの高速移動も可能です。	### Suggestion popup title. Long string: 60-250 characters. Suggestion for players to build a wellhouse, triggers when they've died without building a wellhouse.
+lost_legend_06.suggestion.portal_invulnerable.title=無敵のポータル	### Warning popup title. Tiny/Title String: 0-30 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+lost_legend_06.suggestion.portal_invulnerable.message=ポータルを破壊する前に、まず溶岩コイルを破壊する必要があります。	### Suggestion popup message body. Long string: 60-250 characters. Suggestion to the player that the portal is invlunerable, to remind them of the lava coil protection system.
+
+tutorial.outposts.hint_text=より近いリスポーン地点を得るために泉小屋 |+[buildables.zone.housing]| を建設してください	### Suggestion popup message body. Long string: 60-250 characters. Suggestion that highlights the wellhouse, and provides a link to the songbook entry.
+resources.flames_of_creation.name=創造の炎	### The name of the resource granted from chests. Tiny/Title string: 0-30 characters. Name of the resource granted by piglin chests that increases the number of units the player can spawn at a time. See the campaign Flames of Creation upgrade structure for more information.
+resources.lure_cap.name=ルアー キャップ	### The name of a resource granted from chests. Tiny/Title string: 0-30 characters. Name of the resource granted by piglin chests that increases the number of units the player can spawn at a time. See the campaign Flames of Creation upgrade structure for more information.
+structures.zoner_fort_outpost.description=ピグリンとの戦いにおける良い基地です。泉小屋は死亡時にリスポーン地点として機能し、また、そこへの高速移動も可能です。	### Songbook string. Long string: 60-250 characters. Extended description text in the songbook for this structure. Wellhouses are player built forward outposts that act as a respawn and fast travel point. They have fountains like the Well of Fate, allowing them to be connected to it and enabling fast travel.

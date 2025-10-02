@@ -1,0 +1,90 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=木	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths:
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_01.title=ポータルパイル	###Tiny/Title string: 0-30 characters. Title, a large imposing group of portals. A play on the concept of a 'dogpile'.
+lost_legend_01.marketplaceDescription=1 つの村と 3 つのポータル。そして大勢のピグリンたち。最後まで生き残って、ポータル バスターのヒーロー スキンをゲットしよう。	###The description of the lost legend that is seen from the marketplace. Singular village, three portals and many piglins. Emphasis placed on the high number of piglins. Moderate string: 40-60 characters
+lost_legend_01.objective=ピグリンのウェーブがあなたの噴水を 20 回攻撃します。ネザーの攻撃から噴水を守って報酬を獲得してください。	###Long string: 60-250 characters. this tip is a condensed version of the objective that is displayed on the loading screen leading into the legend. survive until and defeat wave 20. Don't let your fountain be deactivated.  ###The greeting message when the legend is loaded. Details the objective from a narrative perspective. 20 groups of piglins attack the fountain. Protect the fountain. Long string: 60-250 characters (should change after review)
+lost_legend_01.reward.title=ポータル バスター ヒーロー	###Tiny/Title string: 0-30 characters. The name of the reward (hero skin) for completing this Lost Legend.
+
+lost_legend_01.currentWaveAnnounceTitle=ウェーブ	###Tiny/Title string: 0-30 characters. Title string announcing a wave. Wave refers to a game concept where spawned enemies come in as a large group.
+lost_legend_01.currentWaveAnnounce=ウェーブ %1$d	###Tiny/Title string: 0-30 characters. This string announces a numbered wave. Wave refers to a game concept where spawned enemies come in as a large group. %1$d is a script element that displays a number i.e. Wave 14
+
+lost_legend_01.introMessage=|[space]|大勢でやってくる|*[style.bold]|ピグリン|+[key.item.piglin]||*[style]|のウェーブから村を守りましょう｡ウェーブ %1$d を倒すと、｢失われた伝説｣の報酬がもらえます。|[space]|ピグリンは、1 つ、2 つ、または 3 つすべての|*[style.bold]|ポータル|+[key.item.piglinPortal]||*[style]|からやってきます。|*[style.bold]|村のチェスト|+[key.item.fateChest]||*[style]|は、ウェーブが終わるたびに資源で満たされます。|[space]|ご武運を。	###Journal string: 60-250 characters. Defeat wave 20 to unlock a marketplace reward. Piglins may spawn from any of the 3 portals present.{Placeholder="|[space]|","|*[style.bold]|","|+[key.item.piglin]|","|*[style]|","|[space]|","|*[style.bold]|","|+[key.item.piglinPortal]|","|*[style]|","|*[style.bold]|","|+[key.item.fateChest]|","|*[style]|","|[space]|"}
+lost_legend_01.introMessage.title=村の防衛	###Tiny/Title string: 0-30 characters. Objective: You are defending the village
+
+lost_legend_01.village.chest.collect.title=チェスト報酬	###Tiny/Title string: 0-30 characters. the rewards you get from the village chest after each wave.
+lost_legend_01.village.chest.collect=|[space]|%1$s を受け取りました	###Short string: 20-40 characters. this just shows the resources the player earned. currently unused.{Placeholder="|[space]|"}
+
+lost_legend_01.failure=今回はピグリンが勝ちましたが、伝説は語り継がれるものです。	###Moderate string: 40-60 characters. You lost, try again. this legend can be told again and maybe the outcome can be changed.
+lost_legend_01.failure.title=噴水が破壊されました	###Tiny/Title string: 0-30 characters. The fountain structure you were defending was defeated.
+
+lost_legend_01.marketplaceReward.title=おめでとうございます	###Short string: 20-40 characters. Title string. congratulations.
+lost_legend_01.marketplaceReward=マーケットプレイスから報酬を獲得できます。	###Long string: 60-250 characters. the reward token is received and players must activate it from the marketplace.
+
+lost_legend_01.resourcesLowTitle=資源が少なくなっています	###Short string: 20-40 characters. The resources you use to build and spawn things are nearing depletion.
+lost_legend_01.resourcesLowMessage=資源が少なくなっています|[newline]|さらに必要な場合は、建物をいくつか解体してください。	###Long string: 60-250 characters. Players can remove some of their existing structures to earn resources back, should they require more at a moments notice.{Placeholder="|[newline]|"}
+
+lost_legend_01.resourceUnlocked=|[space]|%1$s	###Short string: 20-40 characters. currently unused. Shows what upgrade the player has unlocked.{Placeholder="|[space]|"}
+lost_legend_01.resourceUnlocked.title=新しいメロディーのロックが解除されました	###Moderate string: 40-60 characters. currently unused. declaring that a new melody has been unlocked, a melody referring to player upgrades.
+
+lost_legend_01.waveBeaten.title=村のチェストが補充されました	###Moderate string: 40-60 characters. currently unused. The chest attached to the village fountain has been filled with resources.
+lost_legend_01.waveBeaten=ウェーブ %1$d クリア	###Short string: 20-40 characters. currently unused. This displays the wave that has been defeated.
+
+lost_legend_01.waveBegins=すべてのピグリンを倒そう。	###Short string: 20-40 characters. currently unused. Defeat all the piglins attacking your fountain and survive to reach the next wave.
+lost_legend_01.waveBegins.title=ウェーブ開始	###Short string: 20-40 characters. currently unused. the wave is beginning.
+
+lost_legend_01.wavePrep.title=ピグリンたちが接近中	###Tiny/Title string: 0-30 characters. Piglins are approaching, on their way.
+lost_legend_01.wavePrep=最初のウェーブまで %1$d 秒。	###Moderate string: 40-60 characters. This only displays before the first wave, letting players know they have 20 seconds until the attack begins.
+
+lost_legend_01.victory=村は無事で、ピグリンの攻撃は終わりました... 今のところは｡	###Moderate string: 40-60 characters. You won, way to go. the village is safe and the piglins are stopping their attack, but this legend can be replayed, which i believe is what the '...for now' indicates.
+lost_legend_01.victory.title=噴水を守りました	###Short string: 20-40 characters. the fountain has been saved.
+
+lost_legend_01.waveReward.title=ウェーブ報酬	###Short string: 20-40 characters. Just a title letting players know the below message will show the wave reward, the unlocks they will acquire by opening the chest.
+
+lost_legend_01.iron1=|*[style.bold]|NEW - 鉄|+[key.item.iron]|*[style]||	###Short string: 20-40 characters. New resource available in the chest - iron.{Placeholder="|*[style.bold]|","|+[key.item.iron]|","|*[style]|"}
+lost_legend_01.iron2=|*[style.bold]|アップグレード - 鉄の貯蔵庫|+[key.item.iron]|*[style]||	###Moderate string: 40-60 characters.{Placeholder="|*[style.bold]|","|+[key.item.iron]|","|*[style]|"}
+lost_legend_01.coal1=|*[style.bold]|NEW - 石炭|+[key.item.coal]||*[style]|	###Short string: 20-40 characters. New resource available in the chest - coal.{Placeholder="|*[style.bold]|","|+[key.item.coal]|","|*[style]|"}
+lost_legend_01.coal2=|*[style.bold]|アップグレード - 石炭の貯蔵庫|+[key.item.coal]||*[style]|	###Moderate string: 40-60 characters.{Placeholder="|*[style.bold]|","|+[key.item.coal]|","|*[style]|"}
+lost_legend_01.diamond1=|*[style.bold]|NEW - ダイヤモンド|+[key.item.diamond]||*[style]|	###Short string: 20-40 characters. New resource available in the chest - diamond.{Placeholder="|*[style.bold]|","|+[key.item.diamond]|","|*[style]|"}
+lost_legend_01.diamond2=|*[style.bold]|アップグレード - ダイヤモンドの貯蔵庫|+[key.item.diamond]||*[style]|	###Moderate string: 40-60 characters.{Placeholder="|*[style.bold]|","|+[key.item.diamond]|","|*[style]|"}
+lost_legend_01.redstone1=|*[style.bold]|NEW - レッドストーン|+[key.item.redstone]||*[style]|	###Short string: 20-40 characters. New resource available in the chest - redstone.{Placeholder="|*[style.bold]|","|+[key.item.redstone]|","|*[style]|"}
+lost_legend_01.redstone2=|*[style.bold]|アップグレード - レッドストーンの貯蔵庫|+[key.item.redstone]||*[style]|	###Moderate string: 40-60 characters.{Placeholder="|*[style.bold]|","|+[key.item.redstone]|","|*[style]|"}
+lost_legend_01.gold1=|*[style.bold]|NEW - 金|+[key.item.gold]||*[style]|	###Short string: 20-40 characters. New resource available in the chest - gold.{Placeholder="|*[style.bold]|","|+[key.item.gold]|","|*[style]|"}
+lost_legend_01.common1=|*[style.bold]|アップグレード - 共通資源の貯蔵庫|+[key.item.wood]||+[key.item.stone]||+[key.item.lapis]||+[key.item.prismarine]|*[style]|	###Moderate string: 40-60 characters. this is comparable to the fatebank upgrade from campaign - the core resources wood, stone, gold and lapis all have their maximum capacity increased. players can store more of these resources.{Placeholder="|*[style.bold]|","|+[key.item.wood]|","|+[key.item.stone]|","|+[key.item.lapis]|","|+[key.item.prismarine]|","|*[style]|"}
+lost_legend_01.blastTower1=|*[style.bold]|NEW - 爆破の塔|+[key.item.blastTower]||*[style]|	###Long string: 60-250 characters. POI blast tower unlocked.{Placeholder="|*[style.bold]|","|+[key.item.blastTower]|","|*[style]|"}
+lost_legend_01.stunTower1=|*[style.bold]|NEW - 衝撃の塔|+[key.item.stunTower]||*[style]|	###Long string: 60-250 characters. POI stun tower unlocked.{Placeholder="|*[style.bold]|","|+[key.item.stunTower]|","|*[style]|"}
+lost_legend_01.frostTower1=|*[style.bold]|NEW - 氷結の塔|+[key.item.frostTower]||*[style]|	###Long string: 60-250 characters. POI frost tower unlocked.{Placeholder="|*[style.bold]|","|+[key.item.frostTower]|","|*[style]|"}
+lost_legend_01.warriors1=|*[style.bold]|NEW - 戦士のスポナー|+[key.item.vindicatorSpawner]||*[style]|	###Moderate string: 40-60 characters. Warrior spawner unlocked. This is the same as the warrior spawner in PVP.{Placeholder="|*[style.bold]|","|+[key.item.vindicatorSpawner]|","|*[style]|"}
+lost_legend_01.firstOfDiorite1=|*[style.bold]|NEW - 最初の閃緑岩スポナー|+[key.item.spawnerFirstDiorite]||*[style]|	###Moderate string: 40-60 characters. First of diorite spawner unlocked.{Placeholder="|*[style.bold]|","|+[key.item.spawnerFirstDiorite]|","|*[style]|"}
+lost_legend_01.firstOfStone1=|*[style.bold]|NEW - 最初の石スポナー|+[key.item.spawnerFirstStone]||*[style]|	###Moderate string: 40-60 characters. First of stone spawner unlocked.{Placeholder="|*[style.bold]|","|+[key.item.spawnerFirstStone]|","|*[style]|"}
+lost_legend_01.firstOfBrick1=|*[style.bold]|NEW - 最初のレンガ スポナー|+[key.item.spawnerFirstBrick]||*[style]|	###Moderate string: 40-60 characters. first of brick spawner unlocked.{Placeholder="|*[style.bold]|","|+[key.item.spawnerFirstBrick]|","|*[style]|"}
+lost_legend_01.firstOfOak1=|*[style.bold]|NEW - 最初の樫の木スポナー|+[key.item.spawnerFirstOak]||*[style]|	###Moderate string: 40-60 characters. first of oak spawner unlocked.{Placeholder="|*[style.bold]|","|+[key.item.spawnerFirstOak]|","|*[style]|"}
+
+tips.lost_legend_01.description=村を襲うピグリンのウェーブを 20 回倒して報酬を獲得します。ピグリンに村の噴水を破壊されないようにしてください。	###Long string: 60-250 characters. this tip is a condensed version of the objective that is displayed on the loading screen leading into the legend. survive until and defeat wave 20. Don't let your fountain be deactivated.

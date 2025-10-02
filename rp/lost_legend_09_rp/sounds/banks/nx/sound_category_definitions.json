@@ -1,0 +1,14 @@
+{
+  "format_version": "1.14.0",
+  "sound_category_definitions": {
+    "redstone_launcher_attack": {
+      "contention_behaviour": "kill_furthest",
+      "global_maximum": 5,
+      "heat_map": [
+        "heatmap_music_combat_wild_pvp"
+      ],
+      "global_minimum": 0,
+      "max_distance": 120
+    }
+  }
+}

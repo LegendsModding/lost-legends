@@ -1,0 +1,25 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:ll8_reward_platform",
+            "runtime_identifier": "badger:buildable",
+            "is_summonable": true
+        },
+        "components": {
+            "badger:buildable_structure": {
+                "nbt_file": "ll8_reward_platform"
+            },
+            "badger:buildable_destruction": {
+                "particle_effect": "badger:fx_destruction_generic"
+            },
+            "badger:destroy_on_village_destruction": {
+                "ignore": true
+            },
+            "badger:template": "badger:template_poi",
+            "badger:tags": {
+                "tags": ["buildable", "ll8_reward_platform", "base_destruction_opt_out"]
+            }
+        }
+    }
+}

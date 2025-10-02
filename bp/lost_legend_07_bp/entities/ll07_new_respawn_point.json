@@ -1,0 +1,24 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+      "description": {
+        "identifier": "badger:ll07_new_respawn_point",
+        "runtime_identifier": "badger:badger_mob",
+        "is_spawnable": true,
+        "is_summonable": true
+      },
+      "mushroom_data": {
+        "function": "Player",
+        "type": "Player"
+      },
+      "components": {
+        "badger:respawn_point": {
+          "alliance_rule": "can_respawn"
+        },
+        "badger:movement": {
+          "move_speed": 0.0,
+          "air_control_factor": 0.0
+        }
+      }
+    }
+  }

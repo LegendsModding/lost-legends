@@ -1,0 +1,181 @@
+{
+   "format_version" : "1.14.0",
+   "sound_definitions" : {  
+      "BAE_llama_proj_spit_impact_knockback" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{50bbf4a0-d05b-4b09-a01c-f874e4801ce1}",
+               "external_event_name" : "event:/impacts/llama_proj_spit_impact_knockback"
+            }
+         ],
+         "category" : "projectile_ll3_knockback"
+      }, 
+      "BAE_mob_alliance_cage_open" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{72dd0b44-517f-4906-bcb4-279704d35956}",
+               "external_event_name" : "event:/piglin_cage/mob_alliance_cage_break"
+            }
+         ],
+         "category" : "structure_mob_alliance"
+      },
+      "BAE_player_llama_attack_a_spit" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{2b803efe-8ae0-4b08-a14f-fcae6875ca8e}",
+               "external_event_name" : "event:/llama_sfx/player_llama_attack_a_spit"
+            }
+         ],
+         "category" : "hero"
+      },
+      "BAE_player_llama_attack_a_windup" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{085d63fd-45bf-4581-a93a-f0fc318d2a9e}",
+               "external_event_name" : "event:/llama_sfx/player_llama_attack_a_windup"
+            }
+         ],
+         "category" : "hero"
+      },
+      "BAE_player_llama_jump" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{eb8298d3-2ed7-43f9-bfa9-9d17427ab1cc}",
+               "external_event_name" : "event:/llama_sfx/player_llama_jump"
+            }
+         ],
+         "category" : "hero"
+      },
+      "BAE_player_llama_jump_land" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{11f76e12-e847-4aae-80d2-e88d5fdd0861}",
+               "external_event_name" : "event:/llama_sfx/player_llama_jump_land"
+            }
+         ],
+         "category" : "hero"
+      },
+      "BAE_player_llama_dx_scream" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{920986cb-770f-4c78-938f-82bb06afa86a}",
+               "external_event_name" : "event:/llama_sfx/player_llama_dx_scream"
+            }
+         ],
+         "category" : "hero"
+      },
+      "BAE_player_llama_dx_scream_long" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{8f4dccdc-0f0e-4c07-9306-90084d4363a6}",
+               "external_event_name" : "event:/llama_sfx/player_llama_dx_scream_long"
+            }
+         ],
+         "category" : "hero"
+      },  
+      "BAE_player_llama_dx_scream_long_cancel" : {
+         "actions" : [
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/llama_sfx/player_llama_dx_scream_long"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_player_llama_dx_scream_long_interrupt" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{09b17e25-620f-4b5d-bf9c-9450b5562a6c}",
+               "external_event_name" : "event:/tu0/neutral_units/animals/player_llama/player_llama_dx_scream_long_interrupt"
+            },
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/llama_sfx/player_llama_dx_scream_long"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_player_llama_stop" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{ff116529-56f8-494b-bd26-e6a13128ae15}",
+               "external_event_name" : "event:/llama_sfx/player_llama_stop"
+            }
+         ],
+         "category" : "hero"
+      },
+      "BAE_cine_ll03_c01" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{aa6f7e37-5dfc-408a-be33-296fbe6afa5a}",
+               "external_event_name" : "event:/cinematics/ll03/cine_ll03_c01"
+            }
+         ],
+         "category" : "cinematic"
+      },
+      "BAE_cine_ll03_c01_end" : {
+         "actions" : [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_cine_ll03_c01_stop" : {
+         "actions" : [
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/cinematics/ll03/cine_ll03_c01",
+               "target" : "global"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_ll03_saved_game_load" : {
+         "actions" : [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_this_is_just_a_test" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{144dd080-6e50-44b4-af9a-ad363a76008a}",
+               "external_event_name" : "event:/marmot_horse_gallop"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "is_moving",
+               "param" : 1.0
+            }
+         ],
+         "category" : "passthrough"
+      }      
+   }
+}

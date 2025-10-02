@@ -1,0 +1,29 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+      "description": {
+        "identifier": "badger:buff_resistance_piglin_10",
+        "runtime_identifier": "badger:buff",
+        "is_summonable": true
+      },
+      "components": {
+        "badger:buff": {
+        },
+        "badger:modifier_resistance": {
+            "resistances": {
+              "melee": 0.50,
+              "ranged": 0.50,
+              "explosion": 0.50,
+              "piercing": 0.50,
+              "cavalry": 0.50,
+              "fire": 0.50,
+              "spore": 0.50,
+              "crush": 0.50,
+              "fall_damage": 0.50,
+              "player": 0.50,
+              "neutral": 0.50
+            }
+          }
+      }
+    }
+  }

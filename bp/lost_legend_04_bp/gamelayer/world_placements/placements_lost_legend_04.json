@@ -1,0 +1,1077 @@
+{
+    "settings": {
+        "seconds_per_played_faction_card": 0.25
+    },
+    "factions": [
+        // WORLD CENTER
+        {
+            "unique_card_id": "lost_legend_04_center_LL4_center",
+            "placement_name": "center",
+            "placement_type": "special",
+            "spawn_entity": "badger:world_center_locator",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "center"
+            ],
+            "placement_rules": [
+                {
+                    "game_start": {}
+                }
+            ]
+        },
+        // FIRST VILLAGE
+        {
+            "unique_card_id": "lost_legend_04_first_village",
+            "map_data": "badger:villager_culture_001",
+            "village_data": "badger:villager_village_001",
+            "placement_name": "first_village",
+            "placement_type": "village",
+            "add_to_poi_graph": true,
+            "allow_rivers_nearby": true,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "utopia_biome_village_stamp",
+                    "manual_height": true,
+                    "manual_height_range": [
+                        20,
+                        26
+                    ]
+                }
+            ],
+            "tags": [
+                "LL4",
+                "first_village"
+            ],
+            "jitter": 0.0,
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            0
+                        ],
+                        "distance_to_zero_score": 0,
+                        "tag_parent": "center",
+                        "weight": 100
+                    }
+                }
+            ]
+        },
+        // SECOND VILLAGE
+        {
+            "unique_card_id": "lost_legend_04_second_village",
+            "map_data": "badger:villager_culture_001",
+            "village_data": "badger:villager_village_001",
+            "placement_name": "second_village",
+            "placement_type": "village",
+            "add_to_poi_graph": true,
+            "allow_rivers_nearby": true,
+            "initial_villages": {
+                "medium": {
+                    "count": 1
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "utopia_biome_village_stamp",
+                    "manual_height": true,
+                    "manual_height_range": [
+                        20,
+                        26
+                    ]
+                }
+            ],
+            "tags": [
+                "LL4",
+                "second_village"
+            ],
+            "jitter": 0.0,
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 400,
+                        "block_z": -300
+                    }
+                }
+            ]
+        },
+        // THIRD VILLAGE
+        {
+            "unique_card_id": "lost_legend_04_third_village",
+            "map_data": "badger:villager_culture_001",
+            "village_data": "badger:villager_village_001",
+            "placement_name": "third_village",
+            "placement_type": "village",
+            "add_to_poi_graph": true,
+            "allow_rivers_nearby": true,
+            "initial_villages": {
+                "large": {
+                    "count": 1
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "utopia_biome_village_stamp",
+                    "manual_height": true,
+                    "manual_height_range": [
+                        20,
+                        26
+                    ]
+                }
+            ],
+            "tags": [
+                "LL4",
+                "third_village"
+            ],
+            "jitter": 0.0,
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 800,
+                        "block_z": 0
+                    }
+                }
+            ]
+        },
+        // FOURTH VILLAGE
+        {
+            "unique_card_id": "lost_legend_04_fourth_village",
+            "map_data": "badger:villager_culture_001",
+            "village_data": "badger:villager_village_001",
+            "placement_name": "fourth_village",
+            "placement_type": "village",
+            "add_to_poi_graph": true,
+            "allow_rivers_nearby": true,
+            "initial_villages": {
+                "vanguardA": {
+                    "count": 1
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "utopia_biome_village_stamp",
+                    "manual_height": true,
+                    "manual_height_range": [
+                        20,
+                        26
+                    ]
+                }
+            ],
+            "tags": [
+                "LL4",
+                "fourth_village"
+            ],
+            "jitter": 0.0,
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 1200,
+                        "block_z": 300
+                    }
+                }
+            ]
+        },
+        // FIFTH VILLAGE - CENTRAL
+        {
+            "unique_card_id": "lost_legend_04_fifth_village",
+            "map_data": "badger:villager_culture_001",
+            "village_data": "badger:villager_village_001",
+            "placement_name": "fifth_village",
+            "placement_type": "village",
+            "add_to_poi_graph": true,
+            "allow_rivers_nearby": true,
+            "initial_villages": {
+                "frontlineA": {
+                    "count": 1
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "utopia_biome_village_stamp",
+                    "manual_height": true,
+                    "manual_height_range": [
+                        20,
+                        26
+                    ]
+                }
+            ],
+            "tags": [
+                "LL4",
+                "fifth_village"
+            ],
+            "jitter": 0.0,
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 1600,
+                        "block_z": 0
+                    }
+                }
+            ]
+        },
+        //PIGLIN PORTAL
+        {
+            "unique_card_id": "lost_legend_04_piglin_portal",
+            "map_data": "badger:piglin_attack_faction",
+            "village_data": "badger:piglin_attack",
+            "placement_name": "piglin_portal",
+            "placement_type": "base",
+            "add_to_poi_graph": false,
+            "initial_villages": {
+                "large": {
+                    "count": 1,
+                    "invasion": 0
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "piglin_attack_outpost_01",
+                    "manual_height": true,
+                    "manual_height_range": [
+                        20,
+                        26
+                    ]
+                }
+            ],
+            "tags": [
+                "LL4",
+                "piglin_portal"
+            ],
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 0,
+                        "block_z": 150
+                    }
+                }
+            ]
+        },
+        // GRASSLANDS BIOME
+        {
+            "unique_card_id": "lost_legend_04_grasslands",
+            "placement_name": "grasslands",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "grasslands"
+            ],
+            "biome": {
+                "biome": "grasslands",
+                "total_pixels": 180,
+                "starting_pixels": 150,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            0
+                        ],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "third_village",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+         // Drylands BIOME
+        {
+            "unique_card_id": "lost_legend_04_drylands",
+            "placement_name": "drylands",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "drylands"
+            ],
+            "biome": {
+                "biome": "drylands",
+                "total_pixels": 30,
+                "starting_pixels": 25,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            50,
+                            100
+                        ],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "third_village",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+                 // Frostlands BIOME
+        {
+            "unique_card_id": "lost_legend_04_frostlands",
+            "placement_name": "frostlands",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "frostlands"
+            ],
+            "biome": {
+                "biome": "frostlands",
+                "total_pixels": 30,
+                "starting_pixels": 25,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            50,
+                            100
+                        ],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "third_village",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+        // forest BIOME
+        {
+            "unique_card_id": "lost_legend_04_forests",
+            "placement_name": "forest",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "forest"
+            ],
+            "biome": {
+                "biome": "forest",
+                "total_pixels": 30,
+                "starting_pixels": 25,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            50,
+                           100
+                        ],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "third_village",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+        // jungle BIOME
+        {
+            "unique_card_id": "lost_legend_04_jungle",
+            "placement_name": "jungle",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "jungle"
+            ],
+            "biome": {
+                "biome": "jungle",
+                "total_pixels": 30,
+                "starting_pixels": 25,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            50,
+                            100
+                        ],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "third_village",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+
+        // mountain BIOME
+        {
+        "unique_card_id": "lost_legend_04_mountain",
+        "placement_name": "mountain",
+        "placement_type": "biome",
+        "initial_villages": {
+            "small": {
+                "count": 1
+            }
+        },
+        "tags": [
+            "LL4",
+            "mountain"
+        ],
+        "biome": {
+            "biome": "mountain_parent_valleys",
+            "total_pixels": 30,
+            "starting_pixels": 25,
+            "spread_priority": 1
+        },
+        "placement_rules": [
+            {
+                "distance": {
+                    "chunk_distance_from_parent": [
+                        50,
+                        100
+                    ],
+                    "distance_to_zero_score": 20,
+                    "tag_parent": "third_village",
+                    "weight": 3
+                }
+            }
+        ]
+         },
+
+        // badlands BIOME
+        {
+            "unique_card_id": "lost_legend_04_badlands",
+            "placement_name": "badlands",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "badlands"
+            ],
+            "biome": {
+                "biome": "brokenlands",
+                "total_pixels": 30,
+                "starting_pixels": 25,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            50,
+                           100
+                        ],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "third_village",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+                //wetlands BIOME
+                {
+                    "unique_card_id": "lost_legend_04_wetlands",
+                    "placement_name": "wetlands",
+                    "placement_type": "biome",
+                    "initial_villages": {
+                        "small": {
+                            "count": 1
+                        }
+                    },
+                    "tags": [
+                        "LL4",
+                        "wetlands"
+                    ],
+                    "biome": {
+                        "biome": "wetlands",
+                        "total_pixels": 30,
+                        "starting_pixels": 25,
+                        "spread_priority": 1
+                    },
+                    "placement_rules": [
+                        {
+                            "distance": {
+                                "chunk_distance_from_parent": [
+                                    50,
+                                    100
+                                ],
+                                "distance_to_zero_score": 20,
+                                "tag_parent": "third_village",
+                                "weight": 3
+                            }
+                        }
+                    ]
+                },
+        //POI ANCHORS
+        {
+            "unique_card_id": "lost_legend_04_poi_anchor_1",
+            "placement_name": "poi_anchor_1",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_anchors"
+            ],
+            "biome": {
+                "biome": "generic",
+                "total_pixels": 1,
+                "starting_pixels": 1,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 230,
+                        "block_z": -560
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_poi_anchor_2",
+            "placement_name": "poi_anchor_2",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_anchors"
+            ],
+            "biome": {
+                "biome": "generic",
+                "total_pixels": 1,
+                "starting_pixels": 1,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 770,
+                        "block_z": -680
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_poi_anchor_3",
+            "placement_name": "poi_anchor_3",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_anchors"
+            ],
+            "biome": {
+                "biome": "grasslands",
+                "total_pixels": 1,
+                "starting_pixels": 1,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 1310,
+                        "block_z": -540
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_poi_anchor_4",
+            "placement_name": "poi_anchor_4",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_anchors"
+            ],
+            "biome": {
+                "biome": "generic",
+                "total_pixels": 1,
+                "starting_pixels": 1,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 280,
+                        "block_z": 420
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_poi_anchor_5",
+            "placement_name": "poi_anchor_5",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_anchors"
+            ],
+            "biome": {
+                "biome": "generic",
+                "total_pixels": 1,
+                "starting_pixels": 1,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 520,
+                        "block_z": 680
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_poi_anchor_6",
+            "placement_name": "poi_anchor_6",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_anchors"
+            ],
+            "biome": {
+                "biome": "generic",
+                "total_pixels": 1,
+                "starting_pixels": 1,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 910,
+                        "block_z": 680
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_poi_anchor_7",
+            "placement_name": "poi_anchor_7",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_anchors"
+            ],
+            "biome": {
+                "biome": "generic",
+                "total_pixels": 1,
+                "starting_pixels": 1,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "explicit": {
+                        "block_x": 1320,
+                        "block_z": 600
+                    }
+                }
+            ]
+        },
+        //FIRSTS 
+        {
+            "unique_card_id": "lost_legend_04_badger_ally_1_poi_deck",
+            "map_data": "badger:poi_ally_01_faction",
+            "village_data": "badger:poi_ally_01_village",
+            "placement_name": "ally_1",
+            "placement_type": "poi",
+            "add_to_poi_graph": false,
+            "allow_geology_nearby": false,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_firsts"
+            ],
+            // "biome": {
+            //     "biome": "generic",
+            //     "total_pixels": 10,
+            //     "starting_pixels": 1,
+            //     "spread_priority": 1
+            // },
+            "jitter": 0,
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "poi_ally_giantgolem_home_biome",
+                    "manual_height": false,
+                    "auto_rotate": false
+                }
+            ],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            1
+                        ],
+                        "distance_to_zero_score": 0,
+                        "tag_parent": "poi_anchor_4",
+                        "weight": 2
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_badger_ally_2_poi_deck",
+            "map_data": "badger:poi_ally_02_faction",
+            "village_data": "badger:poi_ally_02_village",
+            "placement_name": "ally_2",
+            "placement_type": "poi",
+            "add_to_poi_graph": false,
+            "allow_geology_nearby": false,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_firsts"
+            ],
+            // "biome": {
+            //     "biome": "generic",
+            //     "total_pixels": 10,
+            //     "starting_pixels": 1,
+            //     "spread_priority": 1
+            // },
+            "jitter": 0,
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "poi_ally_carriergolem_home_biome",
+                    "manual_height": false
+                }
+            ],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            1
+                        ],
+                        "distance_to_zero_score": 5,
+                        "tag_parent": "poi_anchor_5",
+                        "weight": 2
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_badger_ally_4_poi_deck",
+            "map_data": "badger:poi_ally_04_faction",
+            "village_data": "badger:poi_ally_04_village",
+            "placement_name": "ally_4",
+            "placement_type": "poi",
+            "add_to_poi_graph": false,
+            "allow_geology_nearby": false,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_firsts"
+            ],
+            // "biome": {
+            //     "biome": "drylands",
+            //     "total_pixels": 20,
+            //     "starting_pixels": 1,
+            //     "spread_priority": 1
+            // },
+            "jitter": 0,
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "poi_ally_shieldgolem_home_biome",
+                    "manual_height": false,
+                    "manual_height_range": [
+                        24,
+                        25
+                    ],
+                    "auto_rotate": false
+                }
+            ],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            1
+                        ],
+                        "distance_to_zero_score": 5,
+                        "tag_parent": "poi_anchor_6",
+                        "weight": 2
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_badger_ally_5_poi_deck",
+            "map_data": "badger:poi_ally_05_faction",
+            "village_data": "badger:poi_ally_05_village",
+            "placement_name": "ally_5",
+            "placement_type": "poi",
+            "add_to_poi_graph": false,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": [
+                "LL4",
+                "poi_firsts"
+            ],
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "poi_ally_rangedgolem_home_biome",
+                    "manual_height": true,
+                    "manual_height_range": [
+                        43,
+                        45
+                    ],
+                    "auto_rotate": false
+                }
+            ],
+            // "biome": {
+            //     "biome": "brokenlands",
+            //     "total_pixels": 20,
+            //     "starting_pixels": 1,
+            //     "spread_priority": 1
+            // },
+            "jitter": 0,
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            1
+                        ],
+                        "distance_to_zero_score": 5,
+                        "tag_parent": "poi_anchor_7",
+                        "weight": 2
+                    }
+                }
+            ]
+        },
+        //POI TOWERS
+        {
+            "unique_card_id": "lost_legend_04_badger_poi_tower_01",
+            "map_data": "badger:poi_tower_faction_01",
+            "village_data": "badger:poi_tower_village_01",
+            "placement_name": "poi_tower_1",
+            "placement_type": "poi",
+            "add_to_poi_graph": false,
+            "allow_geology_nearby": false,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            // "biome": {
+            //     "biome": "generic",
+            //     "total_pixels": 20,
+            //     "starting_pixels": 1,
+            //     "spread_priority": 0
+            // },
+            "tags": [
+                "LL4",
+                "poi_towers"
+            ],
+            "jitter": 0,
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "poi_tower_01_biome",
+                    "manual_height": false
+                }
+            ],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            1
+                        ],
+                        "distance_to_zero_score": 5,
+                        "tag_parent": "poi_anchor_1",
+                        "weight": 2
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_badger_poi_tower_02",
+            "map_data": "badger:poi_tower_faction_02",
+            "village_data": "badger:poi_tower_village_02",
+            "placement_name": "poi_tower_2",
+            "placement_type": "poi",
+            "add_to_poi_graph": false,
+            "allow_geology_nearby": false,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            // "biome": {
+            //     "biome": "frostlands",
+            //     "total_pixels": 20,
+            //     "starting_pixels": 1,
+            //     "spread_priority": 0
+            // },
+            "tags": [
+                "LL4",
+                "poi_towers"
+            ],
+            "jitter": 0,
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "poi_tower_01_biome",
+                    "manual_height": false
+                }
+            ],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            1
+                        ],
+                        "distance_to_zero_score": 5,
+                        "tag_parent": "poi_anchor_2",
+                        "weight": 2
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "lost_legend_04_badger_poi_tower_04",
+            "map_data": "badger:poi_tower_faction_04",
+            "village_data": "badger:poi_tower_village_04",
+            "placement_name": "poi_tower_4",
+            "placement_type": "poi",
+            "add_to_poi_graph": false,
+            "allow_geology_nearby": false,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            // "biome": {
+            //     "biome": "generic",
+            //     "total_pixels": 20,
+            //     "starting_pixels": 1,
+            //     "spread_priority": 0
+            // },
+            "tags": [
+                "LL4",
+                "poi_towers"
+            ],
+            "jitter": 0,
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "poi_tower_01_biome",
+                    "manual_height": false
+                }
+            ],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [
+                            0,
+                            1
+                        ],
+                        "distance_to_zero_score": 5,
+                        "tag_parent": "poi_anchor_3",
+                        "weight": 2
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,125 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:spawner_skeleton",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Spawner",
+      "type": "LL5"
+    },
+    "components": {
+      "badger:buildable_presentation": {
+        "icon": "structure_spawner_skeleton",
+        "tooltip_title": "structures.spawner.skeleton.name",
+        "tactical_description": "structures.spawner_skeleton.tactical_description",
+        "tooltip_description": "lost_legend_05.spawner.skeleton.description",
+        "buildable_category": "mobs",
+        "sort_order": 1510
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "spawner_skeleton",
+        "build_time": 1,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end",
+        "buildable_placed_player_trigger": "on_building_spawner_skeleton"
+      },
+      "badger:buildable_requirement": {
+        "unlock": [
+          {
+            "item": "unlock_spawner_skeleton",
+            "amount": 1
+          }
+        ],
+        "recipe": [
+          {
+            "item": "xp_common",
+            "amount": 1
+          }
+        ],
+        "ticket_cost": [
+          {
+            "ticket": "build",
+            "amount": 1
+          }
+        ],
+        "invalid_blocks": [],
+        "invalid_block_tags": [
+          "water",
+          "lava",
+          "netherrack",
+          "gatherable_denether",
+          "piglin_base_not_buildable",
+          "barrier",
+          "world_hazard"
+        ]
+      },
+      "badger:buildable_spawner": {
+        "types": [
+          {
+            "type": "badger:mob_skeleton",
+            "percentage": 1
+          }
+        ],
+        "cap": 15,
+        "batch": 15,
+        "rate": 0,
+        "max_radius": 5,
+        "max_height_difference": 4,
+        "disable_wander": true,
+        "enable_recall": true,
+        "requires_input": true,
+        "has_spawn_cost": true
+      },
+      "badger:text_markup_icon_name": {
+        "name": "key.item.skeletonSpawner"
+      },
+      "badger:culture": {
+        "base_culture_a": 0
+      },
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "player_buildable",
+          "spawner",
+          "skeletonspawner",
+          "tier2PlayerStructure"
+        ]
+      },
+      "badger:waypoint_marker": {
+        "path": "waypoint_spawner_skeleton",
+        "label": "structures.spawner.skeleton.name",
+        "priority": 0
+      },
+      "badger:template": [
+        "badger:template_spawner",
+        "badger:template_structure_player"
+      ],
+      "badger:buildable_replace": {},
+      "badger:village_influence": {
+        "amount": 10
+      },
+      "badger:hud_message_proximity": {
+        "messages": [
+          {
+            "range": 6.0,
+            "hud_message_id": "spawner_cap_limit_reached",
+            "cooldown_seconds": 1.0,
+            "hud_message_args": [],
+            "filter": {
+              "include": [
+                "player"
+              ],
+              "exclude": [],
+              "alliance_rule_filter": "friendly"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

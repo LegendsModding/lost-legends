@@ -1,0 +1,617 @@
+{
+  "buildable_cards": [
+    {
+      "unique_card_id": "lost_legend_08_buildable_reward_platform",
+      "cost": 0,
+      "tags": [
+        "RewardPlatform"
+      ],
+      "buildable": "badger:ll8_reward_platform"
+    },
+    {
+      "unique_card_id": "lost_legend_08_cine_ll08_stage01",
+      "cost": 0,
+      "tags": [
+        "cine_ll08_stage01"
+      ],
+      "buildable": "badger:cine_ll08_stage01"
+    },
+    {
+      "unique_card_id": "lost_legend_08_buildable_utility_chest",
+      "cost": 0,
+      "tags": [
+        "UtilityChest"
+      ],
+      "buildable": "badger:ll8_chest_utility"
+    },
+    {
+      "unique_card_id": "lost_legend_08_buildable_defense_platform",
+      "cost": 0,
+      "tags": [
+        "DefenseChest"
+      ],
+      "buildable": "badger:ll8_chest_defense"
+    },
+    {
+      "unique_card_id": "lost_legend_08_buildable_combat_platform",
+      "cost": 0,
+      "tags": [
+        "CombatChest"
+      ],
+      "buildable": "badger:ll8_chest_combat"
+    },
+    {
+      "unique_card_id": "lost_legend_08_buildable_exit_platform",
+      "cost": 0,
+      "tags": [
+        "ExitChest"
+      ],
+      "buildable": "badger:ll8_chest_exit"
+    },
+    {
+      "unique_card_id": "lost_legend_08_static_spawner_stone_golem",
+      "cost": 0,
+      "tags": [
+        "StaticStoneGolemSpawner"
+      ],
+      "buildable": "badger:spawner_stone_golem"
+    },
+    {
+      "unique_card_id": "lost_legend_08_static_spawner_wood_golem",
+      "cost": 0,
+      "tags": [
+        "StaticArrowGolemSpawner"
+      ],
+      "buildable": "badger:spawner_wood_golem"
+    },
+    {
+      "unique_card_id": "lost_legend_08_static_spawner_cavalry_golem",
+      "cost": 0,
+      "tags": [
+        "StaticCavalryGolemSpawner"
+      ],
+      "buildable": "badger:spawner_cavalry_golem"
+    },
+    {
+      "unique_card_id": "lost_legend_08_static_spawner_support_golem",
+      "cost": 0,
+      "tags": [
+        "StaticSupportGolemSpawner"
+      ],
+      "buildable": "badger:spawner_support_golem"
+    },
+    {
+      "unique_card_id": "lost_legend_08_static_spawner_zombie",
+      "cost": 0,
+      "tags": [
+        "StaticZombieSpawner"
+      ],
+      "buildable": "badger:spawner_zombie"
+    },
+    {
+      "unique_card_id": "lost_legend_08_static_spawner_skeleton",
+      "cost": 0,
+      "tags": [
+        "StaticSkeletonSpawner"
+      ],
+      "buildable": "badger:spawner_skeleton"
+    },
+    {
+      "unique_card_id": "lost_legend_08_static_spawner_creeper",
+      "cost": 0,
+      "tags": [
+        "StaticCreeperSpawner"
+      ],
+      "buildable": "badger:spawner_creeper"
+    },
+    {
+      "unique_card_id": "lost_legend_08_static_spawner_vindicator",
+      "cost": 0,
+      "tags": [
+        "StaticVindicatorSpawner"
+      ],
+      "buildable": "badger:spawner_vindicator"
+    },
+    {
+      "unique_card_id": "lost_legend_08_finish_button",
+      "cost": 0,
+      "tags": [
+        "FinishButton"
+      ],
+      "buildable": "badger:finish_button"
+    }
+  ],
+  "tag_cards": [
+    {
+      "unique_card_id": "legend_08_north_tower",
+      "cost": 0,
+      "tags": [
+        "northtower"
+      ],
+      "tag": "northtower"
+    },
+    {
+      "unique_card_id": "legend_08_southeast_tower",
+      "cost": 0,
+      "tags": [
+        "southeasttower"
+      ],
+      "tag": "southeasttower"
+    },
+    {
+      "unique_card_id": "legend_08_southwest_tower",
+      "cost": 0,
+      "tags": [
+        "southwesttower"
+      ],
+      "tag": "southwesttower"
+    },
+    {
+      "unique_card_id": "legend_08_do_not_attack",
+      "cost": 0,
+      "tags": [
+        "donotattack"
+      ],
+      "tag": "donotattack"
+    },
+    {
+      "unique_card_id": "legend_08_tag_player_start",
+      "cost": 0,
+      "tags": [
+        "PlayerStart"
+      ],
+      "tag": "PlayerStart"
+    },
+    {
+      "unique_card_id": "legend_08_tag_wave_spawn",
+      "cost": 0,
+      "tags": [
+        "WaveSpawner"
+      ],
+      "tag": "WaveSpawner"
+    },
+    {
+      "unique_card_id": "legend_08_tag_next_wave_target",
+      "cost": 0,
+      "tags": [
+        "NextWaveTarget"
+      ],
+      "tag": "NextWaveTarget"
+    },
+    {
+      "unique_card_id": "legend_08_tag_center_area",
+      "cost": 0,
+      "tags": [
+        "CenterArea"
+      ],
+      "tag": "CenterArea"
+    },
+    {
+      "unique_card_id": "legend_08_tag_ring_0",
+      "cost": 0,
+      "tags": [
+        "Ring0"
+      ],
+      "tag": "Ring0"
+    },
+    {
+      "unique_card_id": "legend_08_tag_ring_1",
+      "cost": 0,
+      "tags": [
+        "Ring1"
+      ],
+      "tag": "Ring1"
+    },
+    {
+      "unique_card_id": "legend_08_tag_ring_2",
+      "cost": 0,
+      "tags": [
+        "Ring2"
+      ],
+      "tag": "Ring2"
+    },
+    {
+      "unique_card_id": "legend_08_tag_ring_3",
+      "cost": 0,
+      "tags": [
+        "Ring3"
+      ],
+      "tag": "Ring3"
+    },
+    {
+      "unique_card_id": "legend_08_tag_ring_4",
+      "cost": 0,
+      "tags": [
+        "Ring4"
+      ],
+      "tag": "Ring4"
+    },
+    {
+      "unique_card_id": "legend_08_tag_ring_5",
+      "cost": 0,
+      "tags": [
+        "Ring5"
+      ],
+      "tag": "Ring5"
+    },
+    {
+      "unique_card_id": "legend_08_tag_piglins_north",
+      "cost": 0,
+      "tags": [
+        "NorthPiglins"
+      ],
+      "tag": "NorthPiglins"
+    },
+    {
+      "unique_card_id": "legend_08_tag_piglins_west",
+      "cost": 0,
+      "tags": [
+        "WestPiglins"
+      ],
+      "tag": "WestPiglins"
+    },
+    {
+      "unique_card_id": "legend_08_tag_piglins_south",
+      "cost": 0,
+      "tags": [
+        "SouthPiglins"
+      ],
+      "tag": "SouthPiglins"
+    }
+  ],
+  "zones_cards": [
+    {
+        "unique_card_id": "eastDistrictCenter",
+        "cost": 0,
+        "number_of_zones": 1,
+        "tags": ["eastDistrictCenter"]
+    },
+    {
+        "unique_card_id": "westDistrictCenter",
+        "cost": 0,
+        "number_of_zones": 1,
+        "tags": ["westDistrictCenter"]
+    }
+  ],
+  "zone_tag_cards": [
+    {
+      "unique_card_id": "lost_legend_08_east_district_zone",
+      "cost": 0,
+      "tags": [
+        "eastDistrictCenter"
+      ],
+      "zone_tag": "eastDistrictCenter"
+    },
+    {
+      "unique_card_id": "lost_legend_08_west_district_zone",
+      "cost": 0,
+      "tags": [
+        "westDistrictCenter"
+      ],
+      "zone_tag": "westDistrictCenter"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_center_area",
+      "cost": 0,
+      "tags": [
+        "CenterArea"
+      ],
+      "zone_tag": "CenterArea"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_finish_zone",
+      "cost": 0,
+      "tags": [
+        "FinishZone"
+      ],
+      "zone_tag": "FinishZone"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_ring_0",
+      "cost": 0,
+      "tags": [
+        "Ring0"
+      ],
+      "zone_tag": "Ring0"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_ring_1",
+      "cost": 0,
+      "tags": [
+        "Ring1"
+      ],
+      "zone_tag": "Ring1"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_ring_2",
+      "cost": 0,
+      "tags": [
+        "Ring2"
+      ],
+      "zone_tag": "Ring2"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_ring_3",
+      "cost": 0,
+      "tags": [
+        "Ring3"
+      ],
+      "zone_tag": "Ring3"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_ring_4",
+      "cost": 0,
+      "tags": [
+        "Ring4"
+      ],
+      "zone_tag": "Ring4"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_ring_5",
+      "cost": 0,
+      "tags": [
+        "Ring5"
+      ],
+      "zone_tag": "Ring5"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_inside_arena",
+      "cost": 0,
+      "tags": [
+        "InsideArena"
+      ],
+      "zone_tag": "InsideArena"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_north_piglins",
+      "cost": 0,
+      "tags": [
+        "NorthPiglins"
+      ],
+      "zone_tag": "NorthPiglins"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_south_piglins",
+      "cost": 0,
+      "tags": [
+        "SouthPiglins"
+      ],
+      "zone_tag": "SouthPiglins"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_east_piglins",
+      "cost": 0,
+      "tags": [
+        "WestPiglins"
+      ],
+      "zone_tag": "WestPiglins"
+    },
+    {
+      "unique_card_id": "lost_legend_08_zone_reward_area",
+      "cost": 0,
+      "tags": [
+        "RewardArea"
+      ],
+      "zone_tag": "RewardArea"
+    }
+  ],
+  "zone_filter_cards": [
+    {
+        "unique_card_id": "east_district_center_filter",
+        "cost": 0,
+        "tags": ["eastDistrictCenter"],
+        "zone_filter": "eastDistrictCenter",
+        "exclude": false
+    },
+    {
+        "unique_card_id": "west_district_center_filter",
+        "cost": 0,
+        "tags": ["westDistrictCenter"],
+        "zone_filter": "westDistrictCenter",
+        "exclude": false
+    },
+    {
+        "unique_card_id": "east_district_filter",
+        "cost": 0,
+        "tags": ["eastDistrictFilter"],
+        "zone_filter": "eastDistrictFilter",
+        "exclude": false
+    },
+    {
+        "unique_card_id": "west_district_filter",
+        "cost": 0,
+        "tags": ["westDistrictFilter"],
+        "zone_filter": "westDistrictFilter",
+        "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_center_area",
+      "cost": 0,
+      "tags": [
+        "CenterArea"
+      ],
+      "zone_filter": "CenterArea",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_finish_zone",
+      "cost": 0,
+      "tags": [
+        "FinishZone"
+      ],
+      "zone_filter": "FinishZone",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_ring_0",
+      "cost": 0,
+      "tags": [
+        "Ring0"
+      ],
+      "zone_filter": "Ring0",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_ring_1",
+      "cost": 0,
+      "tags": [
+        "Ring1"
+      ],
+      "zone_filter": "Ring1",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_ring_2",
+      "cost": 0,
+      "tags": [
+        "Ring2"
+      ],
+      "zone_filter": "Ring2",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_ring_3",
+      "cost": 0,
+      "tags": [
+        "Ring3"
+      ],
+      "zone_filter": "Ring3",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_ring_4",
+      "cost": 0,
+      "tags": [
+        "Ring4"
+      ],
+      "zone_filter": "Ring4",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_ring_5",
+      "cost": 0,
+      "tags": [
+        "Ring5"
+      ],
+      "zone_filter": "Ring5",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_inside_arena",
+      "cost": 0,
+      "tags": [
+        "InsideArena"
+      ],
+      "zone_filter": "InsideArena",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_reward_area",
+      "cost": 0,
+      "tags": [
+        "RewardArea"
+      ],
+      "zone_filter": "RewardArea",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_north_piglins",
+      "cost": 0,
+      "tags": [
+        "NorthPiglins"
+      ],
+      "zone_filter": "NorthPiglins",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_west_piglins",
+      "cost": 0,
+      "tags": [
+        "WestPiglins"
+      ],
+      "zone_filter": "WestPiglins",
+      "exclude": false
+    },
+    {
+      "unique_card_id": "lost_legend_08_filter_south_piglins",
+      "cost": 0,
+      "tags": [
+        "SouthPiglins"
+      ],
+      "zone_filter": "SouthPiglins",
+      "exclude": false
+    }
+  ],
+  "placement_preference_cards": [
+    {
+      "unique_card_id": "distance_from_district_start_LL8_district_range",
+      "cost": 0,
+      "tags": [
+          "LL8_dfds_district_range"
+      ],
+      "placement_preference": "distance_from_district_start",
+      "distance_from_district_start": [100, 105],
+      "distance_to_zero_score": [10 , 10]
+    },
+    {
+      "unique_card_id": "LL8placeInDirectionNorthWithRectangleBrush15",
+      "cost": 0,
+      "tags": [
+        "LL8placeInDirectionNorthWithRectangleBrush15"
+      ],
+      "placement_preference": "rectangle_brush",
+      "direction_angle": 263,
+      "rectangle_width": 20
+    },
+    {
+      "unique_card_id": "LL8placeInDirectionNorthWithWedgeBrush",
+      "cost": 0,
+      "tags": [
+        "LL8placeInDirectionNorthWithWedgeBrush"
+      ],
+      "placement_preference": "wedge_brush",
+      "direction_angle": 250,
+      "wedge_angle": 30
+    },
+    {
+      "unique_card_id": "LL8placeInDirectionEastSouthEastWithWedgeBrush",
+      "cost": 0,
+      "tags": [
+        "LL8placeInDirectionEastSouthEastWithWedgeBrush"
+      ],
+      "placement_preference": "wedge_brush",
+      "direction_angle": 150,
+      "wedge_angle": 30
+    },
+    {
+      "unique_card_id": "LL8placeInDirectionWestSouthWestWithWedgeBrush",
+      "cost": 0,
+      "tags": [
+        "LL8placeInDirectionWestSouthWestWithWedgeBrush"
+      ],
+      "placement_preference": "wedge_brush",
+      "direction_angle": 30,
+      "wedge_angle": 30
+    }
+  ],
+  "district_cards": [
+    {
+        "unique_card_id": "east_district",
+        "cost": 0,
+        "tags": ["eastDistrict"],
+        "district": "eastDistrict"
+    },
+    {
+        "unique_card_id": "west_district",
+        "cost": 0,
+        "tags": ["westDistrict"],
+        "district": "westDistrict"
+    },
+    {
+        "unique_card_id": "lost_legend_08_finish_district",
+        "cost": 0,
+        "tags": ["FinishDistrict"],
+        "district": "FinishDistrict"
+    }
+  ]
+}

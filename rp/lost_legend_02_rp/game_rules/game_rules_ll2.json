@@ -1,0 +1,10 @@
+{
+  "defaults": {
+    "usedlctelemetry": true,
+    "useactiontelemetry": false
+  },
+  "badger:template": {
+    "parent": "game_rules",
+    "game_mode": "lost_legend_02"
+  }
+}

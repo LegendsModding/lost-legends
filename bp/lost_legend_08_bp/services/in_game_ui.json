@@ -1,0 +1,96 @@
+{
+  "badger:in_game_ui": {
+    "badger:template": {
+      "parent": "badger:in_game_ui",
+      "game_mode": "lost_legend_08"
+    },
+    "toolbar_items": [
+      {
+        // resourcing
+        "toolbar_id": "resourcing",
+        "initial_hotbar_items": []
+      },
+      {
+        // combat
+        "toolbar_id": "mobs",
+        "initial_hotbar_items": []
+      },
+      {
+        // structure
+        "toolbar_id": "utility",
+        "initial_hotbar_items": []
+      },
+      {
+        // village
+        "toolbar_id": "village",
+        "initial_hotbar_items": []
+      }
+    ],
+    "unit_direct_categories": [
+      "unit_direct_frontline_category",
+      "unit_direct_ranged_category",
+      "unit_direct_special_category",
+      "unit_direct_support_group_category"
+    ],
+    "unit_direct_toolbar_items": [
+      {
+        // melee
+        "toolbar_id": "unit_direct_frontline_category",
+        "initial_hotbar_items": [
+          "unit_direct_mob",
+          "unit_direct_frontline",
+          "unit_direct_stone_golem",
+          "unit_direct_zombie"
+        ]
+      },
+      {
+        // ranged
+        "toolbar_id": "unit_direct_ranged_category",
+        "initial_hotbar_items": [
+          "unit_direct_mob",
+          "unit_direct_ranged",
+          "unit_direct_wood_golem",
+          "unit_direct_skeleton"
+        ]
+      },
+      {
+        // special
+        "toolbar_id": "unit_direct_special_category",
+        "initial_hotbar_items": [
+          "unit_direct_mob",
+          "unit_direct_special",
+          "unit_direct_cavalry_golem",
+          "unit_direct_creeper"
+      ]
+      },
+      {
+        // support
+        "toolbar_id": "unit_direct_support_group_category",
+        "initial_hotbar_items": [
+          "unit_direct_mob",
+          "unit_direct_support_group",
+          "unit_direct_support"
+        ]
+      }
+    ],
+    "hud_initial_visible_elements": [
+      "hud_hearts",
+      "hud_compass",
+      "hud_toolbar",
+      "hud_hotbar",
+      "hud_quickslot",
+      "hud_spawner_bar_flames",
+      "hud_spawner_bar_spawners",
+      // "hud_spawner_bar_build_allays",
+      // "hud_spawner_bar_gather_allays",
+      // "hud_map",
+      "hud_face_buttons",
+      "hud_resource_bar_core",
+      "hud_resource_bar_other",
+      "hud_objective_health_bars",
+      "hud_global_timer",
+      // "songbook",
+      "hud_lives_counter"
+    ]
+  }
+}

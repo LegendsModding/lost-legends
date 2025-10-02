@@ -1,0 +1,10 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "components": {
+    },
+    "description": {
+        "identifier": "badger:ll07_new_respawn_point"
+    }
+  }
+}

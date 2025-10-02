@@ -1,0 +1,66 @@
+{
+   "format_version" : "1.10.0",
+   "particle_effect" : {
+      "description" : {
+         "identifier" : "badger:fx_proj_redstone_impact_smoke_ring_ice",
+         "basic_render_parameters" : {
+            "materials_list" : [ "mat_badger_fx_blend_ramp_smoke_fp_light_blue02" ]
+         },
+         "optimizations" : {
+            "do_not_spawn_distance" : 1000.0
+         }
+      },
+      "components" : {
+         "badger:emitter_shape_cylinder" : {
+            "arc_offset" : 90.0,
+            "emission_mode" : "base",
+            "length" : 10.0,
+            "offset" : [ 0.0, 0.25, 0.0 ],
+            "radius" : 3.0,
+            "vertical_angle" : 90.0
+         },
+         "badger:particle_appearance_billboard" : {
+            "size" : [ 2.0, 2.0 ],
+            "initial_scale" : [ 1.0, 2.0 ],
+            "facing_camera_mode" : "rotate_xyz",
+            "flipbook" : {
+               "layout" : {
+                  "columns_count" : 12,
+                  "frame_end" : 11,
+                  "frame_iteration" : "row",
+                  "row_index" : [ 0, 3 ],
+                  "rows_count" : 4
+               },
+               "time_integration" : {
+                  "cycles_count" : 1
+               }
+            }
+         },
+         "minecraft:emitter_lifetime_once" : {
+            "active_time" : 3.0
+         },
+         "minecraft:emitter_rate_instant" : {
+            "num_particles" : 70.0
+         },
+         "minecraft:particle_appearance_tinting" : {
+            "base_color" : [ 0.648, 0.872, 0.964, 1.0 ]
+         },
+         "minecraft:particle_initial_speed" : 9.5,
+         "minecraft:particle_initial_spin" : {
+            "rotation" : "Math.random(-10, 10)",
+            "rotation_rate" : 10.0
+         },
+         "minecraft:particle_lifetime_expression" : {
+            "max_lifetime" : "Math.random(0.5,1.25)"
+         },
+         "minecraft:particle_motion_dynamic" : {
+            "linear_acceleration" : [
+               0.0,
+               "(query.particle_normalized_age < 0.2) ? 0 : query.particle_normalized_age",
+               0.0
+            ],
+            "linear_drag_coefficient" : 1.0
+         }
+      }
+   }
+}

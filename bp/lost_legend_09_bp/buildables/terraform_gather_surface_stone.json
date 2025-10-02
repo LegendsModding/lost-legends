@@ -1,0 +1,61 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:terraform_gather_surface_stone",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": false
+    },
+    "components": {
+      "badger:buildable_presentation": {
+        "icon": "terraform_gather_surface_stone",
+        "tooltip_title": "terraform.gather.surface.stone.name",
+        "tactical_description": "terraform.gather.surface.stone.tactical_description",
+        "tooltip_description": "terraform.gather.surface.stone.description",
+        "ping_message": "stone",
+        "buildable_category": "resourcing",
+        "sort_order": 1100,
+        "height_offset": 1
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "terraform_gather_surface_stone",
+        "build_time": 0,
+        "buildable_placed_player_trigger": "on_building_terraform_gather_surface_stone",
+        "construction_end_trigger": "on_construction_end",
+        "silence_destroyed_trigger_when_killed": true
+      },
+      "badger:buildable_requirement": {
+        "exclusive_zone_alliance_rule": "enemy",
+        "ticket_cost": [
+          {
+            "ticket": "gather",
+            "amount": 1
+          }
+        ],
+        "unlock": [
+          {
+            "item": "gather_stone",
+            "amount": 1
+          }
+        ],
+        "invalid_block_tags": [
+          "water",
+          "lava",
+          "netherrack",
+          "gatherable_denether",
+          "piglin_base_not_buildable"
+        ],
+        "invalid_block_snaptoground": true
+      },
+      "badger:core_resource_consumer": {
+        "material_category": [
+          "stone_deco",
+          "gatherable_stone_sml",
+          "stone",
+          "no_resources_stone_no_surface_clear"
+        ]
+      },
+      "badger:template": "badger:template_terraform_gather_surface"
+    }
+  }
+}

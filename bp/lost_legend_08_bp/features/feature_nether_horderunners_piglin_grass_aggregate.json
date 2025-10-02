@@ -1,0 +1,17 @@
+{
+
+  "format_version": "1.13.0",
+
+  "code:place_aggregated": {
+    "description": {
+      "identifier": "badger:feature_nether_horderunners_piglin_grass_aggregate"
+    },
+
+    "features": [
+      "badger:feature_block_hazard_bramble",
+      "badger:feature_block_hazard_bramble_var01", 
+      "badger:feature_block_hazard_bramble_var02"
+    ]
+    
+  }
+}

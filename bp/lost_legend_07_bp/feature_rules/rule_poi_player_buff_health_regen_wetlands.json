@@ -1,0 +1,41 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "badger:rule_poi_player_buff_health_regen_wetlands",
+      "places_feature": "badger:feature_buff_poi_health_01_aggregate"
+    },
+    "conditions": {
+      "enabled": true,
+      "placement_pass": 4,
+      "minecraft:biome_filter": [
+        {
+          "test": "has_biome_tag",
+          "operator": "==",
+          "value": "wetlands"
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": 0,
+      "scatter_chance": 2,
+      "early_out": "q.water_distance(v.scatteredx, v.scatteredz) <= 1",
+      "coordinate_eval_order": "xzy",
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "y": "q.heightmap(v.worldx, v.worldz)"
+    }
+  }
+}

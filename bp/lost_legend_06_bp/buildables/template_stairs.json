@@ -1,0 +1,88 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:template_stairs",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": false
+    },
+    "mushroom_data": {
+      "function": "Template",
+      "type": "LL6"
+    },
+    "components": {
+      "badger:culture": {
+        "base_culture_a": 0
+      },
+      "badger:reports_buildable_state": {
+        "reports_state": "building"
+      },
+      "badger:template": [
+        "badger:component_block_damage_default"
+      ],
+      "badger:buildable_requirement": {
+        "recipe": [
+          {
+            "item": "wood",
+            "amount": 1
+          }
+        ],
+        "ticket_cost": [
+          {
+            "ticket": "build",
+            "amount": 1
+          }
+        ],
+		    "invalid_blocks": [],
+        "invalid_block_tags": [
+          "water",
+          "lava",
+          "world_hazard"
+        ],
+        "multistep_ground_intersect_depth": 0
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "stairs_wood",
+        "build_time": 0.25,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end"
+      },
+      "badger:damage_receiver": {
+        "shape": {
+          "type": "box",
+          "width": 11,
+          "height": 1,
+          "length": 1
+        },
+        "damage_resistances": {
+          "explosion": 0.8
+        }
+      },
+      "badger:multistep_buildable": {
+        "auto_place_start": false,
+        "segments":{
+          "buildable": "badger:stairs_wood_panel"
+        },
+        "style": "floating_follow_terrain",
+        "max_slope": 1,
+        "placement_cursor_range": 300,
+        "max_segments": 50,
+        "shared_health_group_size": 4
+      },
+      "badger:buildable_destruction": {
+        "particle_effect": "badger:fx_destruction_generic"
+      },
+      "badger:health": {
+        "max_health": 500
+      },
+      "badger:tags": {
+        "tags": [
+          "stairs"
+        ]
+      },
+      "badger:loot": {
+        "table": "common_structure"
+      }
+    }
+  }
+}

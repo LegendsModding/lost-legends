@@ -1,0 +1,212 @@
+ /* Priority values (see TextPacket::DisplayPriority in C++)
+        -3 = CHAT (ie. message log -- middle left)
+        -2 = HIDDEN
+        0 = low (top left)
+        1 = medium (top left)
+        2 = high (center screen)
+        3 = compass (ie. biome names - used only in C++)
+        4 = tutorial (bottom right)
+        5 = error (center screen)
+        6 = onboarding (middle right)
+        7 = songbook (attached to songbook icon top left)
+        8 = map (attached to map icon top left)
+  */
+  {
+    "badger:hud_text_messages": {
+        "badger:template": {
+            "parent": "badger:hud_text_messages",
+            "game_mode": "lost_legend_05"
+        },
+        "messages": {
+            "spawner_cap_limit_reached": {
+                "message": "messages.spawner_cap_limit_reached",
+                "priority": 5,
+                "display_time": 5,
+                "audio_event": "BAE_ui_hud_error"
+            },
+            "resource_discovered": {
+                "message": "messages.resource_discovered.description",
+                "title": "messages.resource_discovered.title",
+                "priority": -2,
+                "display_time": 0.0
+            },
+            "unlock_recipe": {
+                "message": "messages.recipe_unlocked.description",
+                "icon_path": "messages/notif_songbook.png",
+                "priority": -2,
+                "display_time": 0.0
+            },
+            "resource_depleted": {
+                "message": "messages.resource_depleted.description",
+                "title": "Depleted Resource!",
+                "priority": -2,
+                "display_time": 5.0,
+                "audio_event": "BAE_ui_hud_biggest_banner_neg"
+            },
+            "l5_hud_objective": {
+                "title": "lost_legend_05.objective.title",
+                "message": "lost_legend_05.objective.message",
+                "priority": 6,
+                "display_time": 12.0,
+                "persist": false
+            },
+            "l5_spawnReminder": {
+                "title": "lost_legend_05.reminder.title",
+                "message": "lost_legend_05.spawnReminder",
+                "priority": 4,
+                "display_time": 10.0,
+                "persist": false
+            },
+            "l5_swordReminder": {
+                "title": "lost_legend_05.swordReminder.title",
+                "message": "lost_legend_05.swordReminder",
+                "priority": 6,
+                "display_time": 10.0,
+                "persist": false
+            },
+            "l5_respawnTrouble": {
+                "title": "lost_legend_05.trouble.title",
+                "message": "lost_legend_05.trouble.message",
+                "priority": 6,
+                "display_time": 10.0,
+                "persist": false
+            },
+            "l5_spawn_warning": {
+                "title": "lost_legend_05.noSpawnsWarning.title",
+                "message": "lost_legend_05.noSpawnsWarning",
+                "priority": 6,
+                "display_time": 10.0,
+                "persist": false,
+                "is_alert": true
+            },
+            "l5_respawnResourcesReminder": {
+                "title": "lost_legend_05.respawnResourcesReminder.title",
+                "message": "lost_legend_05.respawnResourcesReminder",
+                "priority": 6,
+                "display_time": 6.0,
+                "persist": false,
+                "is_alert": true
+            },
+            "l5_instructions": {
+                "title": "lost_legend_05.instructions.title",
+                "message": "lost_legend_05.instructions.message",
+                "priority": 6,
+                "display_time": 15.0,
+                "persist": false,
+                "audio_event": "BAE_ui_hud_chat_pos"
+            },
+            "l5_hud_current_chamber": {
+                "title": "lost_legend_05.currentChamber.title",
+                "message": "lost_legend_05.currentChamber.message",
+                "priority": 6,
+                "display_time": 10.0,
+                "persist": false,
+                "audio_event": "BAE_ui_hud_chat_pos"
+            },
+            "l5_hud_boss": {
+                "title": "lost_legend_05.boss.title",
+                "message": "lost_legend_05.boss.message",
+                "priority": 2,
+                "display_time": 10.0,
+                "icon_path": "messages/notif_piglin_alert_01.gif",
+                "is_alert": true
+            },
+            "l5_hud_resources_received": {
+                "title": "lost_legend_05.resourcesReceived.title",
+                "message": "lost_legend_05.resourcesReceived.message",
+                "priority": 2,
+                "display_time": 6.0,
+                "audio_event": "BAE_ui_hud_big_banner_pos",
+                "icon_path": "resources/resource_unlock_journal_fate_bank.png",
+                "is_celebratory": true
+            },
+            "l5_hud_respawn_resources_received": {
+                "title": "lost_legend_05.respawnResourcesReceived.title",
+                "message": "lost_legend_05.respawnResourcesReceived.message",
+                "priority": 2,
+                "display_time": 6.0,
+                "audio_event": "BAE_ui_hud_big_banner_pos",
+                "icon_path": "resources/resource_unlock_journal_fate_bank.png",
+                "is_celebratory": true
+            },
+            "l5_hud_victory": {
+                "title": "lost_legend_05.victory.title",
+                "message": "lost_legend_05.victory.message",
+                "priority": 2,
+                "display_time": 10.0,
+                "icon_path": "messages/notif_legends_success.gif",
+                "is_celebratory": true
+            },
+            "l5_hud_defeat": {
+                "title": "lost_legend_05.defeat.title",
+                "message": "lost_legend_05.defeat.message",
+                "priority": 2,
+                "display_time": 10.0,
+                "icon_path": "messages/notif_legends_fail.gif"
+            },
+            "timer_announcement_minutes": {
+                "message": "lost_legend_05.timerAnnounceMins",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_05.timerAnnounceMins.title",
+                "icon_path": "messages/notif_piglin_boss_final.gif",  
+                "audio_event": "BAE_mus_stinger_ll5_time_popup"   
+            },
+            "timer_announcement_minutes_low": {
+                "message": "lost_legend_05.timerAnnounceMins",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_05.timerAnnounceMins.title",
+                "is_alert": true,
+                "icon_path": "messages/notif_piglin_boss_final.gif",  
+                "audio_event": "BAE_mus_stinger_ll5_time_popup"   
+            },
+            "timer_announcement_seconds": {
+                "message": "lost_legend_05.timerAnnounceSecs",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_05.timerAnnounceSecs.title",
+                "is_alert": true,
+                "icon_path": "messages/notif_piglin_boss_final.gif",  
+                "audio_event": "BAE_mus_stinger_ll5_time_popup"   
+            },
+            "timer_announcement_start": {
+                "message": "lost_legend_05.timerAnnounceStart",
+                "priority": -2,
+                "display_time": 10,
+                "icon_path": "messages/notif_piglin_boss_final.gif"   
+            },
+            "timer_announcement_end": {
+                "message": "lost_legend_05.defeat.message",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_05.defeat.title",
+                "is_alert": true,
+                "icon_path": "messages/notif_legends_fail.gif"   
+            }
+        },
+        "hud_event_sequences": {
+            // id: If notification, must match message name from above data,
+            // type: 0 = notification, 1 = animation, 2 = subtitle
+            // duration: Time in seconds to display notif or play animation
+            // If no duration provided for notification, display_time from message data will be used
+            "resource_first_discovered": [
+                {
+                    "id": "resource_discovered",
+                    "type": 0,
+                    "duration": 0.1
+                },
+                {
+                    "id": "resource_reveal",
+                    "type": 1,
+                    "duration": 0.1
+                },
+                {
+                    "id": "unlock_recipe",
+                    "type": 0,
+                    "duration": 0.1
+                }
+            ]
+        }
+    }
+}

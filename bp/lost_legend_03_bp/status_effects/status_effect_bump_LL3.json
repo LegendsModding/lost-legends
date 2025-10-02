@@ -1,0 +1,59 @@
+{
+	"format_version": "1.8.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "badger:status_effect_bump_ll3",
+			"runtime_identifier": "badger:status_effect"
+		},
+		"components": {
+			"badger:status": {
+				"applied_name": "bumped_ll3",
+				"default_resistance": {
+					"resisted": false,
+					"time": 0.5,
+					"resistance_persist_time": 1
+				}
+			},
+			"badger:granted_actions": {
+				"actions": [
+					{
+                        "name": "bump",
+                        "self_trigger": true,
+                        "state_machine": {
+                            "wind_up": 0.0
+                        },
+                        "shape_area_damage": {
+                            "shape": {
+                                "type": "sphere",
+                                "radius": 1.8,
+                                "position": [
+                                    0.0,
+                                    1.0,
+                                    0.0
+                                  ]
+                              },
+                            "collision": {
+                                "include_tags": [],
+                                "exclude_tags": [
+                                    "player",
+                                    "buildable_combat"
+                                ],
+                                "alliance_rule_filter": "friendly"
+                            },
+                            "knockback": {
+                                "angle": 23,
+                                "force": 26
+                            },
+                            "damage": {
+                                "damage_amount": 5,
+                                "damage_types": [
+                                    "melee"
+                                	]
+                            }
+                        }
+                    }
+				]
+			}
+		}
+	}
+}

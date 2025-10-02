@@ -1,0 +1,67 @@
+{
+  "id": "piglin_lost_legend_5",
+  "textures": [
+    {
+      "texture": "piglin/piglin_lost_legend_5",
+      "channels": {
+        "r": "blend",
+        "g": "terrain_height",
+        "b": "biome"
+      }
+    }
+  ],
+  "additional_data": {
+    "height_range": [
+      10,
+      20
+    ],
+    "lock_rotation": true,
+    "priority_biomes": [
+      "lava_moat_horderunner",
+      "nether_piglin_dbb_lava_border",
+      "nether_piglin",
+      "nether_piglin_border_blend",
+      "nether_piglin_border",
+      "nether_burnt_border",
+      "nether_burnt_border_inner_edge",
+      "nether_burnt_border_outer_edge",
+      "nether_burnt_border_inner_edge_final",
+      "nether_burnt_border_outer_edge_final"
+    ],
+    "village_texture_stamp": true
+  },
+  "biome_map": [
+    {
+      "biome": "lava_moat_horderunner",
+      "value": 255
+    },
+    {
+      "biome": "nether_piglin_border",
+      "value": 128
+    },
+    {
+      "biome": "nether_piglin",
+      "value": 192
+    },
+    {
+      "biome": "nether_piglin_dbb_lava_border",
+      "value": 224
+    },
+    {
+      "biome": "nether_piglin_border_blend",
+      "value": 160
+    },
+    {
+      "biome": "nether_burnt_border",
+      "value": 96
+    },
+    {
+      "biome": "nether_burnt_border_outer_edge",
+      "value": 32
+    },
+    {
+      "biome": "nether_burnt_border_inner_edge",
+      "value": 64
+    }
+  ]
+}

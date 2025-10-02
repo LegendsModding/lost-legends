@@ -1,0 +1,536 @@
+{
+    "badger:game_achievements_service": {
+        "badger:template": {
+            "parent": "badger:game_achievements_service",
+            "game_mode": "lost_legend_09"
+        },
+        // these events aren't tied to a specfic player when they occur, so they count against all the players INDIVIDUALLY. (eg. player must be actively connected)
+        "global_events": [ "WellOfFateStateChange", "KillPiglinUnit", "KillPiglinStructure", "PoiTowerGroupPlacement", "PlayerConnected" ],
+        "game_achievements": [
+            {
+                "id": 6,
+                "debug_name": "Ride All Mounts",
+                "track_progress": true,
+                "track_progress_as_percent": false,
+                "conditions": [
+                    {
+                        "event": "MountChanged",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "MountNew",
+                                "value": "badger:mount_bird"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "MountChanged",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "MountNew",
+                                "value": "badger:mount_beetle"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "MountChanged",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "MountNew",
+                                "value": "badger:mount_tiger"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 7,
+                "debug_name": "Build all WoF items",
+                "track_progress": true,
+                "track_progress_as_percent": false,
+                "conditions": [
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:increase_allay_cap_gather_build"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:increase_carpenter_regen"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:increase_lure_cap"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:increase_mason_rate"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:increase_spawner_cap"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:increase_starting_cap"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:unlock_clear_nether"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:unlock_gather_coal"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:unlock_gather_rare"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:unlock_redstone"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:unlock_gather_uncommon"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:unlock_linked_village_chests"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:unlock_poi_tower"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:unlock_poi_golem"
+                            }
+                        ]
+                    },
+                    {
+                        "event": "WellOfFateStateChange",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "UpgradeType",
+                                "value": "badger:increase_spawner_cap_medium"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 8,
+                "debug_name": "Play a game of Co-op",
+                "conditions": [
+                    {
+                        "event": "PlayerConnected",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "GameMode",
+                                "value": "Campaign"
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "NumActivePlayers",
+                                "value": 1
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 9,
+                "debug_name": "I Can See My Village From Here",
+                "track_progress": true,
+                "track_progress_as_percent": true,
+                "conditions": [
+                    {
+                        "event": "BounceMushroomDuration",
+                        "progress": 1200,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": []
+                    }
+                ]
+            },
+            {
+                "id": 12,
+                "debug_name": "Wheeeeeeeeeee!",
+                "conditions": [
+                    {
+                        "event": "PlayerTimeGlided",
+                        "properties": [
+                            {
+                                "type": "number_greater_than",
+                                "property": "TelemetryStatAmount",
+                                "value": 30
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 15,
+                "debug_name": "Soothe the Scars",
+                "track_progress": true,
+                "track_progress_as_percent": false,
+                "conditions": [
+                    {
+                        "event": "ResourceOrderBlocksReplaced",
+                        "progress": 20000,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Name",
+                                "value": "badger:terraform_gather_surface_denether"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 16,
+                "debug_name": "No Time for Swine",
+                "track_progress": true,
+                "track_progress_as_percent": false,
+                "conditions": [
+                    {
+                        "event": "KillPiglinUnit",
+                        "progress": 1000,
+                        "progress_property": "PiglinUnitKillCount",
+                        "properties": [
+                            {
+                                "type": "number_greater_than",
+                                "property": "PiglinUnitKillCount",
+                                "value": 0
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 17,
+                "debug_name": "Are these Made of Hay?",
+                "track_progress": true,
+                "track_progress_as_percent": false,
+                "conditions": [
+                    {
+                        "event": "KillPiglinStructure",
+                        "progress": 250,
+                        "progress_property": "PiglinStructureKillCount",
+                        "properties": [
+                            {
+                                "type": "number_greater_than",
+                                "property": "PiglinStructureKillCount",
+                                "value": 0
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 19,
+                "debug_name": "Ridin' the Grain Train",
+                "track_progress": true,
+                "track_progress_as_percent": true,
+                "conditions": [
+                    {
+                        "event": "SpeedWheatDuration",
+                        "progress": 120,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": []
+                    }
+                ]
+            },
+            {
+                "id": 24,
+                "debug_name": "Bringing Out The Big Blocks",
+                "conditions": [
+                    {
+                        "event": "PoiTowerGroupPlacement",
+                        "progress": 1,
+                        "properties": []
+                    }
+                ]
+            },
+            {
+                "id": 26,
+                "debug_name": "Bounty of the Overworld", //may revisit to be more comprehensive, would require use of LISTENFOR_ResourceChanged
+                "conditions": [
+                    {
+                        "event": "ResourceGathered",
+                        "progress": 1000,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Name",
+                                "value": "wood"
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "TelemetryStatAmount",
+                                "value": 0
+                            }
+                        ]
+                    },
+                    {
+                        "event": "ResourceGathered",
+                        "progress": 1000,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Name",
+                                "value": "stone"
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "TelemetryStatAmount",
+                                "value": 0
+                            }
+                        ]
+                    },
+                    {
+                        "event": "ResourceGathered",
+                        "progress": 125,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Name",
+                                "value": "diamond"
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "TelemetryStatAmount",
+                                "value": 0
+                            }
+                        ]
+                    },
+                    {
+                        "event": "ResourceGathered",
+                        "progress": 125,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Name",
+                                "value": "iron"
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "TelemetryStatAmount",
+                                "value": 0
+                            }
+                        ]
+                    },
+                    {
+                        "event": "ResourceGathered",
+                        "progress": 125,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Name",
+                                "value": "coal"
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "TelemetryStatAmount",
+                                "value": 0
+                            }
+                        ]
+                    },
+                    {
+                        "event": "ResourceGathered",
+                        "progress": 125,
+                        "progress_property": "TelemetryStatAmount",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Name",
+                                "value": "redstone"
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "TelemetryStatAmount",
+                                "value": 0
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 28,
+                "debug_name": "Banner Expert",
+                "track_progress": true,
+                "track_progress_as_percent": false,
+                "conditions": [
+                    {
+                        "event": "BannerOrderGiven",
+                        "progress": 25,
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Type",
+                                "value": "direct"
+                            },
+                            {
+                                "type": "bool_equals",
+                                "property": "IsAdvanced",
+                                "value": true
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "Total",
+                                "value": 0
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 29,
+                "debug_name": "One Boom at a Time",
+                "track_progress": true,
+                "track_progress_as_percent": false,
+                "conditions": [
+                    {
+                        "event": "BannerOrderGiven",
+                        "progress": 10,
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Type",
+                                "value": "direct"
+                            },
+                            {
+                                "type": "bool_equals",
+                                "property": "IsAdvanced",
+                                "value": true
+                            },
+                            {
+                                "type": "number_equals",
+                                "property": "MaxFollowerCount",
+                                "value": 1
+                            },
+                            {
+                                "type": "number_equals",
+                                "property": "badger:mob_creeper",
+                                "value": 1
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 30,
+                "debug_name": "Full Force",
+                "conditions": [
+                    {
+                        "event": "BannerOrderGiven",
+                        "properties": [
+                            {
+                                "type": "string_equals",
+                                "property": "Type",
+                                "value": "direct"
+                            },
+                            {
+                                "type": "number_greater_than",
+                                "property": "Total",
+                                "value": 79
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

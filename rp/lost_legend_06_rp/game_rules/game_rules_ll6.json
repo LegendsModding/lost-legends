@@ -1,0 +1,34 @@
+{
+  "defaults": {
+    "dofogofwar": true,
+    "dodaylightcycle": true,
+    "doweathercycle": true,
+    "enablecinematicdeaths": true,
+    "doplayersinvincible": false,
+    "bsharpenabled": true,
+    "campaignactsenabled": false,
+    "mapenabled": true,
+    "precachestructures": true,
+    "teamcolors": false,
+    "entitystreamingenabled": true,
+    "autosaveenabled": true,
+    "saveonquitenabled": true,
+    "creativemodedefault": false,
+    "difficultymodeenabled": true,
+    "popcapenabled": true,
+    "worldsizeaxischunks": 500,
+    "onboardingenabledcampaign": false,
+    "onboardingenabledpvp": false,
+    "randomstartingteam": false,
+    "campaignobjectivehealthbars": true,
+    "exclusiveluredunits": true,
+    "enableunlocks": true,
+    "wavescalingdifficulty": true,
+    "usedlctelemetry": true,
+    "useactiontelemetry": false
+  },
+  "badger:template": {
+    "parent": "game_rules",
+    "game_mode": "lost_legend_06"
+  }
+}

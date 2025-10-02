@@ -1,0 +1,58 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:spawner_ally_llama",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Military",
+      "type": "Piglin"
+    },
+    "components": {
+      "badger:scriptable_buildable_spawner": {},
+      "badger:spawner_rules": {
+        "distance_rule": {
+            "distance_data": {
+                "max_distance": 400.0,
+                "alliance_rule": "friendly",
+                "tag_filter": {
+                    "include_tags": ["player"],
+                    "exclude_tags": []
+                }
+            }
+        }
+    },
+      "badger:buildable_spawner": {
+        "types": [
+          {
+            "type": "badger:animal_llama",
+            "percentage": 1
+          }
+        ],
+        "spawn_delay": 0.0,
+        "cap": 5,
+        "rate": 5,
+        "offset": [
+          0.0,
+          2.0,
+          3.0
+        ],
+        "batch": 2,
+        "spawning_trigger": "on_barracks_spawn",
+        "max_height_difference": 10
+      },
+      "badger:tags": {
+        "tags": [
+          "llama_ally_spawner",
+          "donotattack",
+          "buildable",
+          "buildable_combat",
+          "buildable_structure"
+        ]
+      },
+      "badger:template": "badger:template_spawner_db_ally"
+    }
+  }
+}

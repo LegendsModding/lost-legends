@@ -1,0 +1,38 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:music_combat_ll5",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "type": "LL5"
+    },
+    "components": {
+      "badger:aabb": {
+        "width": 0.7,
+        "height": 1.9
+      },
+      "badger:tags": {
+        "tags": [
+          "music_entity",
+          "ll5_music_entity"
+        ]
+      },
+      "badger:music_emitter_states": [
+        "initial",
+        "chamber01",
+        "chamber02",
+        "chamber03",
+        "chamber04",
+        "chamber05",
+        "chamber06",
+        "chamber07",
+        "chamber08",
+        "chamber09"
+      ],
+      "badger:spawn_tracking": {}
+    }
+  }
+}

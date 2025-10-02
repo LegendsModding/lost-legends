@@ -1,0 +1,255 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:piglin_hammer_boss",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "role": "Boss",
+      "type": "LL8"
+    },
+    "components": {
+      "badger:aabb": {
+        "width": 1.5,
+        "height": 3.0
+      },
+      "badger:loot": {
+        "table": "boss_piglin_loot",
+        "overrides": [
+          {
+            "name": "village_attack",
+            "table": "boss_piglin_loot"
+          }
+        ]
+      },
+      "badger:telemetry_category": {
+        "category_name": "Piglin Boss"
+      },
+      "badger:entity_collision": {},
+      "badger:reports_hit_reaction": {},
+      "badger:world_collision": {
+        "has_collision": true,
+        "auto_step": 3.1,
+        "interpolation_speed": 10
+      },
+      "badger:collision_weight": {
+        "weight": 1000
+      },
+      "badger:physics": {
+        "gravity": -60,
+        "water_speed_modifier": 1,
+        "buoyancy": 10
+      },
+      "badger:movement": {
+        "move_speed": 10
+      },
+      "badger:wander": {
+        "wander_frequency": 0.5,
+        "wander_radius": 5
+      },
+      "badger:leash": {
+        "leash_range": 5,
+        "return_range": 2
+      },
+      "badger:tags": {
+        "tags": [
+          "boss",
+          "disruptor",
+          "hammerBoss",
+          "mob",
+          "donotattack"
+        ]
+      },
+      "badger:health": {
+        "max_health": 15000
+      },
+      "badger:navigation": {
+        "avoidance_lookahead": 50.0,
+        "fall_distance": 10,
+        "avoid_block_damage": false,
+        "ignore_solids_rule": "same_team"
+      },
+      "badger:conditionally_solid_blocks": {
+        "include_tags": [
+          "boss_solid"
+        ],
+        "exclude_tags": []
+      },
+      "badger:damage_receiver": {
+        "damage_resistances": {
+          "ranged": 0.25,
+          "fire": 0.5,
+          "lava": 12.0,
+          "player": 0.025
+        },
+        "shape": {
+          "type": "cylinder",
+          "radius": 3.0,
+          "height": 7.0,
+          "direction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "badger:action_tickets": {
+        "action_tickets": {
+          "cc": 40,
+          "sc": 20,
+          "rc": 40
+        }
+      },
+      "badger:aoe": {
+        "shape": {
+          "type": "sphere",
+          "radius": 7
+        },
+        "timer": {
+          "interval": 1
+        },
+        "damage_effects": {
+          "damage": 0,
+          "damage_types": [],
+          "include_tags": [
+            "piglin_tier1"
+          ],
+          "exclude_tags": [
+            "boss"
+          ],
+          "apply_status": {
+            "feared": {
+              "chance": 1.0,
+              "strength": 0.25
+            }
+          },
+          "alliance_rule_filter": "friendly"
+        }
+      },
+      "badger:presentation_event": {
+        "on_charge_stun": {
+          "spawn_entity": {
+            "chance": 1.0,
+            "entities": [
+              {
+                "chance": 1.0,
+                "entity": "badger:transform_hammer_boss_stunned_state"
+              }
+            ]
+          }
+        }
+      },
+      "badger:cinematic_death": {
+        "cine_id": [
+          "hrd02_c05_attack_boss_death"
+        ]
+      },
+      "badger:waypoint_marker_visibility": {
+        "waypoint_min_range": 500.0,
+        "waypoint_max_range": 20.0,
+        "compass_max_range": "short",
+        "filter_tagsets": [
+          {
+            "include_tags": [
+              "village_attack"
+            ],
+            "exclude_tags": []
+          }
+        ]
+      },
+      "badger:damage_receiver_material": {
+        "material": "block"
+      },
+      "badger:waypoint_marker": {
+        "path": "waypoint_piglin_hammer_boss",
+        "label": "faction.piglin.attack.boss.name"
+      },
+      "badger:objective_health_bar": {
+        "max_visible_range": 0,
+        "priority": -2,
+        "type": "boss"
+      },
+      "badger:knockback_resistance": {
+        "affected_scale": 0
+      },
+      "badger:resist_status": {
+        "stunned": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "rooted": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "feared": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "slowed": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "poisoned": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "spore_damaged": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "burning": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "wet": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "healing": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "healing_stone": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "electric_stunned": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "slowed_piglin_bramble": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        }
+      },
+      "badger:spawn_tracking": {},
+      "badger:music_emitter_states": [
+        "music_boss_attack0",
+        "music_boss_attack1",
+        "music_boss_attack2"
+      ],
+      "badger:template": [
+        "badger:component_difficulty_modifiers_piglin_bosses"
+      ]
+    }
+  }
+}

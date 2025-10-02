@@ -1,0 +1,34 @@
+{
+  "format_version": "1.13.0",
+  "code:place_nbt": {
+    "description": {
+      "identifier": "badger:feature_poi_player_buff_jump"
+    },
+    "structure_name": "buff_poi_jump_01",
+    "placement_range": {
+      "x": [0, 1],
+      "z": [0, 1]
+    },
+    "facing_direction": "south",
+    "constraints": {
+      "unburied":{},
+      "grounded": {
+        "block_deny_list": [
+          "badger:block_burning_edge",
+          "badger:block_burning_edge_var01",
+          "badger:block_burning_edge_var02",
+          "badger:block_burning_edge_var08",
+          "badger:block_nylium_warped_grass",
+          "badger:block_netherrack",
+          "badger:block_netherrack_var01",
+          "badger:block_nylium_grass",
+          "badger:block_nylium_grass_var01",
+          "badger:block_nylium",
+          "badger:block_nether_wart_warped",
+          "badger:block_nylium_warped"
+        ]
+      },
+      "empty_space": {}
+    }
+  }
+}

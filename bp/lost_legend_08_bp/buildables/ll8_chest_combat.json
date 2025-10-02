@@ -1,0 +1,31 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:ll8_chest_combat",
+            "runtime_identifier": "badger:buildable",
+            "is_summonable": true
+        },
+        "components": {
+            "badger:buildable_structure": {
+                "nbt_file": "poi_loot_pigcratecom"
+            },
+            "badger:buildable_destruction": {
+                "particle_effect": "badger:fx_destruction_generic"
+            },
+            "badger:destroy_on_village_destruction": {
+                "ignore": true
+            },
+            "badger:template": "badger:template_poi",
+            "badger:tags": {
+                "tags": ["buildable", "ll8_chest_combat", "base_destruction_opt_out"]
+            },
+            //objective_health_bar here is a requirement to be able to display the piglin counter DO NOT DELETE
+            "badger:objective_health_bar": {
+                "max_visible_range": 600,
+                "priority": 1,
+                "type": "portal"
+            }
+        }
+    }
+}

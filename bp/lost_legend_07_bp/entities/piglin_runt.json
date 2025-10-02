@@ -1,0 +1,274 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:piglin_runt",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "role": "Melee",
+      "type": "LL7"
+    },
+    "components": {
+      "badger:aabb": {
+        "width": 1.01,
+        "height": 1.8
+      },
+      "badger:loot": {
+        "table": "common_piglin_loot"
+      },
+      "badger:telemetry_category": {
+        "category_name": "Piglin Melee"
+      },
+      "badger:movement": {
+        "move_speed": 3.5,
+        "air_control_factor": 0.0
+      },
+      "badger:physics": {
+        "gravity": -30,
+        "friction": 0.04
+      },
+      "badger:collision_weight": {
+        "weight": 1
+      },
+      "badger:wander": {
+        "wander_frequency": 0.1,
+        "wander_radius": 5
+      },
+      "badger:tags": {
+        "tags": [
+          "piglin_tier1",
+          "runt",
+          "mob",
+          "piglin",
+          "melee"
+        ]
+      },
+      "badger:health": {
+        "max_health": 12.6
+      },
+      "badger:targeting": {
+        "targeting_priorities": [
+          //Bumped
+          {
+            "name": "runt_bumped",
+            "include_tags": [],
+            "exclude_tags": [
+              "donotattack"
+            ],
+            "alliance_rule_filter": "friendly",
+            "actions": [
+              "bump"
+            ]
+          },
+          //Mob targeting
+          {
+            "name": "runt_mob_melee",
+            "max_range": 15,
+            "action_tickets": {
+              "cc": 1
+            },
+            "enable_with_line_of_sight": true,
+            "disable_on_navigation_failure": true,
+            "disabled_duration": 1.5,
+            "include_tags": [
+              "mob"
+            ],
+            "exclude_tags": [
+              "wall",
+              "stairs",
+              "donotattack",
+              "mob_alliance_structure",
+              "totem_unlock_mob_alliance"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "melee_attack_1"
+            ]
+          },
+          //Player Targeting
+          {
+            "name": "runt_player_melee",
+            "max_range": 5,
+            "action_tickets": {
+              "cc": 1
+            },
+            "enable_with_line_of_sight": true,
+            "disable_on_navigation_failure": true,
+            "disabled_duration": 1.5,
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [
+              "buildable_combat",
+              "wall",
+              "stairs",
+              "donotattack",
+              "animal"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "melee_attack_1"
+            ]
+          },
+          //General targeting
+          {
+            "name": "runt_general_melee",
+            "max_range": 30,
+            "enable_with_line_of_sight": true,
+            "disable_on_navigation_failure": true,
+            "disabled_duration": 1.5,
+            "include_tags": [],
+            "exclude_tags": [
+              "wall",
+              "stairs",
+              "donotattack"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "melee_attack_1"
+            ]
+          }
+        ]
+      },
+      "badger:damage_receiver": {
+        "damage_resistances": {
+          "player": 1.0
+        }
+      },
+      "badger:resist_status": {
+        "spore_damaged": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "healing": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "healing_stone": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "electric_stunned": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "slowed_piglin_bramble": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        }
+      },
+      "badger:action_tickets": {
+        "action_tickets": {
+          "cc": 1,
+          "sc": 1,
+          "rc": 1,
+          "ct": 1,
+          "ht": 1
+        }
+      },
+      "badger:target_actions": {
+        "actions": [
+          {
+            "name": "melee_attack_1",
+            "on_hit_target_trigger": "on_piglin_runt_melee_attack_hit",
+            "predictive_windup": false,
+            "range": {
+              "max_range": 1.5
+            },
+            "state_machine": {
+              "wind_up": 0.7,
+              "wind_down": 1.1,
+              "cooldown_time": 0.2,
+              "deactivates_on_cooldown": true
+            },
+            "interruptible": {},
+            "shape_area_damage": {
+              "shape": {
+                "type": "wedge",
+                "aperture_angle": 30,
+                "radius": 2.2,
+                "thickness": 2.2,
+                "position": [
+                  0.0,
+                  1.0,
+                  0.1
+                ]
+              },
+              "collision": {
+                "include_tags": [],
+                "exclude_tags": [],
+                "alliance_rule_filter": "enemy"
+              },
+              "damage": {
+                "damage_amount": 1.75,
+                "damage_types": [
+                  "blunt"
+                ]
+              },
+              "knockback": {
+                "angle": 40,
+                "force": 7
+              },
+              "apply_status": {
+                "engaged": {
+                  "strength": 1.0
+                }
+              }
+            }
+          },
+          {
+            "name": "secondary_combat_position",
+            "range": {
+              "min_range": 3,
+              "max_range": 4
+            }
+          }
+        ]
+      },
+      "badger:aoe": {
+        "shape": {
+          "type": "sphere",
+          "radius": 1.4,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "damage_effects": [
+          {
+            "damage": 0,
+            "damage_types": [],
+            "include_tags": [
+              "mob"
+            ],
+            "exclude_tags": [],
+            "apply_status": {
+              "small_collide": {
+                "strength": 1.0
+              }
+            },
+            "alliance_rule_filter": "enemy"
+          }
+        ]
+      },
+      "badger:knockback_resistance": {
+        "affected_scale": 1.0
+      },
+      "badger:conditionally_solid_blocks": {
+        "include_tags": [
+          "barrier_waterfall"
+        ],
+        "exclude_tags": []
+      },
+      "badger:template": "badger:template_piglin"
+    }
+  }
+}

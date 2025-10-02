@@ -1,0 +1,27 @@
+{
+  "render_controllers": {
+    "controller.render.player_llama_ll3": {
+      "geometry": "Geometry.default",
+      "materials":  [
+        {
+          "mat_animal_llama": "MetaMaterial.mat_animal_llama"
+        },
+        {
+          "mat_animal_llama_face": "MetaMaterial.mat_animal_llama_face"
+        },
+        {
+          "mat_fx_frozen_128": "MetaMaterial.mat_fx_frozen_128"
+        }
+      ],
+      "part_visibility":  [
+        {
+          "cheeks_geo": "variable.cheeks_geo_vis"
+        },
+        {
+          "second_skin": "variable.second_skin_vis"
+        }
+      ]
+    }
+  },
+  "format_version": "1.8.0"
+}

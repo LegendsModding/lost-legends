@@ -1,0 +1,8 @@
+{
+    "name": "lost_legend_07",
+    "pack_id": "lost_legend_07",
+    "type": "lost_legend",
+    "icon": "dlc_data/icon.jpg", // BBI-NOTE: for now, certain LL/Myth `dlc_data` paths are hard-coded in minecraft-ui; these paths shouldn't be changed here until that's no longer the case
+    "icon_alt": "dlc_data/icon_alt.jpg", // BBI-NOTE: for now, certain LL/Myth `dlc_data` paths are hard-coded in minecraft-ui; these paths shouldn't be changed here until that's no longer the case
+    "reward_icon": "dlc_data/reward.png" // BBI-NOTE: for now, certain LL/Myth `dlc_data` paths are hard-coded in minecraft-ui; these paths shouldn't be changed here until that's no longer the case
+}

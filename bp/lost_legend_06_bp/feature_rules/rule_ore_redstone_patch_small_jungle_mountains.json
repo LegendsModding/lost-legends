@@ -1,0 +1,44 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "badger:rule_ore_redstone_patch_small_jungle_mountains",
+      "places_feature": "badger:feature_ore_redstone_patch_small_scatter"
+    },
+    "conditions": {
+      "enabled": true,
+      "placement_pass": 5,
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "jungle_mountains"
+            }
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "early_out": "temp.min_height = 80; temp.offset = 2; return q.heightmap(v.scatteredx - temp.offset, v.scatteredz - temp.offset) < temp.min_height || q.heightmap(v.scatteredx - temp.offset, v.scatteredz + temp.offset) < temp.min_height || q.heightmap(v.scatteredx + temp.offset, v.scatteredz - temp.offset) < temp.min_height || q.heightmap(v.scatteredx + temp.offset, v.scatteredz + temp.offset) < temp.min_height;",
+      "iterations": 0,
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "y": "q.heightmap(v.worldx, v.worldz)",
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "scatter_chance": "q.custom_redstone_density * q.resource_scaling * 100"
+    }
+  }
+}

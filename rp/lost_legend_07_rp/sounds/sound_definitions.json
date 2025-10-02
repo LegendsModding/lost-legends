@@ -1,0 +1,352 @@
+{
+   "format_version": "1.14.0",
+   "sound_definitions": {
+      "BAE_cine_ll07_c01": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{e0151c5f-85e0-463f-8c98-2df5bad3254d}",
+               "external_event_name": "event:/cinematics/ll07/cine_ll07_c01"
+            }
+         ],
+         "category": "cinematic"
+      },
+      "BAE_cine_ll07_c01_stop": {
+         "actions": [
+            {
+               "action_type": "stop_event_on_target",
+               "name": "event:/cinematics/ll07/cine_ll07_c01",
+               "target": "global"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_cine_ll07_c01_end": {
+         "actions": [
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 1.0,
+               "target" : "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_ambience_start": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{7addf94a-50fe-407a-aafe-1ba45e24564b}",
+               "external_event_name": "event:/ambience/ambience_in_game"
+            },
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{a630f390-1eb2-480f-8f34-ae2c093beee8}",
+               "external_event_name": "event:/ambience/ll7/amb_ll7_halloween_scatter"
+            }
+         ],
+         "category": "ambience"
+      },
+      "BAE_lute_melody_recall_mobs" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{e874dbad-b91d-4513-a778-6a0b58fe5f30}",
+               "external_event_name" : "event:/hero/attachments/lute/interaction_melodies/lute_melody_recall_mobs"
+            }
+         ],
+         "category" : "hero"
+      },
+      "BAE_lute_melody_recall_mobs_interrupt" : {
+         "actions" : [
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/hero/attachments/lute/interaction_melodies/lute_melody_recall_mobs"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{fba180a9-2764-445b-a787-9a4c46288ad7}",
+               "external_event_name" : "event:/hero/attachments/lute/interaction_melodies/lute_melody_interrupt_generic"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_lute_melody_recall_mobs_stop" : {
+         "actions" : [
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/hero/attachments/lute/interaction_melodies/lute_melody_recall_mobs"
+            },
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{dae5a2d1-e1e5-435b-94b3-5687cffddfee}",
+               "external_event_name" : "event:/hero/attachments/lute/hero_lute_unequip"
+            }
+         ],
+         "category" : "stop_event"
+      },
+      "BAE_mus_stinger_ll7_timer_extended" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{8af75ea5-b3d3-44a3-8396-1056af1c44ba}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll7_timer_extended"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 10.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_mus_stinger_ll7_intro" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{ead3c5cc-7e21-4cd9-ad9c-9088a59c4a66}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll7_intro"
+            }
+         ],
+         "category" : "music"
+      },
+      "BAE_ll7_time_10" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{669b8ca7-a1a9-4089-a367-af7994aefe17}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll7_timer_decreased"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_ll7_time_15" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{669b8ca7-a1a9-4089-a367-af7994aefe17}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll7_timer_decreased"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_ll7_time_3" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{669b8ca7-a1a9-4089-a367-af7994aefe17}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll7_timer_decreased"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 5.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_ll7_time_5" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{669b8ca7-a1a9-4089-a367-af7994aefe17}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll7_timer_decreased"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 4.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_ll7_time_low" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{1a04f088-5a6b-4c4d-9017-4b464d27e57d}",
+               "external_event_name" : "event:/music/stingers/mus_stinger_ll7_timer_low"
+            },
+            {
+               "action_type" : "param_change",
+               "name" : "lost_legend_beat",
+               "param" : 6.0,
+               "target" : "global"
+            }
+         ],
+         "category" : "param_change"
+      },
+      "BAE_ui_ig_legends_post_game_cheer_popup" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{ed670e0d-fbc6-48a3-a0f5-2ef63bc0a553}",
+               "external_event_name" : "event:/ui/in_game/ui_ig_ll7_post_game_cheer_popup"
+            }
+         ],
+         "category" : "ui"
+      },
+      "BAE_mob_creeper_dx_death" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{3484f6b8-dc1d-4da4-b0c1-a0b26b0300dd}",
+               "external_event_name" : "event:/player_units/mob/creeper/mob_creeper_dx_death"
+            },
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/player_units/mob/creeper/mob_creeper_headswell_ll7"
+            }
+         ],
+         "category" : "mob_creeper_death"
+      },
+      "BAE_mob_creeper_explode" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{2fd65abd-253b-4efa-8731-b7077aeb5bd8}",
+               "external_event_name" : "event:/player_units/mob/creeper/mob_creeper_explode_ll7"
+            },
+            {
+               "action_type" : "stop_event_on_target",
+               "name" : "event:/player_units/mob/creeper/mob_creeper_headswell_ll7"
+            }
+         ],
+         "category" : "mob_creeper_attack_explode"
+      },
+      "BAE_mob_creeper_headswell" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{0675f50e-6e96-48f3-a164-2419868e7e86}",
+               "external_event_name" : "event:/player_units/mob/creeper/mob_creeper_headswell_ll7"
+            }
+         ],
+         "category" : "mob_creeper_foley"
+      },
+      "BAE_mob_spawn_poof_medium" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{f72ac852-33a0-4416-ae67-beff4708a202}",
+               "external_event_name" : "event:/player_units/mob/_generic/mob_spawn_poof/mob_spawn_poof_medium_ll7"
+            }
+         ],
+         "category" : "mob_spawn_poofs"
+      },
+      "BAE_animal_ocelot_death" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{f961f9ca-00e3-40e3-9b02-43223ecb7508}",
+               "external_event_name" : "event:/neutral_units/ll7/animals/ocelot/animal_ll7_ocelot_death"
+            }
+         ],
+         "category" : "animal_ocelot_death"
+      },
+      "BAE_animal_ocelot_dx_directed" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{c2461f02-2174-4abc-83ee-0aa85c2c931b}",
+               "external_event_name" : "event:/neutral_units/ll7/animals/ocelot/animal_ll7_ocelot_dx_directed"
+            }
+         ],
+         "category" : "animal_ocelot_idle",
+         "probability" : 0.8
+      },
+      "BAE_animal_ocelot_dx_knockback_intense" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{0b2852b2-2398-4d1c-862d-6cc6b03e5945}",
+               "external_event_name" : "event:/neutral_units/ll7/animals/ocelot/animal_ll7_ocelot_dx_knockback_intense"
+            }
+         ],
+         "category" : "animal_knockback_intense",
+         "probability" : 0.7
+      },
+      "BAE_animal_ocelot_dx_knockback_normal" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{f9b09fe3-d9f8-4b1c-882a-68cdb0226371}",
+               "external_event_name" : "event:/neutral_units/ll7/animals/ocelot/animal_ll7_ocelot_dx_knockback_normal"
+            }
+         ],
+         "category" : "animal_knockback_normal",
+         "probability" : 0.7
+      },
+      "BAE_animal_ocelot_dx_lured" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{367c102d-d85c-4eb8-b3c3-965a8560e6b6}",
+               "external_event_name" : "event:/neutral_units/ll7/animals/ocelot/animal_ll7_ocelot_dx_lured"
+            }
+         ],
+         "category" : "animal_ocelot_idle",
+         "probability" : 0.8
+      },
+      "BAE_animal_ocelot_dx_stun" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{b0e68d46-7327-4cf1-ac97-c16c777ff978}",
+               "external_event_name" : "event:/neutral_units/ll7/animals/ocelot/animal_ll7_ocelot_dx_stun"
+            }
+         ],
+         "category" : "animal_stun"
+      },
+      "BAE_animal_ocelot_group_death" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{40785f15-bece-416d-904e-eba829485991}",
+               "external_event_name" : "event:/neutral_units/ll7/_heatmaps/animals/ocelot/animal_ll7_ocelot_group_death"
+            }
+         ],
+         "category" : "animal_unit_group"
+      },
+      "BAE_animal_ocelot_group_idle" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{b46101af-38b5-43f1-95e7-1a5a9bf7c7ae}",
+               "external_event_name" : "event:/neutral_units/ll7/_heatmaps/animals/ocelot/animal_ll7_ocelot_group_idle"
+            }
+         ],
+         "category" : "animal_unit_group"
+      },
+      "BAE_animal_ocelot_hurt" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{aa930b6f-a0d7-4801-b2dc-f43a6bc43204}",
+               "external_event_name" : "event:/neutral_units/ll7/animals/ocelot/animal_ll7_ocelot_hurt"
+            }
+         ],
+         "category" : "animal_ocelot_death"
+      },
+      "BAE_animal_ocelot_idle" : {
+         "actions" : [
+            {
+               "action_type" : "sound_event",
+               "external_event_guid" : "{77af69f0-8020-4e28-b011-165ce44d99ba}",
+               "external_event_name" : "event:/neutral_units/ll7/animals/ocelot/animal_ll7_ocelot_idle"
+            }
+         ],
+         "category" : "animal_ocelot_idle",
+         "probability" : 0.4
+      }
+   }
+}

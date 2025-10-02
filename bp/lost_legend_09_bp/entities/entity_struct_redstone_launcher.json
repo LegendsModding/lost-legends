@@ -1,0 +1,85 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:entity_struct_redstone_launcher",
+      "is_summonable": true,
+      "runtime_identifier": "badger:badger_mob"
+    },
+    "mushroom_data": {
+      "function": "Entity_Struct"
+    },
+    "components": {
+      "badger:aabb": {
+        "height": 3.43301330566,
+        "length": 4.19615356445,
+        "width": 1.24999992371
+      },
+      "badger:tags": {
+        "tags": [
+          "block",
+          "cine_stage"
+        ]
+      },
+      "badger:aimable_turret": {},
+      "badger:target_actions": {
+        "actions": [
+          {
+            "name": "fire",
+            "trigger": "on_proj_shoot",
+            "on_hit_target_trigger": "on_redstone_launcher_aoe_attack_hit",
+            "state_machine": {
+              "wind_up": 0.1,
+              "wind_down": 0.3,
+              "deactivates_on_cooldown": false
+            },
+            "shoot": {
+              "projectile": "badger:proj_redstone_launcher",
+              "default_projectile_physics": {
+                "horizontal_speed": 1000,
+                "min_flight_time": 1
+              },
+              "knockback": {
+                "angle": 80,
+                "force": 400000
+              },
+              "position_offsets_from_center": [
+                [
+                  0,
+                  2.25,
+                  4.0
+                ]
+              ],
+              "collision": {
+                "include_tags": [],
+                "exclude_tags": [],
+                "alliance_rule_filter": "enemy"
+              },
+              "damage": {
+                "damage_amount": 0,
+                "damage_types": [
+                  "neutral"
+                ]
+              }
+            },
+            "accuracy": {
+              "min_range": 0,
+              "max_range": 3,
+              "scale_with_range": true
+            }
+          }
+        ]
+      },
+      "badger:auto_fire": {
+        "total_shots": 1,
+        "shot_cooldown_time": 0.5,
+        "confirm_cooldown_time": 0.5,
+        "shots_molang_name": "charges",
+        "cooldown_molang_name": "cooldown",
+        "cooldown_start_event": "cooldown_start",
+        "cooldown_stop_event": "cooldown_stop"
+      },
+      "badger:exclude_from_spatial_partition": {}
+    }
+  }
+}

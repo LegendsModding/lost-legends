@@ -1,0 +1,65 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:ai_entity_mobs_ll9",
+      "runtime_identifier": "badger:ai"
+    },
+    "components": {
+      "badger:influence_map_ai": {
+        "map_resolution": 10,
+        "map_decay": 0.05,
+        "perception_radius": 200,
+        "query_name": "default"
+      },
+      "badger:persistent_entity_influence_source": {
+        "sensors": [
+          {
+            "damage_receiver_filter": {
+              "include_tags": [
+                "piglinStructure"
+              ],
+              "exclude_tags": [
+                "piglin_rallying_point"
+              ],
+              "alliance_rule_filter": "enemy"
+            },
+            "multiplier": 3320,
+            "propagation_decay": 0.02
+          },
+          {
+            "damage_receiver_filter": {
+              "include_tags": [
+                "hammerBoss"
+              ],
+              "exclude_tags": [],
+              "alliance_rule_filter": "enemy"
+            },
+            "multiplier": 3400,
+            "propagation_decay": 0.02
+          },
+          {
+            "damage_receiver_filter": {
+              "include_tags": [
+                "portal_piglin"
+              ],
+              "exclude_tags": [
+                "donotattack"
+              ],
+              "alliance_rule_filter": "enemy"
+            },
+            "multiplier": 3350,
+            "propagation_decay": 0.02
+          }
+        ]
+      },
+      "badger:tags": {
+        "tags": [
+          "scriptedAi",
+          "pvpPracticeAi",
+          "pvpPracticeAiCtrl"
+        ]
+      }
+    }
+  }
+}

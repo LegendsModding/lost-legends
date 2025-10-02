@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "badger:decorative_mushroom_cover"
+    },
+    "components": {
+      "badger:template": "badger:template_structure"
+    }
+  }
+}

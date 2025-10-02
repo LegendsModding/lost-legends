@@ -1,0 +1,340 @@
+{
+    "badger:game_resources_service": {
+        "badger:template": {
+            "parent": "badger:game_resources_service",
+            "game_mode": "lost_legend_08"
+        },
+        "game_resources": [
+            {
+                "resource": "lure_cap",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 60,
+                "starting_cap": 60
+            },
+            {
+                "resource": "lure_type",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 1
+            },
+            {
+                "resource": "lure_unlock",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 1
+            },
+            {
+                "resource": "direct_unlock",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 1
+            },
+            {
+                "resource": "advanced_direct_unlock",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 1
+            },
+            {
+                "resource": "battle_view_unlock",
+                "type": "team",
+                "category": "unlock",
+                "default_amount": 1
+            },
+            //core resources
+            {
+                "resource": "wood",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            {
+                "resource": "stone",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            {
+                "resource": "iron",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            {
+                "resource": "coal",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "telemetry_track": true
+            },
+            {
+                "resource": "gold",
+                "type": "team",
+                "archetype_name": "badger:item_gold",
+                "stack_size": 1,
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            {
+                "resource": "diamond",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            {
+                "resource": "redstone",
+                "type": "team",
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            //Misc Resources
+            //Common
+            {
+                "resource": "emerald",
+                "type": "team",
+                "archetype_name": "badger:item_lapis_lazuli",
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "stack_size": 5,
+                "has_hud_depleted_notification": true,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            //XP Drops
+            //Common
+            {
+                "resource": "xp_common",
+                // "type": "team",
+                "archetype_name": "badger:item_prismarine",
+                "default_amount": 0,
+                "starting_cap": 5000,
+                "stack_size": 1,
+                "telemetry_track": true,
+                "journal_category": "resources"
+            },
+            // Unit resources
+            {
+                "resource": "unlock_battle_view_golemcavalry",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false,
+                "telemetry_track": true
+            },
+            {
+                "resource": "unlock_skeleton_rally",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false,
+                "telemetry_track": true
+            },
+            {
+                "resource": "unlock_battle_view_skeleton",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false,
+                "telemetry_track": true
+            },
+            {
+                "resource": "unlock_zombie_rally",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false,
+                "telemetry_track": true
+            },
+            {
+                "resource": "unlock_battle_view_zombie",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false,
+                "telemetry_track": true
+            },
+            {
+                "resource": "unlock_creeper_rally",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false,
+                "telemetry_track": true
+            },
+            {
+                "resource": "unlock_battle_view_creeper",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false,
+                "telemetry_track": true
+            },
+            {
+                "resource": "unlock_battle_view_fallen_warrior",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false
+            },
+            {
+                "resource": "unlock_battle_view_carrier_golem",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false
+            },
+            {
+                "resource": "unlock_battle_view_shield_golem",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false
+            },
+            {
+                "resource": "unlock_battle_view_sniper",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false
+            },
+            {
+                "resource": "unlock_battle_view_support",
+                "category": "unlock",
+                "default_amount": 1,
+                "show_in_ui": false
+            },
+            //============ Lost Legend Extra Resource =========
+            {
+                "resource": "arrow_tower_resource",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            //============ Lost Legend Stats System ===========
+            {
+                "resource": "speed_level_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "damage_level_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "damage_level_unit",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "damage_level_unit_all",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "armor_level",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "arrow_tower",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "spawn_cap",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "extra_life",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "resistance_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "max_health_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "health_regen_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "thorns_damage_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "thorns_heal_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "life_leech_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            },
+            {
+                "resource": "knockback_aoe_player",
+                "type": "team",
+                "category": "unlock",
+                "show_in_ui": false,
+                "default_amount": 0,
+                "starting_cap": 999
+            }
+        ]
+    }
+}

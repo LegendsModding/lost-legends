@@ -1,0 +1,294 @@
+{ /* Priority values (see TextPacket::DisplayPriority in C++)
+-3 = CHAT (ie. message log -- middle left)
+-2 = HIDDEN
+0 = low (top left)
+1 = medium (top left)
+2 = high (center screen)
+3 = compass (ie. biome names - used only in C++)
+4 = tutorial (bottom right)
+5 = error (center screen)
+6 = onboarding (middle right)
+7 = songbook (attached to songbook icon top left)
+8 = map (attached to map icon top left)
+*/
+    /*
+==== REQUIRED ====
+"message",
+"priority",
+==== OPTIONAL ====
+"display_time",
+"title",
+"icon_path", ******** NEED TO SPECIFY .png or .gif ***********
+"looping",
+"is_alert",
+"is_celebratory",
+"persist"
+*/
+    /*
+==== Notification Sequences ====
+"name_of_sequence": [
+  {
+    "id": "name_of_hud_message",
+    "type": 0 (notification) / 1 (animation) / 2 (subtitle),
+    "duration": 10 (seconds)
+  },
+]
+*/
+    "badger:hud_text_messages": {
+        "badger:template": {
+            "parent": "badger:hud_text_messages",
+            "game_mode": "lost_legend_01"
+        },
+        "messages": {
+            "lost_legend_01_welcome_message": {
+                "message": "lost_legend_01.introMessage",
+                "priority": 6,
+                "display_time": 20,
+                "title": "lost_legend_01.introMessage.title"
+            },
+            "lost_legend_01_current_wave": {
+                "message": "lost_legend_01.currentWaveAnnounce",
+                "priority": 6,
+                "display_time": 10.0,
+                "persist": true,
+                "audio_event": "BAE_ui_hud_chat_pos"
+            },
+            "lost_legend_01_resources_low": {
+                "title": "lost_legend_01.resourcesLowTitle",
+                "message": "lost_legend_01.resourcesLowMessage",
+                "priority": 4,
+                "display_time": 5.0,
+                "persist": false,
+                "audio_event": "BAE_ui_interact_negative"
+            },
+            "lost_legend_01_wave_preparation": {
+                "message": "lost_legend_01.wavePrep",
+                "priority": 2,
+                "icon_path": "messages/notif_piglin_night.gif",
+                "display_time": 6
+            },
+            "lost_legend_01_wave_begins": {
+                "message": "lost_legend_01.waveBegins",
+                "priority": 2,
+                "display_time": 6,
+                "title": "lost_legend_01.waveBegins.title",
+                "is_alert": true
+            },
+            "lost_legend_01_wave_beaten": {
+                "message": "lost_legend_01.waveBeaten",
+                "priority": 2,
+                "title": "lost_legend_01.waveBeaten.title",
+                "icon_path": "messages/notif_icon_success.gif",
+                "is_celebratory": true,
+                "display_time": 6
+            },
+            "lost_legend_01_resources_granted": {
+                "message": "lost_legend_01.village.chest.collect",
+                "priority": 6,
+                "display_time": 6.0,
+                "title": "lost_legend_01.village.chest.collect.title",
+                "is_celebratory": true,
+                "audio_event": "BAE_ui_hud_big_banner_pos"
+            },
+            "lost_legend_01_tech_unlocked": {
+                "message": "lost_legend_01.resourceUnlocked",
+                "priority": 2,
+                "is_celebratory": true,
+                "title": "lost_legend_01.resourceUnlocked.title",
+                "display_time": 6
+            },
+            "lost_legend_01_aid_spawned": {
+                "message": "lost_legend_01.aidSpawned",
+                "priority": 4,
+                "is_celebratory": true,
+                "display_time": 6
+            },
+            "lost_legend_01_failure": {
+                "message": "lost_legend_01.failure",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_01.failure.title",
+                "icon_path": "messages/notif_legends_fail.gif",
+                "is_alert": true
+            },
+            "lost_legend_01_victory": {
+                "message": "lost_legend_01.victory",
+                "priority": 2,
+                "title": "lost_legend_01.victory.title",
+                "icon_path": "messages/notif_legends_success.gif",
+                "is_celebratory": true,
+                "display_time": 10
+            },
+            "lost_legend_01_marketplace_reward": {
+                "message": "lost_legend_01.marketplaceReward",
+                "priority": 2,
+                "title": "lost_legend_01.marketplaceReward.title",
+                "display_time": 10
+            },
+            "resource_discovered": {
+                "message": "messages.resource_discovered.description",
+                "title": "messages.resource_discovered.title",
+                "priority": -2,
+                "display_time": 0.0
+            },
+            "unlock_recipe": {
+                "message": "messages.recipe_unlocked.description",
+                "icon_path": "messages/notif_songbook.png",
+                "priority": -2,
+                "display_time": 0.0
+            },
+            "l1_iron1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.iron1",
+                "icon_path": "resources/resource_unlock_journal_resource_iron.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_iron2": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.iron2",
+                "icon_path": "resources/resource_unlock_journal_resource_iron.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_coal1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.coal1",
+                "icon_path": "resources/resource_unlock_journal_resource_coal.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_coal2": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.coal2",
+                "icon_path": "resources/resource_unlock_journal_resource_coal.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_diamond1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.diamond1",
+                "icon_path": "resources/resource_unlock_journal_resource_diamond.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_diamond2": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.diamond2",
+                "icon_path": "resources/resource_unlock_journal_resource_diamond.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_redstone1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.redstone1",
+                "icon_path": "resources/resource_unlock_journal_resource_redstone.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_redstone2": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.redstone2",
+                "icon_path": "resources/resource_unlock_journal_resource_redstone.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_gold1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.gold1",
+                "icon_path": "resources/resource_unlock_journal_resource_gold.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_common1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.common1",
+                "icon_path": "resources/resource_unlock_journal_fate_bank.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_blastTower1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.blastTower1",
+                "icon_path": "resources/resource_unlock_journal_tower_blast.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_stunTower1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.stunTower1",
+                "icon_path": "resources/resource_unlock_journal_tower_stun.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_frostTower1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.frostTower1",
+                "icon_path": "resources/resource_unlock_journal_tower_frost.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_warriors1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.warriors1",
+                "icon_path": "resources/resource_unlock_journal_vindicator.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_firstOfDiorite1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.firstOfDiorite1",
+                "icon_path": "resources/resource_unlock_journal_ally_spawner.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_firstOfStone1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.firstOfStone1",
+                "icon_path": "resources/resource_unlock_journal_ally_fallen_warrior.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_firstOfBrick1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.firstOfBrick1",
+                "icon_path": "resources/resource_unlock_journal_ally_shield.png",
+                "priority": 2,
+                "display_time": 5.0
+            },
+            "l1_firstOfOak1": {
+                "title": "lost_legend_01.waveReward.title",
+                "message": "lost_legend_01.firstOfOak1",
+                "icon_path": "resources/resource_unlock_journal_ally_sniper.png",
+                "priority": 2,
+                "display_time": 5.0
+            }
+
+
+
+        },
+        "hud_event_sequences": {
+            // id: If notification, must match message name from above data,
+            // type: 0 = notification, 1 = animation, 2 = subtitle
+            // duration: Time in seconds to display notif or play animation
+            // If no duration provided for notification, display_time from message data will be used
+            "resource_first_discovered": [
+                {
+                    "id": "resource_discovered",
+                    "type": 0,
+                    "duration": 0.1
+                },
+                {
+                    "id": "resource_reveal",
+                    "type": 1,
+                    "duration": 0.1
+                },
+                {
+                    "id": "unlock_recipe",
+                    "type": 0,
+                    "duration": 0.1
+                }
+            ]
+        }
+    }
+}

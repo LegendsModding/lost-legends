@@ -1,0 +1,32 @@
+{
+    "format_version": "1.8.0",
+    /***********************************************************************************
+
+									Base Materials
+
+  ************************************************************************************/
+
+
+    /*************************************BLEND RAMP ***************************************/
+
+    "mat_badger_fx_blend_ramp_smoke_fp_light_blue02:mat_badger_particles_blend_ramp": {
+        "uniforms": {
+            "RampsCount": 3
+        },
+        "textures": {
+            "diffuseMap": "textures/particle/tex_fx_smoke_flipbook_light",
+            "rampMap": "textures/particle/tex_fx_ramp_ice_smoke_light"
+        }
+    },
+
+   "mat_badger_fx_blend_ramp_bits_fp_snow_white:mat_badger_particles_blend_ramp": {
+        "uniforms": {
+            "RampsCount": 3
+        },
+        "textures": {
+            "diffuseMap": "textures/particle/tex_fx_parts_bw",
+            "rampMap": "textures/particle/tex_fx_ramp_ice_smoke_light"
+        }
+    }
+
+}

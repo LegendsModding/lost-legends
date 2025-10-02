@@ -1,0 +1,142 @@
+/* Priority values (see TextPacket::DisplayPriority in C++)
+    -3 = CHAT (ie. message log -- middle left)
+    -2 = HIDDEN
+    0 = low (top left)
+    1 = medium (top left)
+    2 = high (center screen)
+    3 = compass (ie. biome names - used only in C++)
+    4 = tutorial (bottom right)
+    5 = error (center screen)
+    6 = onboarding (middle right)
+    7 = songbook (attached to songbook icon top left)
+    8 = map (attached to map icon top left)
+    */
+        /*
+    ==== REQUIRED ====
+    "message",
+    "priority",
+    ==== OPTIONAL ====
+    "display_time",
+    "title",
+    "icon_path", ******** NEED TO SPECIFY .png or .gif ***********
+    "looping",
+    "is_alert",
+    "is_celebratory",
+    "persist"
+    */
+        /*
+    ==== Notification Sequences ====
+    "name_of_sequence": [
+        {
+        "id": "name_of_hud_message",
+        "type": 0 (notification) / 1 (animation) / 2 (subtitle),
+        "duration": 10 (seconds)
+        },
+    ]
+*/
+{
+    "badger:hud_text_messages": {
+        "badger:template": {
+            "parent": "badger:hud_text_messages",
+            "game_mode": "lost_legend_03"
+        },
+        "messages": {
+            "lost_legend_3_defeat_piglin_bases": {
+                "message": "lost_legend_03.introMessage",
+                "priority": 6,
+                "display_time": 16,
+                "title": "lost_legend_03.introMessage.title"
+            },
+            
+            "lost_legend_3_hud_objective": {
+                "message": "lost_legend_03.Llamageddon.hudObjectiveText",
+                "priority": 6,
+                "display_time": 45
+                // "title": "lost_legend_03.Llamageddon.hudObjectiveText.title"
+            },
+            "resource_discovered": {
+                "message": "messages.resource_discovered.description",
+                "title": "messages.resource_discovered.title",
+                "priority": 2,
+                "display_time": 0.0,
+                "audio_event": "BAE_ui_hud_biggest_banner_pos"
+            },
+            "lost_legend_03_victory": {
+                "message": "lost_legend_03.victory.victory",
+                "priority": 2,
+                "display_time": 10,
+                "persist": true,
+                "title": "lost_legend_03.victory.title",
+                "is_celebratory": true,
+                "icon_path": "messages/notif_legends_success.gif",
+                "audio_event": "BAE_mus_stinger_ll3_win" 
+            },
+            "lost_legend_03_fail": {
+                "message": "lost_legend_03.fail.fail",
+                "priority": 2,
+                "display_time": 10,
+                "persist": true,
+                "title": "lost_legend_03.fail.title",
+                "is_alert": true,
+                "icon_path": "messages/notif_legends_fail.gif",
+                "audio_event": "BAE_mus_stinger_ll3_lose" 
+            },
+            "lost_legend_03_remaining_bases_plural": {
+                "title": "lost_legend_03.remaining.title",
+                "message": "lost_legend_03.remaining.bases.plural",
+                "priority": 2,
+                "is_celebratory": true,
+                "display_time": 10,
+                "persist": false,
+                "icon_path": "messages/notif_llama.gif"
+            },
+            "lost_legend_03_remaining_bases_single": {
+                "title": "lost_legend_03.remaining.title",
+                "message": "lost_legend_03.remaining.bases.single",
+                "priority": 2,
+                "is_celebratory": true,
+                "display_time": 10,
+                "persist": false,
+                "icon_path": "messages/notif_llama.gif"
+            },
+            "lost_legend_03_lure": {
+                "message": "lost_legend_03.lure",
+                "priority": 6,
+                "display_time": 10,
+                "persist": false
+            },
+            "lost_legend_03_lava_coil": {
+                "message": "lost_legend_03.lava.coil",
+                "priority": 6,
+                "display_time": 10,
+                "persist": false
+            }
+        },
+        "hud_event_sequences": {
+            // id: If notification, must match message name from above data,
+            // type: 0 = notification, 1 = animation, 2 = subtitle
+            // duration: Time in seconds to display notif or play animation
+            // If no duration provided for notification, display_time from message data will be used
+            "resource_first_discovered": [
+                {
+                    "id": "resource_discovered",
+                    "type": 0,
+                    "duration": 0.0,
+                    "priority": 2
+                },
+                {
+                    "id": "resource_reveal",
+                    "type": 1,
+                    "duration": 0.0,
+                    "priority": 2
+                },
+                {
+                    "id": "unlock_recipe",
+                    "type": 0,
+                    "duration": 0.0,
+                    "priority": 2
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,129 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Kayu	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_02.title=Pembobolan	###Tiny/Title string: 0-30 characters. Title, to release from prison
+lost_legend_02.marketplaceDescription=Selamatkan teman-temanmu dan kalahkan Sang Tak Tertandingi sebelum terlambat. Jika sukses, kamu akan dapat hadiah skin tunggangan Paruh Besar Kabur dari Penjara.	### Moderate string: 40-60 characters. This is a description for the marketplace. Player must create an army and defeat the Unbreakable before they are able to imprison others from the Overworld
+lost_legend_02.objective=Kumpulkan tim kamu dengan menghancurkan portal dan kalahkan Sang Tak Tertandingi.	### Moderate string: 40-60 characters. This is the objective of the legend. The player must put together their army and defeat the Unbreakable.
+lost_legend_02.reward.title=Paruh Besar Kabur dari Penjara	###Tiny/Title string: 0-30 characters. The name of the reward (bird mount skin) for completing this Lost Legend.
+
+lost_legend_02.objectiveMessage=Dalam legenda ini Anda harus menyelamatkan teman-teman Anda yang terkutuk dan mengalahkan Unbreakable sebelum waktu habis. Peta Anda akan memberi tahu Anda pangkalan mana yang memegang sekutu Anda, dan tidak pernah melupakan batas waktu.	###Long string: 60-250 characters. Appears when the player first starts this Lost Legend.
+lost_legend_02.timerStart.title=Hitung mundur dimulai	### Short string: 20-40 characters. Title of a UI element that informs the player that a clock has started on screen. This clock informs them of how much time they have left.
+
+lost_legend_02.timerAnnounceMins.title=Pembaruan Timer	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceMins=%1$d menit tersisa untuk mengalahkan Sang Tak Tertandingi dan dapatkan hadiahmu.	### Tiny String: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+
+lost_legend_02.timerAnnounceSecs.title=Pembaruan Timer	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceSecs=%1$d detik tersisa untuk mengalahkan Sang Tak Tertandingi dan dapatkan hadiahmu.	### Tiny String: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+lost_legend_02.bossBase.title=Sang Tak Tertandingi Menanti	###Tiny/Title string: 0-30 characters. The unbreakable is a named Piglin Boss character
+lost_legend_02.bossBase=Kalahkan mereka sebelum terlambat.	### Short string: 20-40 characters. Message that appears when player is near the boss base. Reminds player to defeat the boss before time expires.
+
+lost_legend_02.timerAnnounceAttemptBoss.title=30 menit tersisa	### Tiny String: 0-20 characters. Title message showing 30 minutes left
+lost_legend_02.timerAnnounceAttemptBoss=Waktu hampir habis untuk mengalahkan Sang Tak Tertandingi.	### Short string: 20-40 characters. Reminder that time is running out to beat the boss
+
+lost_legend_02.timerAnnounceEnd.title=Sang Tak Tertandingi Melarikan Diri	###Tiny/Title string: 0-30 characters. The Unbreakable boss has escaped, player has lost
+lost_legend_02.timerAnnounceEnd=Waktumu habis untuk mengalahkan Sang Tak Tertandingi, tetapi legenda dapat diceritakan ulang. Coba lagi!	### Long string: 60-250 characters. Informs the player that they did not earn the reward, but can continue playing because the boss is still alive.
+
+lost_legend_02.startAnnounce.title=Kalahkan Sang Tak Tertandingi	###Tiny/Title string: 0-30 characters. Defeat the boss named Unbreakable
+lost_legend_02.startAnnounce=|[space]|Piglin menangkap teman-temanmu dan memenjarakan mereka di berbagai markas di Overworld.|[space]|Selamatkan mereka dan kumpulkan timmu untuk mengalahkan Sang Tak Tertandingi.|[space]|Kamu punya 60 menit.	### Long string: 60-250 characters. Objectives for the player to rescue frieds from around the map and defeat the Unbreakable within 60 minutes.{Placeholder="|[space]|","|[space]|","|[space]|"}
+
+lost_legend_02.creeper.title=Portal Hancur	###Tiny/Title string: 0-30 characters. Title: Portal Destroyed. Portals are a piglin structure key to piglin bases
+lost_legend_02.creeper=Kamu membuka kemampuan untuk memunculkan creeper.	### Moderate string: 40-60 characters. Informs the player they can create creepers
+lost_legend_02.creeper.cage.title=Creeper diselamatkan, sekarang ...	### Short string: 20-40 characters. Title indicates that the player has unlocked creepers
+lost_legend_02.creeper.cage=Hancurkan portal dan kamu akan mendapatkan kemampuan untuk mengumpulkan batu bara dan memunculkan lebih banyak creeper.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock creepers and coal gathering.
+
+lost_legend_02.zombie.title=Portal Hancur	###Tiny/Title string: 0-30 characters. Title string. Portal Destroyed
+lost_legend_02.zombie=Kamu membuka kemampuan untuk memunculkan zombie.	### Moderate string: 40-60 characters. Informs the player that they can create zombies
+lost_legend_02.zombie.cage.title=Zombie diselamatkan, sekarang ...	### Short string: 20-40 characters. Title string.
+lost_legend_02.zombie.cage=Hancurkan portal dan kamu akan mendapatkan kemampuan untuk mengumpulkan batu merah dan memunculkan lebih banyak zombie.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock zombies and redstone gathering.
+
+lost_legend_02.skeleton.title=Portal Hancur	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.skeleton=Kamu membuka kemampuan untuk memunculkan kerangka.	### Moderate string: 40-60 characters. Informs the player that they can create skeletons
+lost_legend_02.skeleton.cage.title=Kerangka diselamatkan, sekarang ...	### Short string: 20-40 characters. Title string.
+lost_legend_02.skeleton.cage=Hancurkan portal dan kamu akan mendapatkan kemampuan untuk mengumpulkan berlian dan memunculkan lebih banyak kerangka.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock skeletons and diamond gathering.
+
+lost_legend_02.mossy.title=Portal Hancur	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.mossy=Kamu membuka kemampuan untuk memunculkan golem berlumut.	### Moderate string: 40-60 characters. Informs the player that they can create mossy golems
+lost_legend_02.mossy.cage.title=Golem berlumut diselamatkan, sekarang ...	### Short string: 20-40 characters. Title string.
+lost_legend_02.mossy.cage=Hancurkan portal dan kamu akan mendapatkan kemampuan untuk mengumpulkan besi dan memunculkan lebih banyak golem berlumut.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock mossy golems and iron gathering.
+
+lost_legend_02.grindstone.title=Portal Hancur	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.grindstone=Kamu membuka kemampuan untuk memunculkan golem batu asah.	### Moderate string: 40-60 characters Informs the player that they can create grindstone golems
+lost_legend_02.grindstone.cage.title=Golem batu asah diselamatkan, sekarang ...	### Short string: 20-40 characters. Title string.
+lost_legend_02.grindstone.cage=Hancurkan portal dan kamu akan mendapatkan kemampuan untuk mengumpulkan besi dan memunculkan lebih banyak golem batu asah.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock grindstone golems and iron gathering.
+
+lost_legend_02.foBrick.title=Portal Hancur	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foBrick=Kamu sekarang memiliki kemampuan untuk memikat dan mengarahkan Bata Pertama.	### Short string: 20-40 characters. Informs the player that they can now control the First of Brick
+lost_legend_02.foBrick.cage.title=Bata Pertama dibebaskan, tetapi ...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foBrick.cage=Teman barumu yang besar tidak dapat bergabung denganmu sepenuhnya sampai portal terdekat dihancurkan. Ingatlah untuk kembali ke Yang Pertama setelah portal tidak ada lagi.	### Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foOak.title=Portal Hancur	###Tiny/Title string: 0-30 characters.	Portal Destroyed. Title string.
+lost_legend_02.foOak=Kamu sekarang memiliki kemampuan untuk memikat dan mengarahkan Ek Pertama.	### Short string: 20-40 characters. Informs the player that they can now control the First of Oak
+lost_legend_02.foOak.cage.title=Ek Pertama dibebaskan, tetapi ...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foOak.cage=Teman barumu yang besar tidak dapat bergabung denganmu sepenuhnya sampai portal terdekat dihancurkan. Ingatlah untuk kembali ke Yang Pertama setelah portal tidak ada lagi.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foDiorite.title=Portal Hancur	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foDiorite=Kamu sekarang memiliki kemampuan untuk memikat dan mengarahkan Diorit Pertama.	### Short string: 20-40 characters. Informs the player that they can now control the First of Diorite
+lost_legend_02.foDiorite.cage.title=Diorit Pertama dibebaskan, tetapi ...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foDiorite.cage=Teman barumu yang besar tidak dapat bergabung denganmu sepenuhnya sampai portal terdekat dihancurkan. Ingatlah untuk kembali ke Yang Pertama setelah portal tidak ada lagi.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foStone.title=Portal Hancur	###Tiny/Title string: 20-40 characters. Portal Destroyed. Title string.
+lost_legend_02.foStone=Kamu sekarang memiliki kemampuan untuk memikat dan mengarahkan Batu Pertama.	### Short string: 20-40 characters. Informs the player that they can now control the First of Stone
+lost_legend_02.foStone.cage.title=Batu Pertama dibebaskan, tetapi ...	### Short string: 20-40 characters. Title string.
+lost_legend_02.foStone.cage=Teman barumu yang besar tidak dapat bergabung denganmu sepenuhnya sampai portal terdekat dihancurkan. Ingatlah untuk kembali ke Yang Pertama setelah portal tidak ada lagi.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.creeperBase=Markas Kecil|[divider]||[newline]||*[style.centered]||+[key.item.creeperSpawner]||*[style]||[divider]||[newline]|Ada creeper yang dikurung di markas ini. Bebaskan mereka dan hancurkan portal sehingga kamu dapat memunculkan lebih banyak teman.	### Moderate string: 40-60 characters. Informs the player that the creeper is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.creeperSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.zombieBase=Markas Kecil|[divider]||[newline]||*[style.centered]||+[key.item.zombieSpawner]||*[style]||[divider]||[newline]|Ada zombie yang dikurung di markas ini. Bebaskan mereka dan hancurkan portal sehingga kamu dapat memunculkan lebih banyak teman.	### Moderate string: 40-60 characters. Informs the player that the zombie is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][]|","|*[style.centered]|","|+[key.item.zombieSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.skeletonBase=Markas Kecil|[divider]||[newline]||*[style.centered]||+[key.item.skeletonSpawner]||*[style]||[divider]||[newline]|Ada kerangka yang dikurung di markas ini. Bebaskan mereka dan hancurkan portal sehingga kamu dapat memunculkan lebih banyak teman.	### Moderate string: 40-60 characters. Informs the player that the skeleton is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.skeletonSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.mossyBase=Markas Sedang|[divider]||[newline]||*[style.centered]||+[key.item.supportGolemSpawner]||*[style]||[divider]||[newline]|Ada golem berlumut yang dikurung di markas ini. Bebaskan mereka dan hancurkan portal sehingga kamu dapat memunculkan lebih banyak teman.	### Moderate string: 40-60 characters. Informs the player that the mossy golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.supportGolemSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.grindstoneBase=Markas Sedang|[divider]||[newline]||*[style.centered]||+[key.item.cavalryGolemSpawner]||*[style]||[divider]||[newline]|Ada golem batu asah yang dikurung di markas ini. Bebaskan mereka dan hancurkan portal sehingga kamu dapat memunculkan lebih banyak teman.	### Moderate string: 40-60 characters. Informs the player that the grindstone golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.cavalryGolemSpawner]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foBrickBase.title=Yang Pertama Yang Dipenjara	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foBrickBase.message=Bata Pertama dikurung di markas ini. Bebaskan mereka dan hancurkan portal, maka mereka akan bergabung denganmu dalam pertarungan.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foBrickBase=Markas Besar|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstBrick]||*[style]||[divider]||[newline]|Bata Pertama dikurung di markas ini. Bebaskan dia dan hancurkan portal, maka dia akan bergabung denganmu dalam pertarungan.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstBrick]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foOakBase.title=Yang Pertama Yang Dipenjara	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foOakBase.message=Ek Pertama dikurung di markas ini. Bebaskan mereka dan hancurkan portal, maka mereka akan bergabung denganmu dalam pertarungan.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foOakBase=Markas Besar|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstOak]||*[style]||[divider]||[newline]|Ek Pertama dikurung di markas ini. Bebaskan dia dan hancurkan portal, maka dia akan bergabung denganmu dalam pertarungan.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstOak]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foDioriteBase.title=Yang Pertama Yang Dipenjara	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foDioriteBase.message=Diorit Pertama dikurung di markas ini. Bebaskan mereka dan hancurkan portal, maka mereka akan bergabung denganmu dalam pertarungan.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foDioriteBase=Markas Besar|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstDiorite]||*[style]||[divider]||[newline]|Diorit Pertama dikurung di markas ini. Bebaskan dia dan hancurkan portal, maka dia akan bergabung denganmu dalam pertarungan.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstDiorite]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foStoneBase.title=Yang Pertama Yang Dipenjara	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foStoneBase.message=Batu Pertama dikurung di markas ini. Bebaskan mereka dan hancurkan portal, maka mereka akan bergabung denganmu dalam pertarungan.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foStoneBase=Markas Sedang|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstStone]||*[style]||[divider]||[newline]|Batu Pertama dikurung di markas ini. Bebaskan dia dan hancurkan portal, maka dia akan bergabung denganmu dalam pertarungan.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstStone]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.victory.title=Menang	###Tiny/Title string: 0-30 characters. Player wins
+lost_legend_02.victory=Sang Tak Tertandingi dikalahkan. Selamat atas hadiah yang diperoleh dengan susah payah.	###Short string: 20-40 characters. Success message for beating Unbreakable, a piglin boss, congratulations for earning the reward
+
+lost_legend_02.village.chest.collect.title=Hadiah Peti	###Tiny/Title String: 0-30 characters Title of the message showing the resources after opening the chest. 
+lost_legend_02.village.chest.collect=|[newline]|Kamu dapat |*[style.bold]|%1$d lapis|+[key.item.lapis]||*[style]| .	###Tiny/Title String: 0-30 characters. Message showing the resources earned from opening a chest{Placeholder="|[newline]|","|*[style.bold]|","|+[key.item.lapis]|","|*[style]|"}
+
+
+tips.lost_legend_02.description=Kalahkan Sang Tak Tertandingi dalam 60 menit atau kurang untuk mendapatkan hadiahmu.	##Description as seen from the loading screen. Long string: 60-250 characters

@@ -1,0 +1,31 @@
+{
+  "buildable_cards": [
+    {
+      "unique_card_id": "lost_legend_02_dlc_challengeModeSpawnPoint",
+      "cost": 0,
+      "tags": [
+        "dlc",
+        "challengeModeSpawnPoint"
+      ],
+      "buildable": "badger:poi_zoner_well_of_fate"
+    },
+    {
+      "unique_card_id": "cine_ll02_stage",
+      "cost": 0,
+      "tags": [
+        "ll02_stage"
+      ],
+      "buildable": "badger:cine_ll02_stage"
+    }
+  ],
+  "tag_cards": [
+    {
+      "unique_card_id": "cine_ll02_nis_cage",
+      "cost": 0,
+      "tags": [
+        "ll2_nis_cage"
+      ],
+      "tag": "ll2_nis_cage"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "animation_controllers": {
+    "controller.animation.entity_struct_redstone_launcher.default": {
+      "initial_state": "idle",
+      "states": {
+        "death": {
+          "animations":  [
+            {
+              "death_a": 1.0
+            }
+          ],
+          "on_exit": ["variable.face_anim_frame = 0;"]
+        },
+        "fire": {
+          "animations":  [
+            {
+              "fire_a": 1.0
+            }
+          ],
+          "blend_transition": 0.1,
+          "blend_via_shortest_path": "slerp",
+          "on_entry": ["variable.proj_stone_set_vis = 1;"],
+          "on_exit": ["variable.face_anim_frame = 0;"],
+          "transitions":  [
+            {
+              "reload": "(query.any_animation_finished || variable.isattacking)"
+            },
+            {
+              "death": "variable.is_dead"
+            },
+            {
+              "idle": "(variable.charges > 0)"
+            }
+          ]
+        },
+        "idle": {
+          "animations":  [
+            {
+              "idle_a": 1.0
+            }
+          ],
+          "on_entry": ["variable.mat_charge = 1;"],
+          "on_exit": ["variable.face_anim_frame = 0;"],
+          "sound_effects":  [
+            {
+              "effect": "idle_loop",
+              "enabled": true
+            }
+          ],
+          "transitions":  [
+            {
+              "death": "variable.is_dead"
+            },
+            {
+              "reload": "query.any_animation_finished"
+            },
+            {
+              "fire": "variable.fire"
+            }
+          ]
+        },
+        "reload": {
+          "animations":  [
+            {
+              "reload_a": 1.0
+            }
+          ],
+          "blend_transition": 0.1,
+          "blend_via_shortest_path": "slerp",
+          "on_exit": ["variable.face_anim_frame = 0;"],
+          "transitions":  [
+            {
+              "fire": "variable.fire"
+            },
+            {
+              "death": "variable.is_dead"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "format_version": "1.10.0"
+}

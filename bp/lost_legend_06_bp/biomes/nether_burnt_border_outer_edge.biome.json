@@ -1,0 +1,90 @@
+{
+   "format_version" : "1.13.0",
+   "minecraft:biome" : {
+      "components" : {
+         "badger:overworld_height" : {
+            "height_params" : {
+               "average_height" : 28,
+               "texture_heights": [25, 30]
+            }
+         },
+         "badger:sub_biomes" : {},
+         "badger:visual_biome_attributes" : {
+            "grass" : {
+               "normal" : {
+                  "grass_noise_intensity" : 0.0,
+                  "grass_noise_scale" : 0.50,
+                  "grass_surface_color" : "#5C6135"
+               },
+               "overlay" : {
+                  "grass_overlay_noise_bias" : 0.0,
+                  "grass_overlay_noise_intensity" : 1.0,
+                  "grass_overlay_noise_scale" : 0.8000000119209290,
+                  "grass_overlay_surface_color" : "#A19C4C"
+               }
+            },
+            "map" : {
+               "biome_banner" : "map_screen/banners/legend_banner_biome_skylands.png",
+               "biome_display_name" : "mountain",
+               "common_resource_icon" : "/icons/resources/resource_iron.png",
+               "map_color" : "#606060",
+               "map_color_odd" : "#606060",
+               "map_pattern_index" : 7
+            },
+            "particulates" : {
+               "nether_spores" : 0.50,
+               "sparkles" : 0.0
+            },
+            "rain" : {
+               "downfall" : 0.0,
+               "lower_limit" : 0.2000000029802322,
+               "rain_to_snow_height" : 60,
+               "rain_to_snow_transition_size" : 5,
+               "snow_to_rain_density_ratio" : 0.75,
+               "upper_limit" : 0.6000000238418579
+            },
+            "water" : {
+               "water_blur_distance" : 2.200000047683716,
+               "water_color_blend_distance" : 2.200000047683716,
+               "water_depths_color" : "#355369",
+               "water_surface_color" : "#37556D",
+               "water_surface_transparency" : 0.8000000119209290
+            },
+            "world" : {
+               "sky_weight" : 0.0
+            }
+         },
+         "decorate_exclusive" : {
+            "allowed_biome_tags": [
+               "nether_rotters",
+               "nether_piglin",
+               "nether",
+               "nether_horderunner",
+               "nether_burnt_border",
+               "jungle"
+            ]
+         },
+         "minecraft:surface_parameters" : {
+            "default_surface" : {
+               "mid_material" : "badger:block_burning_edge_var02",
+               "weighted_top_materials" : [
+                  [ "badger:block_burning_edge_var03", 10 ],
+                  [ "badger:block_burning_edge_var04", 10 ],
+                  [ "badger:block_burning_edge_var05", 10 ],
+                  [ "badger:block_burning_edge_vfx", 1 ]
+               ]
+            },
+            "foundation_material" : "block_burning_edge_var02",
+            "sea_floor_depth" : 4,
+            "sea_floor_material" : "block_burning_edge_var02",
+            "sea_material" : "badger:block_water"
+         },
+         "monster" : {},
+         "nether_burnt_border" : {},
+         "overworld" : {}
+      },
+      "description" : {
+         "identifier" : "nether_burnt_border_outer_edge"
+      }
+   }
+}

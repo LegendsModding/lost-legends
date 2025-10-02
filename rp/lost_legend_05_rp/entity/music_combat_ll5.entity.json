@@ -1,0 +1,107 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "badger:music_combat_ll5",
+      "geometry": {
+        "default": "geometry.block_test"
+      }
+    },
+    "components": {
+      "badger:music_2d_emitter": {
+        "priority": 300,
+        "max_distance": 500.0,
+        "on_enter_bae": "",
+        "music_states": [
+          {
+            "state_name": "initial",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 0.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber01",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 1.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber02",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 2.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber03",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 3.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber04",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 4.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber05",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 5.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber06",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 6.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber07",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 7.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber08",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 8.0
+              }
+            ]
+          },
+          {
+            "state_name": "chamber09",
+            "audio_parameters": [
+              {
+                "lost_legend_beat": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      "badger:threat_owner": {
+        "influence_distance": 500,
+        "max_threat": 220,
+        "min_threat": 0,
+        "grow_rate": 1.0,
+        "decay_rate": 0.2
+      }
+    }
+  }
+}

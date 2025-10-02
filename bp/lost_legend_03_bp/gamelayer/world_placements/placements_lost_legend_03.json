@@ -1,0 +1,468 @@
+{
+    "settings": {
+        "seconds_per_played_faction_card": 0.25
+    },
+    "factions": [
+        // WORLD CENTER
+        {
+            "unique_card_id": "legend_3_llama_commando_world_center",
+            "placement_name": "center",
+            "placement_type": "special",
+            "spawn_entity": "badger:world_center_locator",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": ["lg3", "center"],
+            "placement_rules": [
+                {
+                    "game_start": {}
+                }
+            ]
+        },
+        // CENTER VILLAGE
+        {
+            "unique_card_id": "legend_3_llama_commando_center_village",
+            "map_data": "badger:villager_culture_001",
+            "village_data": "badger:villager_village_001",
+            "placement_name": "center_village",
+            "placement_type": "village",
+            "add_to_poi_graph": true,
+            "allow_rivers_nearby": true,
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "utopia_biome_village_stamp",
+                    "manual_height": true,
+                    "manual_height_range": [20, 26]
+                }
+            ],
+            "tags": ["lg3", "center_village"],
+            "jitter": 0.0,
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [0, 6],
+                        "distance_to_zero_score": 0,
+                        "tag_parent": "grasslands",
+                        "weight": 100
+                    }
+                }
+            ]
+        },
+        // Piglin base that's always near the starting area
+        {
+            "unique_card_id": "legend_3_llama_commando_piglin_start_base",
+            "map_data": "badger:piglin_defend_faction",
+            "village_data": "badger:piglin_defend",
+            "placement_name": "piglin_start_base",
+            "placement_type": "base",
+            "add_to_poi_graph": true,
+            "initial_villages": {
+                "small": {
+                    "count": 0,
+                    "invasion": 0
+                },
+                "medium": {
+                    "count": 0,
+                    "invasion": 0
+                },
+                "large": {
+                    "count": 1,
+                    "invasion": 0
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "piglin_biome_defend_small",
+                    "manual_height": true,
+                    "manual_height_range": [4, 8]
+                }
+            ],
+            "tags": ["lg3", "piglin_start_base"],
+            "priority": 1,
+            "placement_rules": [
+                {
+                    "precise_distance": {
+                        "chunk_distance_from_parent": [7, 9],
+                        "distance_to_zero_score": 2,
+                        "jitter_angle": 0.0,
+                        "tag_parent": "center_village",
+                        "initial_direction": 180
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "legend_3_llama_commando_piglin_bases_small_1",
+            "map_data": "badger:piglin_obstacle_faction",
+            "village_data": "badger:piglin_obstacle",
+            "placement_name": "piglin_bases_obstacle_1",
+            "placement_type": "base",
+            "add_to_poi_graph": true,
+            "initial_villages": {
+                "small": {
+                    "count": 0,
+                    "invasion": 0
+                },
+                "medium": {
+                    "count": 1,
+                    "invasion": 0
+                },
+                "large": {
+                    "count": 0,
+                    "invasion": 0
+                },
+                "frontlineA": {
+                    "count": 0,
+                    "invasion": 0
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "piglin_biome_obstacle_medium",
+                    "manual_height": true,
+                    "manual_height_range": [10, 20]
+                }
+            ],
+            "tags": ["lg3", "piglin_bases_obstacle"],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [0, 8],
+                        "distance_to_zero_score": 10,
+                        "tag_parent": "frostlands",
+                        "weight": 50
+                    }
+                },
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [36, 38],
+                        "distance_to_zero_score": 10,
+                        "tag_parent": "center",
+                        "weight": 50
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "legend_3_llama_commando_piglin_bases_small_2",
+            "map_data": "badger:piglin_attack_faction",
+            "village_data": "badger:piglin_attack",
+            "placement_name": "piglin_bases_attack",
+            "placement_type": "base",
+            "add_to_poi_graph": true,
+            "initial_villages": {
+                "small": {
+                    "count": 0,
+                    "invasion": 0
+                },
+                "medium": {
+                    "count": 1,
+                    "invasion": 0
+                },
+                "large": {
+                    "count": 0,
+                    "invasion": 0
+                },
+                "frontlineA": {
+                    "count": 0,
+                    "invasion": 0
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "piglin_attack_medium_01",
+                    "manual_height": true,
+                    "manual_height_range": [10, 20]
+                }
+            ],
+            "tags": ["lg3", "piglin_bases_attack"],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [0, 8],
+                        "distance_to_zero_score": 10,
+                        "tag_parent": "jungle",
+                        "weight": 50
+                    }
+                },
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [24, 28],
+                        "distance_to_zero_score": 10,
+                        "tag_parent": "center"
+                    }
+                }
+            ]
+        },
+        {
+            "unique_card_id": "legend_3_llama_commando_piglin_bases_medium",
+            "map_data": "badger:piglin_defend_faction",
+            "village_data": "badger:piglin_defend",
+            "placement_name": "piglin_bases_medium",
+            "placement_type": "base",
+            "add_to_poi_graph": true,
+            "initial_villages": {
+                "small": {
+                    "count": 0,
+                    "invasion": 0
+                },
+                "medium": {
+                    "count": 1,
+                    "invasion": 0
+                },
+                "large": {
+                    "count": 0,
+                    "invasion": 0
+                },
+                "frontlineA": {
+                    "count": 0,
+                    "invasion": 0
+                }
+            },
+            "textures": [
+                {
+                    "enabled": true,
+                    "texture_key": "primary_texture",
+                    "texture_name": "piglin_biome_defend_medium",
+                    "manual_height": true,
+                    "manual_height_range": [25, 35]
+                }
+            ],
+            "tags": ["lg3", "piglin_bases_defend"],
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [24, 28],
+                        "distance_to_zero_score": 10,
+                        "tag_parent": "center"
+                    }
+                },
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [0, 8],
+                        "distance_to_zero_score": 10,
+                        "tag_parent": "wetlands"
+                    }
+                },
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [36, 40],
+                        "distance_to_zero_score": 10,
+                        "tag_parent": "piglin_bases_attack"
+                    }
+                }
+            ]
+        },
+        // WETLANDS BIOME 1
+        {
+            "unique_card_id": "legend_3_llama_commando_wetlands",
+            "placement_name": "wetlands",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": ["lg3", "wetlands"],
+            "biome": {
+                "biome": "wetlands",
+                "total_pixels": 24,
+                "starting_pixels": 5,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [10, 15],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "center",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+        // GRASSLANDS BIOME
+        {
+            "unique_card_id": "legend_3_llama_commando_grasslands",
+            "placement_name": "grasslands",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": ["lg3", "grasslands"],
+            "biome": {
+                "biome": "grasslands",
+                "total_pixels": 24,
+                "starting_pixels": 6,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [5, 10],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "center",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+        // JUNGLE BIOME
+        {
+            "unique_card_id": "legend_3_llama_commando_jungle",
+            "placement_name": "jungle",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": ["lg3", "jungle"],
+            "biome": {
+                "biome": "jungle",
+                "total_pixels": 24,
+                "starting_pixels": 6,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [15, 20],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "center",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+        // BROKENLANDS BIOME
+        {
+            "unique_card_id": "legend_3_llama_commando_brokenlands",
+            "placement_name": "brokenlands",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": ["lg3", "brokenlands"],
+            "biome": {
+                "biome": "brokenlands",
+                "total_pixels": 24,
+                "starting_pixels": 6,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [10, 12],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "center",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+        // MOUNTAINS BIOME
+        {
+            "unique_card_id": "legend_3_llama_commando_mountains",
+            "placement_name": "mountains",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": ["lg3", "mountains"],
+            "biome": {
+                "biome": "mountain_parent_valleys",
+                "total_pixels": 8,
+                "starting_pixels": 6,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [10, 12],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "center",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+        // FOREST BIOME
+        {
+            "unique_card_id": "legend_3_llama_commando_forest",
+            "placement_name": "forest",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": ["lg3", "forest"],
+            "biome": {
+                "biome": "forest",
+                "total_pixels": 24,
+                "starting_pixels": 6,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [5, 15],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "center",
+                        "weight": 3
+                    }
+                }
+            ]
+        },
+        // FROSTLANDS BIOME
+        {
+            "unique_card_id": "legend_3_llama_commando_frostlands",
+            "placement_name": "frostlands",
+            "placement_type": "biome",
+            "initial_villages": {
+                "small": {
+                    "count": 1
+                }
+            },
+            "tags": ["lg3", "frostlands"],
+            "biome": {
+                "biome": "frostlands",
+                "total_pixels": 24,
+                "starting_pixels": 6,
+                "spread_priority": 1
+            },
+            "placement_rules": [
+                {
+                    "distance": {
+                        "chunk_distance_from_parent": [10, 15],
+                        "distance_to_zero_score": 20,
+                        "tag_parent": "center",
+                        "weight": 3
+                    }
+                }
+            ]
+        }
+    ]
+}

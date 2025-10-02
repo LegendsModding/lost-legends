@@ -1,0 +1,58 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Puu	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of ESC on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a tab character (eg:	), not spaces!
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_07.title=Creeperien kärhämä	### Tiny/Title string: 0-30 characters. Of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_07.marketplaceDescription=Tässä legendassa sinun on tuhottava piglinien portaalitukikohtia vain creepereillä. Mutta aika on kortilla! Liiku nopeasti ja räjäyttele asioita ansaitaksesi karmivan niittäjän sankariolemuksen.	### Marketplace Blurb: Up to 375 characters. Marketplace description of the Lost Legend.
+lost_legend_07.objective=Tuhoa kaikki piglinportaalit ennen kuin aika loppuu.	### Moderate string: 40-60 characters. Brief summary of the Lost Legend's objective.
+lost_legend_07.reward.title=Karmiva niittäjäsankari	### Tiny/Title string: 0-30 characters. Name of the skin awarded to the player for completing Lost Legend 07
+lost_legend_07.core.loop.tutorial.message.title=Tuhoa etuvartioasema	### Tiny/Title string: 0-30 characters. Title of the message shown during the first minute of gameplay. This message helps explain the core game loop to the player.
+lost_legend_07.core.loop.tutorial.message=Kiirehdi! Kutsu creeper tuhotaksesi piglinien tukikohdan.	### Short string: 20-40 characters. Message shown during the first minute of gameplay. This message helps explain the core game loop to the player.
+lost_legend_07.introductory.message.title=Räjäytä kaikki! 	### Tiny/Title string: 0-30 characters. Whimsical title for the message indicating the ingame objective.
+lost_legend_07.introductory.message=Tuhoa creeperien räjähdysvoimalla piglinien portaalitukikohdat.|[space]|Mutta ole vikkelä; jokaisesta tuhoamastasi portaalista saat lisäaikaa.	### Short string: 20-40 characters. Indicates the main objective of the Lost Legend.
+lost_legend_07.victory.message.title=Voitto	### Tiny/Title string: 0-30 characters. Title for the message shown when the player completes the Lost Legend.
+lost_legend_07.victory.message=Tuhosit creeper-ystäviesi kanssa piglinien valloitustoiveet. Onnittelut ansaitusta palkinnosta.	### Moderate string: 40-60 characters. Message text shown when the player completes the Lost Legend.
+lost_legend_07.fail.message.title=Lisää räjähdysvoimaa	### Tiny/Title string: 0-30 characters. Whimsical title for the message shown when the player fails to complete the Lost Legend.
+lost_legend_07.fail.message=Vihollisena oli tällä kertaa aika, mutta legendat voidaan kertoa uudelleen. Kokeile uudelleen! 	### Short string: 20-40 characters. Message text shown when the player fails to complete the Lost Legend.
+lost_legend_07.time.extension.message.title.tiny.outpost=Pieni etuvartioasema kaadettu	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a tiny piglin outpost. 
+lost_legend_07.time.extension.message.title.outpost=Tavallinen etuvartioasema kaadettu	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a piglin outpost.
+lost_legend_07.time.extension.message.title.small.base=Pieni tukikohta tuhottu	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a Small Piglin Base. 
+lost_legend_07.time.extension.message.title.medium.base=Keskikokoinen tukikohta tuhottu	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a Medium Piglin Base. 
+lost_legend_07.time.extension.message.seconds=%1 sekuntia aikaa lisätty kelloon.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of seconds added.
+lost_legend_07.time.extension.message.minutes=%1 minuuttia aikaa lisätty kelloon.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of minutes added.
+lost_legend_07.time.extension.message.minutes.seconds=%1 minuuttia, %2 sekuntia aikaa lisätty kelloon.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of minutes and seconds added.
+lost_legend_07.remaining.piglin.portals=|+[key.item.piglinPortal]| %1 portaalia jäljellä.	### Tiny/Title string: 0-30 characters. Shown onscreen to indicate the number of portals the player still has to destroy.
+lost_legend_07.remaining.piglin.portals.single=|+[key.item.piglinPortal]| %1 portaali jäljellä. Loppu lähestyy!	### Tiny/Title string: 0-30 characters. Shown onscreen to indicate there's one portal left.
+lost_legend_07.remaining.piglin.portals.after.player.death=Tuhoa piglinien portaalitukikohdat ennen kuin aika loppuu!|[space]||+[key.item.piglinPortal]| %1 portaalia jäljellä.	### Moderate string: 40-60 characters. Shown after the player dies and reaffirms the objective. Indicates the number of portals the player still has to destroy.
+lost_legend_07.remaining.piglin.portals.after.player.death.single=Tuhoa piglinien portaalitukikohdat ennen kuin aika loppuu!|[space]||+[key.item.piglinPortal]| %1 portaali jäljellä. 	### Moderate string: 40-60 characters. Shown after the player dies and reaffirms the objective. Indicates that the player has one portal left to destroy.
+lost_legend_07.tiny.outpost.map.tooltip=Pieni etuvartioasema lisää 2 minuuttia.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a tiny bonus.
+lost_legend_07.outpost.map.tooltip=Tavallinen etuvartioasema lisää 3 minuuttia.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a small bonus.
+lost_legend_07.small.piglin.base.map.tooltip=Pieni tukikohta lisää 5 minuuttia.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a medium bonus.
+lost_legend_07.medium.piglin.base.map.tooltip=Keskikokoinen tukikohta lisää 6 minuuttia.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a large bonus.
+lost_legend_07.regenerating.portal.objective.note.title=Portaali parantuu	### Tiny/Title string: 0-30 characters. Title for messsage shown when the player first strikes a portal for a medium-sized base. The portal regenerates, and helps the player understand that this isn't a bug and that the tension of the game is ecsalating. 
+lost_legend_07.regenerating.portal.objective.note=Portaali parantaa itseään. Lyö sitä kaikin voimin.	### Short string: 20-40 characters. Message shown when the player first strikes a portal for a medium-sized base. The portal regenerates, and helps the player understand that this isn't a bug and that the tension of the game is ecsalating. 
+tips.lost_legend_07.description=Tuhoa piglinien portaalitukikohdat ennen kuin aika loppuu. Aina kun portaali sortuu, saat hieman lisäaikaa kelloon.|[space]|Suunnittele reittisi... joka sekunnilla on väliä!	### Long string: 60-250 characters. Message that's shown on the loading screen of the Lost Legend. Explains the premise of the Lost Legend.

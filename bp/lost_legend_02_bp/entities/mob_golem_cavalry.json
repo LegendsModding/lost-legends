@@ -1,0 +1,436 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:mob_golem_cavalry",
+      "runtime_identifier": "badger:badger_mob",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "role": "Cavalry"
+    },
+    "components": {
+      "badger:aabb": {
+        "width": 1.5,
+        "length": 1.5,
+        "height": 1.8
+      },
+      "badger:destroy_on_village_destruction": {
+        "ignore": true
+      },
+      "badger:heartbeat": {
+        "min_expire_time": 240
+      },
+      "badger:spawn_costs": {
+        "costs": [
+          {
+            "item": "iron",
+            "amount": 1
+          },
+          {
+            "item": "emerald",
+            "amount": 1
+          }
+        ],
+        "tickets": [
+          {
+            "ticket": "spawn",
+            "amount": 1
+          }
+        ]
+      },
+      "badger:loot": {
+        "table": "common_golem"
+      },
+      "badger:movement": {
+        "move_speed": 7,
+        "air_control_factor": 0.0
+      },
+      "badger:disbandable": {
+        "priority": 1,
+        "refund_multiplier": 1.0
+      },
+      "badger:physics": {
+        "gravity": -30,
+        "friction": 0.04
+      },
+      "badger:collision_weight": {
+        "weight": 30
+      },
+      "badger:wander": {
+        "wander_frequency": 0.1,
+        "wander_radius": 8
+      },
+      "badger:tags": {
+        "tags": [
+          "cavalry_golem",
+          "cavalry",
+          "mob",
+          "luredirect",
+          "frontline",
+          "golem",
+          "cobblestone_golem_onboarding"
+        ]
+      },
+      "badger:health": {
+        "max_health": 65
+      },
+      "badger:navigation": {
+        "avoidance_lookahead": 15.0,
+        "fall_distance": 10,
+        "avoid_block_damage": true,
+        "ignore_solids_rule": "same_team"
+      },
+      "badger:targeting": {
+        "targeting_priorities": [
+          //Mob_targeting
+          {
+            "name": "cavalry_mob_charge",
+            "max_range": 18,
+            "enable_with_line_of_sight": true,
+            "disable_on_navigation_failure": true,
+            "disabled_duration": 1.5,
+            "action_tickets": {
+              "cc": 1
+            },
+            "include_tags": [
+              "mob"
+            ],
+            "exclude_tags": [
+              "donotattack",
+              "animal"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "charge_attack"
+            ]
+          },
+          //Celebrate
+          {
+            "name": "celebrate",
+            "max_range": 100,
+            "action_tickets": {
+              "sc": 0
+            },
+            "include_tags": [
+              "player"
+            ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly",
+            "actions": [
+              "celebration"
+            ]
+          },
+          //Buildable Targeting
+          {
+            "name": "cavalry_buildable_melee",
+            "max_range": 5,
+            "enable_with_line_of_sight": true,
+            "disable_on_navigation_failure": true,
+            "disabled_duration": 1.5,
+            "include_tags": [
+              "buildable_combat"
+            ],
+            "exclude_tags": [
+              "wall",
+              "donotattack",
+              "pigGoldMine"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "melee_attack"
+            ]
+          },
+          {
+            "name": "cavalry_wall_melee",
+            "max_range": 1,
+            "enable_with_line_of_sight": true,
+            "include_tags": [
+              "wall"
+            ],
+            "exclude_tags": [
+              "piglin_wall",
+              "donotattack"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "melee_attack"
+            ]
+          },
+          {
+            "name": "cavalry_wall_melee_nav_fail",
+            "max_range": 2,
+            "enable_with_line_of_sight": true,
+            "disable_on_navigation_failure": true,
+            "disabled_duration": 1.5,
+            "include_tags": [
+              "wall"
+            ],
+            "exclude_tags": [
+              "piglin_wall",
+              "donotattack"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "melee_attack"
+            ]
+          },
+          //General targeting
+          {
+            "name": "cavalry_enemy_charge",
+            "max_range": 10,
+            "enable_with_line_of_sight": true,
+            "disable_on_navigation_failure": true,
+            "disabled_duration": 1.5,
+            "include_tags": [],
+            "exclude_tags": [
+              "buildable_combat",
+              "piglin_wall",
+              "donotattack"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "charge_attack"
+            ]
+          },
+          {
+            "name": "cavalry_goldmine_melee",
+            "max_range": 2,
+            "enable_with_line_of_sight": true,
+            "disable_on_navigation_failure": true,
+            "disabled_duration": 1.5,
+            "include_tags": [
+              "buildable_combat"
+            ],
+            "exclude_tags": [
+              "wall",
+              "donotattack"
+            ],
+            "alliance_rule_filter": "enemy",
+            "actions": [
+              "melee_attack"
+            ]
+          }
+        ]
+      },
+      "badger:damage_receiver": {
+        "auto_generate_shape": "cylinder",
+        "damage_resistances": {
+          "hazard": 0.5,
+          "ranged": 0.2,
+          "explosion": 0.8,
+          "crush": 5.0,
+          "spore": 0.75
+        }
+      },
+      "badger:resist_status": {
+        "spore_healed": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "burning": {
+          "resisted": false,
+          "time": 0.5,
+          "resistance_persist_time": -1
+        },
+        "engaged": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "stunned": {
+          "resisted": true,
+          "time": 1.0,
+          "resistance_persist_time": 0
+        },
+        "electric_stunned": {
+          "resisted": true,
+          "time": 0.5,
+          "resistance_persist_time": 0
+        },
+        "small_collide": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        },
+        "large_collide": {
+          "resisted": true,
+          "time": 5.0,
+          "resistance_persist_time": 0
+        }
+      },
+      "badger:action_tickets": {
+        "action_tickets": {
+          "cc": 2,
+          "sc": 4,
+          "rc": 2,
+          "ht": 1,
+          "ct": 1
+        }
+      },
+      "badger:target_actions": {
+        "actions": [
+          {
+            "name": "charge_attack",
+            "trigger": "on_charge_attack",
+            "on_hit_target_trigger": "on_golem_cavalry_melee_attack_hit",
+            "predictive_windup": false,
+            "grace_period_between_hits": 0.25,
+            "range": {
+              "max_range": 10
+            },
+            "state_machine": {
+              "wind_up": 0.50,
+              "activation_time": 1.0,
+              "wind_down": 1.25,
+              "cooldown_time": 0.0,
+              "deactivates_on_cooldown": true
+            },
+            "interruptible": {},
+            "shape_area_damage": {
+              "shape": {
+                "type": "wedge",
+                "aperture_angle": 160,
+                "radius": 1.25,
+                "thickness": 3.0,
+                "position": [
+                  0.0,
+                  1.0,
+                  0.5
+                ]
+              },
+              "requires_los": true,
+              "collision": {
+                "include_tags": [],
+                "exclude_tags": [
+                  "stairs",
+                  "buildable_combat"
+                ],
+                "alliance_rule_filter": "enemy"
+              },
+              "damage": {
+                "damage_amount": 2.0,
+                "damage_types": [
+                  "crush"
+                ]
+              },
+              "apply_status": {
+                "stunned": {
+                  "strength": 1.0
+                }
+              },
+              "knockback": {
+                "angle": 80,
+                "force": 12
+              }
+            },
+            "charge": {
+              "speed": 11
+            }
+          },
+          {
+            "name": "melee_attack",
+            "on_hit_target_trigger": "on_golem_cavalry_melee_attack_hit",
+            "predictive_windup": true,
+            "range": {
+              "max_range": 1
+            },
+            "state_machine": {
+              "wind_up": 0.3,
+              "wind_down": 1.4,
+              "cooldown_time": 0.1,
+              "deactivates_on_cooldown": false
+            },
+            "interruptible": {},
+            "shape_area_damage": {
+              "shape": {
+                "type": "wedge",
+                "aperture_angle": 45,
+                "radius": 2,
+                "thickness": 2.2,
+                "position": [
+                  0.0,
+                  1.0,
+                  0.5
+                ]
+              },
+              "requires_los": true,
+              "collision": {
+                "include_tags": [],
+                "exclude_tags": [],
+                "alliance_rule_filter": "enemy"
+              },
+              "damage": {
+                "damage_amount": 0.5,
+                "damage_types": [
+                  "crush"
+                ]
+              }
+            }
+          },
+          {
+            "name": "secondary_combat_position",
+            "range": {
+              "min_range": 3,
+              "max_range": 10
+            }
+          }
+        ]
+      },
+      "badger:aoe": {
+        "shape": {
+          "type": "sphere",
+          "radius": 1.3,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "damage_effects": [
+          {
+            "damage": 0,
+            "damage_types": [],
+            "include_tags": [
+              "mob"
+            ],
+            "exclude_tags": [],
+            "apply_status": {
+              "small_collide": {
+                "strength": 1.0
+              }
+            },
+            "alliance_rule_filter": "enemy"
+          }
+        ]
+      },
+      "badger:mount": {
+        "include_tags": [
+          "rider"
+        ],
+        "alliance_rule_filter": "friendly"
+      },
+      "badger:knockback_resistance": {
+        "affected_scale": 1.0
+      },
+      "badger:village_influence": {
+        "amount": 5
+      },
+      "badger:telemetry_track_banner_order": {
+        "enabled": true
+      },
+      "badger:conditionally_solid_blocks": {
+        "include_tags": [
+          "barrier_waterfall"
+        ],
+        "exclude_tags": []
+      },
+      "badger:template": [
+        "badger:template_mob",
+        "badger:component_leash_on_stop_default",
+        "badger:component_becomes_lost_default"
+      ]
+    }
+  }
+}

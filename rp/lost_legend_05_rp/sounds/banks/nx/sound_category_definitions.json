@@ -1,0 +1,11 @@
+{
+  "format_version": "1.14.0",
+  "sound_category_definitions": {
+    "piglin_ll5_invuln": {
+      "contention_behaviour": "passthrough",
+      "global_maximum": 0,
+      "global_minimum": 0,
+      "max_distance": -1
+    }
+  }
+}

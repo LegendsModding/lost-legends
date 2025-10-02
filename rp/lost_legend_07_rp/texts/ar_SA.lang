@@ -1,0 +1,58 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=الخشب	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of ESC on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a tab character (eg:	), not spaces!
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_07.title=صراع كريبر	### Tiny/Title string: 0-30 characters. Of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_07.marketplaceDescription=في هذه الأسطورة يتعين عليك تدمير قواعد بوابات البيغلين باستخدام الكريبر فقط. لكن الوقت ليس في صالحك! تحرك بسرعة وقم بتفجير الأشياء لتربح مظهر البطل سواث المخيف.	### Marketplace Blurb: Up to 375 characters. Marketplace description of the Lost Legend.
+lost_legend_07.objective=دمّر جميع بوابات البيغلين قبل نفاد الوقت.	### Moderate string: 40-60 characters. Brief summary of the Lost Legend's objective.
+lost_legend_07.reward.title=البطل المخيف سواث	### Tiny/Title string: 0-30 characters. Name of the skin awarded to the player for completing Lost Legend 07
+lost_legend_07.core.loop.tutorial.message.title=دمِّر الموقع الأمامي	### Tiny/Title string: 0-30 characters. Title of the message shown during the first minute of gameplay. This message helps explain the core game loop to the player.
+lost_legend_07.core.loop.tutorial.message=أسرع! استدعِ كريبر لتدمير قاعدة البيغلين.	### Short string: 20-40 characters. Message shown during the first minute of gameplay. This message helps explain the core game loop to the player.
+lost_legend_07.introductory.message.title=فجّر كل شيء! 	### Tiny/Title string: 0-30 characters. Whimsical title for the message indicating the ingame objective.
+lost_legend_07.introductory.message=استخدم القوة التفجيرية للكريبر لتدمير قواعد بوابات البيغلين.|[space]|لكن أسرع؛ لأنك ستحصل على المزيد من الوقت مع كل بوابة تدمرها.	### Short string: 20-40 characters. Indicates the main objective of the Lost Legend.
+lost_legend_07.victory.message.title=نصر	### Tiny/Title string: 0-30 characters. Title for the message shown when the player completes the Lost Legend.
+lost_legend_07.victory.message=لقد نجحت أنت وأصدقاؤك الكريبر في تفجير البيغلين الطامحين في الغزو. تهانينا لحصولك على مكافأة عن استحقاق.	### Moderate string: 40-60 characters. Message text shown when the player completes the Lost Legend.
+lost_legend_07.fail.message.title=ضع المزيد من المتفجرات	### Tiny/Title string: 0-30 characters. Whimsical title for the message shown when the player fails to complete the Lost Legend.
+lost_legend_07.fail.message=لقد كان الوقت هو العدو الحقيقي، ولكن يمكن إعادة سرد الأساطير. حاول مرة أخرى! 	### Short string: 20-40 characters. Message text shown when the player fails to complete the Lost Legend.
+lost_legend_07.time.extension.message.title.tiny.outpost=تم تطهير المركز العسكري الصغير	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a tiny piglin outpost. 
+lost_legend_07.time.extension.message.title.outpost=تم تطهير المركز العسكري العادي	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a piglin outpost.
+lost_legend_07.time.extension.message.title.small.base=تم تدمير قاعدة صغيرة	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a Small Piglin Base. 
+lost_legend_07.time.extension.message.title.medium.base=تم تدمير قاعدة متوسطة	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a Medium Piglin Base. 
+lost_legend_07.time.extension.message.seconds=تمت إضافة %1 من الثواني إلى الساعة.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of seconds added.
+lost_legend_07.time.extension.message.minutes=تمت إضافة %1 من الدقائق إلى الساعة.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of minutes added.
+lost_legend_07.time.extension.message.minutes.seconds=تمت إضافة %1 من الدقائق و%2 من الثواني إلى الساعة.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of minutes and seconds added.
+lost_legend_07.remaining.piglin.portals=مُتبقي |+[key.item.piglinPortal]| %1 من البوابات.	### Tiny/Title string: 0-30 characters. Shown onscreen to indicate the number of portals the player still has to destroy.
+lost_legend_07.remaining.piglin.portals.single=مُتبقى |+[key.item.piglinPortal]| %1 من البوابات. لقد أوشكت على الانتهاء!	### Tiny/Title string: 0-30 characters. Shown onscreen to indicate there's one portal left.
+lost_legend_07.remaining.piglin.portals.after.player.death=دمّر قواعد بوابات البيجلين قبل انتهاء الوقت!|[space]||+[key.item.piglinPortal]| %1 من البوابات متبقية.	### Moderate string: 40-60 characters. Shown after the player dies and reaffirms the objective. Indicates the number of portals the player still has to destroy.
+lost_legend_07.remaining.piglin.portals.after.player.death.single=دمّر قواعد بوابات البيغلين قبل انتهاء الوقت! مُتبقى |[space]||+[key.item.piglinPortal]| %1 من البوابات. 	### Moderate string: 40-60 characters. Shown after the player dies and reaffirms the objective. Indicates that the player has one portal left to destroy.
+lost_legend_07.tiny.outpost.map.tooltip=يضيف المركز العسكري الصغير دقيقتين.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a tiny bonus.
+lost_legend_07.outpost.map.tooltip=يضيف المركز العسكري العادي 3 دقائق.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a small bonus.
+lost_legend_07.small.piglin.base.map.tooltip=تضيف القاعدة الصغيرة 5 دقائق.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a medium bonus.
+lost_legend_07.medium.piglin.base.map.tooltip=تضيف القاعدة المتوسطة 6 دقائق.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a large bonus.
+lost_legend_07.regenerating.portal.objective.note.title=بوابة متجددة	### Tiny/Title string: 0-30 characters. Title for messsage shown when the player first strikes a portal for a medium-sized base. The portal regenerates, and helps the player understand that this isn't a bug and that the tension of the game is ecsalating. 
+lost_legend_07.regenerating.portal.objective.note=البوابة تجدد نفسها. ستحتاج إلى ضربها بكل قوتك.	### Short string: 20-40 characters. Message shown when the player first strikes a portal for a medium-sized base. The portal regenerates, and helps the player understand that this isn't a bug and that the tension of the game is ecsalating. 
+tips.lost_legend_07.description=دمّر قواعد بوابات البيغلين قبل نفاد الوقت. ستحصل على وقت إضافي إلى الساعة في كل مرة تسقط فيها بوابة.|[space]|خطط مسارك… فكل ثانية تحتسب!	### Long string: 60-250 characters. Message that's shown on the loading screen of the Lost Legend. Explains the premise of the Lost Legend.

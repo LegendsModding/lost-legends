@@ -1,0 +1,58 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=원목	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of ESC on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a tab character (eg:	), not spaces!
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_07.title=크리퍼 격돌	### Tiny/Title string: 0-30 characters. Of the Lost Legend. {Formatting=tr-TR;UPPER}{log:ignore=3520} Use uppercase for Turkish except for '%s' and '%1$s' placeholders. Leave these as lower case 's' character and don't modify % or %1$ characters.
+lost_legend_07.marketplaceDescription=이 전설에서는 크리퍼만 사용하여 피글린의 포탈 기지를 파괴해야 합니다. 하지만 시간이 얼마 없습니다! 빠르게 움직여 전부 날려버리고 으스스한 천에 싸인 영웅 스킨을 얻으세요.	### Marketplace Blurb: Up to 375 characters. Marketplace description of the Lost Legend.
+lost_legend_07.objective=시간이 초과되기 전에 피글린 포탈을 모두 파괴하세요.	### Moderate string: 40-60 characters. Brief summary of the Lost Legend's objective.
+lost_legend_07.reward.title=으스스한 천에 싸인 영웅	### Tiny/Title string: 0-30 characters. Name of the skin awarded to the player for completing Lost Legend 07
+lost_legend_07.core.loop.tutorial.message.title=전초 기지 파괴하기	### Tiny/Title string: 0-30 characters. Title of the message shown during the first minute of gameplay. This message helps explain the core game loop to the player.
+lost_legend_07.core.loop.tutorial.message=빨리요! 크리퍼를 소환하여 피글린 기지를 파괴하세요.	### Short string: 20-40 characters. Message shown during the first minute of gameplay. This message helps explain the core game loop to the player.
+lost_legend_07.introductory.message.title=모든 것을 폭발시키세요! 	### Tiny/Title string: 0-30 characters. Whimsical title for the message indicating the ingame objective.
+lost_legend_07.introductory.message=크리퍼의 폭발력을 이용해 피글린의 포탈 기지를 파괴하세요.|[space]|단, 서둘러야 합니다. 포탈을 파괴할 때마다 시간이 더 많이 주어지니까요.	### Short string: 20-40 characters. Indicates the main objective of the Lost Legend.
+lost_legend_07.victory.message.title=승리	### Tiny/Title string: 0-30 characters. Title for the message shown when the player completes the Lost Legend.
+lost_legend_07.victory.message=여러분과 크리퍼 친구들이 정복을 꿈꾸던 피글린의 희망을 날려 버렸습니다. 보상을 받으실 자격이 있습니다. 축하드립니다.	### Moderate string: 40-60 characters. Message text shown when the player completes the Lost Legend.
+lost_legend_07.fail.message.title=더 많은 폭발 적용	### Tiny/Title string: 0-30 characters. Whimsical title for the message shown when the player fails to complete the Lost Legend.
+lost_legend_07.fail.message=진짜 적수는 시간이었지만, 전설은 되살아날 수 있습니다. 다시 도전해 보세요! 	### Short string: 20-40 characters. Message text shown when the player fails to complete the Lost Legend.
+lost_legend_07.time.extension.message.title.tiny.outpost=소형 전초 기지 제거 완료	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a tiny piglin outpost. 
+lost_legend_07.time.extension.message.title.outpost=일반 전초 기지 제거 완료	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a piglin outpost.
+lost_legend_07.time.extension.message.title.small.base=소형 기지 파괴됨	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a Small Piglin Base. 
+lost_legend_07.time.extension.message.title.medium.base=중형 기지 파괴됨	### Tiny/Title string: 0-30 characters. Onscreen message that's shown to the player(s) when they defeat a Medium Piglin Base. 
+lost_legend_07.time.extension.message.seconds=시계에 %1초가 추가되었습니다.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of seconds added.
+lost_legend_07.time.extension.message.minutes=시계에 %1분이 추가되었습니다.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of minutes added.
+lost_legend_07.time.extension.message.minutes.seconds=시계에 %1분 %2초가 추가되었습니다.	### Moderate string: 40-60 characters. Onscreen message that's shown to the player(s) when they defeat a Piglin Base.  Indicates the number of minutes and seconds added.
+lost_legend_07.remaining.piglin.portals=|+[key.item.piglinPortal]| %1 포탈이 남아 있습니다.	### Tiny/Title string: 0-30 characters. Shown onscreen to indicate the number of portals the player still has to destroy.
+lost_legend_07.remaining.piglin.portals.single=|+[key.item.piglinPortal]| %1 포탈이 남아 있습니다. 거의 다 됐습니다!	### Tiny/Title string: 0-30 characters. Shown onscreen to indicate there's one portal left.
+lost_legend_07.remaining.piglin.portals.after.player.death=시간이 초과되기 전에 피글린 포탈 기지를 파괴하세요!|[space]||+[key.item.piglinPortal]| %1개의 포탈이 남아 있습니다.	### Moderate string: 40-60 characters. Shown after the player dies and reaffirms the objective. Indicates the number of portals the player still has to destroy.
+lost_legend_07.remaining.piglin.portals.after.player.death.single=시간이 초과되기 전에 피글린의 포탈 기지를 파괴하세요!|[space]||+[key.item.piglinPortal]| %1 포탈이 남아 있습니다. 	### Moderate string: 40-60 characters. Shown after the player dies and reaffirms the objective. Indicates that the player has one portal left to destroy.
+lost_legend_07.tiny.outpost.map.tooltip=소형 전초 기지는 2분이 추가됩니다.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a tiny bonus.
+lost_legend_07.outpost.map.tooltip=일반 전초 기지는 3분이 추가됩니다.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a small bonus.
+lost_legend_07.small.piglin.base.map.tooltip=소형 기지는 5분이 추가됩니다.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a medium bonus.
+lost_legend_07.medium.piglin.base.map.tooltip=중형 기지는 6분이 추가됩니다.	### Tiny/Title string: 0-30 characters. Shown on the world map when the player hovers over a tiny outpost. Indicates that defeating the piglin base gives a large bonus.
+lost_legend_07.regenerating.portal.objective.note.title=포탈 재생 중	### Tiny/Title string: 0-30 characters. Title for messsage shown when the player first strikes a portal for a medium-sized base. The portal regenerates, and helps the player understand that this isn't a bug and that the tension of the game is ecsalating. 
+lost_legend_07.regenerating.portal.objective.note=포탈이 재생되고 있습니다. 온 힘을 다해 공격해야 합니다.	### Short string: 20-40 characters. Message shown when the player first strikes a portal for a medium-sized base. The portal regenerates, and helps the player understand that this isn't a bug and that the tension of the game is ecsalating. 
+tips.lost_legend_07.description=시간이 초과되기 전에 피글린의 포탈 기지를 파괴하세요. 포탈이 무너질 때마다 시계에 시간이 조금씩 추가됩니다.|[space]|어떤 경로를 따를지 계획을 세우세요... 매초가 중요합니다!	### Long string: 60-250 characters. Message that's shown on the loading screen of the Lost Legend. Explains the premise of the Lost Legend.

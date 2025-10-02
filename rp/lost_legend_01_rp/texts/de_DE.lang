@@ -1,0 +1,90 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Holz	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths:
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_01.title=DER PORTALHAUFEN	###Tiny/Title string: 0-30 characters. Title, a large imposing group of portals. A play on the concept of a 'dogpile'.
+lost_legend_01.marketplaceDescription=Ein Dorf, drei Portale und eine ganze Menge Piglins. Überlebe bis zum Ende, um den Portal-Buster-Helden-Skin zu verdienen.	###The description of the lost legend that is seen from the marketplace. Singular village, three portals and many piglins. Emphasis placed on the high number of piglins. Moderate string: 40-60 characters
+lost_legend_01.objective=Zwanzig Wellen an Piglins werden deinen Brunnen angreifen. Stelle sicher, dass dein Brunnen alles überdauern kann, was der Nether dir entgegenschleudert, um deine Belohnung zu verdienen.	###Long string: 60-250 characters. this tip is a condensed version of the objective that is displayed on the loading screen leading into the legend. survive until and defeat wave 20. Don't let your fountain be deactivated.  ###The greeting message when the legend is loaded. Details the objective from a narrative perspective. 20 groups of piglins attack the fountain. Protect the fountain. Long string: 60-250 characters (should change after review)
+lost_legend_01.reward.title=Portal-Buster-Held	###Tiny/Title string: 0-30 characters. The name of the reward (hero skin) for completing this Lost Legend.
+
+lost_legend_01.currentWaveAnnounceTitle=WELLE	###Tiny/Title string: 0-30 characters. Title string announcing a wave. Wave refers to a game concept where spawned enemies come in as a large group.
+lost_legend_01.currentWaveAnnounce=Welle %1$d	###Tiny/Title string: 0-30 characters. This string announces a numbered wave. Wave refers to a game concept where spawned enemies come in as a large group. %1$d is a script element that displays a number i.e. Wave 14
+
+lost_legend_01.introMessage=|[space]|Beschütze das Dorf vor vielen Wellen von |*[style.bold]|Piglins|+[key.item.piglin]||*[style]|. Mit dem Sieg über die Welle %1$d erhältst du die Belohnung der verlorenen Legende. |[space]|Piglins kommen aus einem, zwei oder allen drei |*[style.bold]|Portalen|+[key.item.piglinPortal]||*[style]|. Die |*[style.bold]|Dorftruhe|+[key.item.fateChest]||*[style]| ist nach jeder Welle mit Ressourcen gefüllt. |[space]| Viel Glück.	###Journal string: 60-250 characters. Defeat wave 20 to unlock a marketplace reward. Piglins may spawn from any of the 3 portals present.{Placeholder="|[space]|","|*[style.bold]|","|+[key.item.piglin]|","|*[style]|","|[space]|","|*[style.bold]|","|+[key.item.piglinPortal]|","|*[style]|","|*[style.bold]|","|+[key.item.fateChest]|","|*[style]|","|[space]|"}
+lost_legend_01.introMessage.title=DORFVERTEIDIGUNG	###Tiny/Title string: 0-30 characters. Objective: You are defending the village
+
+lost_legend_01.village.chest.collect.title=TRUHENBELOHNUNGEN	###Tiny/Title string: 0-30 characters. the rewards you get from the village chest after each wave.
+lost_legend_01.village.chest.collect=|[space]|Du hast %1$s erhalten	###Short string: 20-40 characters. this just shows the resources the player earned. currently unused.{Placeholder="|[space]|"}
+
+lost_legend_01.failure=Die Piglins haben diesmal gewonnen, aber Legenden kann man umschreiben.	###Moderate string: 40-60 characters. You lost, try again. this legend can be told again and maybe the outcome can be changed.
+lost_legend_01.failure.title=BRUNNEN VERLOREN	###Tiny/Title string: 0-30 characters. The fountain structure you were defending was defeated.
+
+lost_legend_01.marketplaceReward.title=GLÜCKWUNSCH	###Short string: 20-40 characters. Title string. congratulations.
+lost_legend_01.marketplaceReward=Du kannst deine Belohnung auf dem Marketplace abholen.	###Long string: 60-250 characters. the reward token is received and players must activate it from the marketplace.
+
+lost_legend_01.resourcesLowTitle=RESSOURCENMANGEL	###Short string: 20-40 characters. The resources you use to build and spawn things are nearing depletion.
+lost_legend_01.resourcesLowMessage=RESSOURCENMANGEL|[newline]|Reiße einige Gebäude ab, wenn du mehr brauchst.	###Long string: 60-250 characters. Players can remove some of their existing structures to earn resources back, should they require more at a moments notice.{Placeholder="|[newline]|"}
+
+lost_legend_01.resourceUnlocked=|[space]|%1$s	###Short string: 20-40 characters. currently unused. Shows what upgrade the player has unlocked.{Placeholder="|[space]|"}
+lost_legend_01.resourceUnlocked.title=NEUE MELODIE FREIGESCHALTET	###Moderate string: 40-60 characters. currently unused. declaring that a new melody has been unlocked, a melody referring to player upgrades.
+
+lost_legend_01.waveBeaten.title=DORFTRUHE AUFGEFÜLLT	###Moderate string: 40-60 characters. currently unused. The chest attached to the village fountain has been filled with resources.
+lost_legend_01.waveBeaten=Welle %1$d abgeschlossen	###Short string: 20-40 characters. currently unused. This displays the wave that has been defeated.
+
+lost_legend_01.waveBegins=Besiege alle Piglins.	###Short string: 20-40 characters. currently unused. Defeat all the piglins attacking your fountain and survive to reach the next wave.
+lost_legend_01.waveBegins.title=WELLE STARTET	###Short string: 20-40 characters. currently unused. the wave is beginning.
+
+lost_legend_01.wavePrep.title=PIGLINS IM ANMARSCH	###Tiny/Title string: 0-30 characters. Piglins are approaching, on their way.
+lost_legend_01.wavePrep=%1$d Sekunden bis zur ersten Welle.	###Moderate string: 40-60 characters. This only displays before the first wave, letting players know they have 20 seconds until the attack begins.
+
+lost_legend_01.victory=Das Dorf ist sicher und der Angriff der Piglins ist vorbei … fürs Erste.	###Moderate string: 40-60 characters. You won, way to go. the village is safe and the piglins are stopping their attack, but this legend can be replayed, which i believe is what the '...for now' indicates.
+lost_legend_01.victory.title=BRUNNEN GERETTET	###Short string: 20-40 characters. the fountain has been saved.
+
+lost_legend_01.waveReward.title=WELLENBELOHNUNG	###Short string: 20-40 characters. Just a title letting players know the below message will show the wave reward, the unlocks they will acquire by opening the chest.
+
+lost_legend_01.iron1=|*[style.bold]|NEU – Eisen|+[key.item.iron]|*[style]||	###Short string: 20-40 characters. New resource available in the chest - iron.{Placeholder="|*[style.bold]|","|+[key.item.iron]|","|*[style]|"}
+lost_legend_01.iron2=|*[style.bold]|Upgrade – Eisenlager|+[key.item.iron]|*[style]||	###Moderate string: 40-60 characters.{Placeholder="|*[style.bold]|","|+[key.item.iron]|","|*[style]|"}
+lost_legend_01.coal1=|*[style.bold]|NEU – Kohle|+[key.item.coal]||*[style]|	###Short string: 20-40 characters. New resource available in the chest - coal.{Placeholder="|*[style.bold]|","|+[key.item.coal]|","|*[style]|"}
+lost_legend_01.coal2=|*[style.bold]|Upgrade – Kohlelager|+[key.item.coal]||*[style]|	###Moderate string: 40-60 characters.{Placeholder="|*[style.bold]|","|+[key.item.coal]|","|*[style]|"}
+lost_legend_01.diamond1=|*[style.bold]|NEU – Diamant|+[key.item.diamond]||*[style]|	###Short string: 20-40 characters. New resource available in the chest - diamond.{Placeholder="|*[style.bold]|","|+[key.item.diamond]|","|*[style]|"}
+lost_legend_01.diamond2=|*[style.bold]|Upgrade – Diamantlager|+[key.item.diamond]||*[style]|	###Moderate string: 40-60 characters.{Placeholder="|*[style.bold]|","|+[key.item.diamond]|","|*[style]|"}
+lost_legend_01.redstone1=|*[style.bold]|NEU – Redstone|+[key.item.redstone]||*[style]|	###Short string: 20-40 characters. New resource available in the chest - redstone.{Placeholder="|*[style.bold]|","|+[key.item.redstone]|","|*[style]|"}
+lost_legend_01.redstone2=|*[style.bold]|Upgrade – Redstonelager|+[key.item.redstone]||*[style]|	###Moderate string: 40-60 characters.{Placeholder="|*[style.bold]|","|+[key.item.redstone]|","|*[style]|"}
+lost_legend_01.gold1=|*[style.bold]|NEU – Gold|+[key.item.gold]||*[style]|	###Short string: 20-40 characters. New resource available in the chest - gold.{Placeholder="|*[style.bold]|","|+[key.item.gold]|","|*[style]|"}
+lost_legend_01.common1=|*[style.bold]|Upgrade – Gewöhnliches Ressourcenlager|+[key.item.wood]||+[key.item.stone]||+[key.item.lapis]||+[key.item.prismarine]|*[style]|	###Moderate string: 40-60 characters. this is comparable to the fatebank upgrade from campaign - the core resources wood, stone, gold and lapis all have their maximum capacity increased. players can store more of these resources.{Placeholder="|*[style.bold]|","|+[key.item.wood]|","|+[key.item.stone]|","|+[key.item.lapis]|","|+[key.item.prismarine]|","|*[style]|"}
+lost_legend_01.blastTower1=|*[style.bold]|NEU – Sprengturm|+[key.item.blastTower]||*[style]|	###Long string: 60-250 characters. POI blast tower unlocked.{Placeholder="|*[style.bold]|","|+[key.item.blastTower]|","|*[style]|"}
+lost_legend_01.stunTower1=|*[style.bold]|NEU – Betäubungsturm|+[key.item.stunTower]||*[style]|	###Long string: 60-250 characters. POI stun tower unlocked.{Placeholder="|*[style.bold]|","|+[key.item.stunTower]|","|*[style]|"}
+lost_legend_01.frostTower1=|*[style.bold]|NEU – Frostturm|+[key.item.frostTower]||*[style]|	###Long string: 60-250 characters. POI frost tower unlocked.{Placeholder="|*[style.bold]|","|+[key.item.frostTower]|","|*[style]|"}
+lost_legend_01.warriors1=|*[style.bold]|NEU – Krieger-Spawner|+[key.item.vindicatorSpawner]||*[style]|	###Moderate string: 40-60 characters. Warrior spawner unlocked. This is the same as the warrior spawner in PVP.{Placeholder="|*[style.bold]|","|+[key.item.vindicatorSpawner]|","|*[style]|"}
+lost_legend_01.firstOfDiorite1=|*[style.bold]|NEU – Spawner für den ersten Diorit|+[key.item.spawnerFirstDiorite]||*[style]|	###Moderate string: 40-60 characters. First of diorite spawner unlocked.{Placeholder="|*[style.bold]|","|+[key.item.spawnerFirstDiorite]|","|*[style]|"}
+lost_legend_01.firstOfStone1=|*[style.bold]|NEU – Spawner des ersten Steins|+[key.item.spawnerFirstStone]||*[style]|	###Moderate string: 40-60 characters. First of stone spawner unlocked.{Placeholder="|*[style.bold]|","|+[key.item.spawnerFirstStone]|","|*[style]|"}
+lost_legend_01.firstOfBrick1=|*[style.bold]|NEU – Spawner des ersten Ziegels|+[key.item.spawnerFirstBrick]||*[style]|	###Moderate string: 40-60 characters. first of brick spawner unlocked.{Placeholder="|*[style.bold]|","|+[key.item.spawnerFirstBrick]|","|*[style]|"}
+lost_legend_01.firstOfOak1=|*[style.bold]|NEU – Spawner der ersten Eiche|+[key.item.spawnerFirstOak]||*[style]|	###Moderate string: 40-60 characters. first of oak spawner unlocked.{Placeholder="|*[style.bold]|","|+[key.item.spawnerFirstOak]|","|*[style]|"}
+
+tips.lost_legend_01.description=Besiege 20 Wellen von Piglins, die das Dorf angreifen, um die Belohnung zu erhalten. Lass nicht zu, dass die Piglins den Dorfbrunnen zerstören.	###Long string: 60-250 characters. this tip is a condensed version of the objective that is displayed on the loading screen leading into the legend. survive until and defeat wave 20. Don't let your fountain be deactivated.

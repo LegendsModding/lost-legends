@@ -1,0 +1,64 @@
+{
+   "format_version": "1.14.0",
+   "sound_definitions": {
+      "BAE_cine_ll02_c01": {
+         "actions": [
+            {
+               "action_type": "sound_event",
+               "external_event_guid": "{f4bdb643-8a90-49df-8de7-f968d48e3b9f}",
+               "external_event_name": "event:/cinematics/ll02/cine_ll02_c01"
+            }
+         ],
+         "category": "cinematic"
+      },
+      "BAE_cine_ll02_c01_end": {
+         "actions": [
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 1.0,
+               "target": "global"
+            }
+         ],
+         "category": "param_change"
+      },
+      "BAE_cine_ll02_c01_stop": {
+         "actions": [
+            {
+               "action_type": "stop_event_on_target",
+               "name": "event:/cinematics/ll02/cine_ll02_c01",
+               "target": "global"
+            },
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 1.0,
+               "target": "global"
+            }
+         ],
+         "category": "stop_event"
+      },
+      "BAE_ll02_saved_game_load": {
+         "actions": [
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 1.0,
+               "target": "global"
+            }
+         ],
+         "category": "param_change"
+      },
+      "BAE_ll02_saved_game_load_last_5_minutes": {
+         "actions": [
+            {
+               "action_type": "param_change",
+               "name": "lost_legend_beat",
+               "param": 3.0,
+               "target": "global"
+            }
+         ],
+         "category": "param_change"
+      }
+   }
+}

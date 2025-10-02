@@ -1,0 +1,26 @@
+{
+  "custom_game_rules": {
+    "rules": {
+      "campaignbasesenabled": true,
+      "matchstartbyhqsbuilt": false,
+      "matchendbylasthqstanding": false,
+      "autoplacehqsontimer": false,
+      "teamcount": 1,
+      "invasionenabled": false,
+      "custom_stone_density": 0,
+      "custom_iron_density": 0,
+      "custom_redstone_density": 0,
+      "custom_coal_density": 0,
+      "custom_diamond_density": 0,
+      "roaming_animals": false,
+      "roaming_piglins": false,
+      "piglins_guard_resources": false,
+      "prevent_obstacles_on_poi_graph": true,
+      "world_mobs": false
+    },
+    "badger:template": {
+      "parent": "custom_game_rules",
+      "game_mode": "lost_legend_09"
+    }
+  }
+}

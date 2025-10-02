@@ -1,0 +1,26 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:spatial_trigger_village_generic",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": false
+    },
+    "components": {
+      "badger:buildable_requirement": {},
+      "badger:aabb": {
+        "width": 150.0,
+        "height": 30.0
+      },
+      "badger:trigger_criteria": {
+        "filters": [
+          {
+            "include_tags": [ "powerfulEnemy" ],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly"
+          }
+        ]
+      }
+    }
+  }
+}

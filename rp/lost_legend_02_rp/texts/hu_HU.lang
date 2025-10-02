@@ -1,0 +1,129 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #   - add them in alphabetical order to minimize merge conflicts
+## 03 #   - use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #   - when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #       resources.wood.name=Fa	### The name of the Wood resource the player harvests from trees.
+## 06 #   - if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #   - if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #   - if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # Arguments:
+## 11 #	  - %1$s will be replaced by arguments passed contextually by the system.
+## 12 #   - %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #   - $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #   -|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #   -|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #   - Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #   - Always have three ### after strings. Also only use a TAB not spaces.
+## 19 #   - String Lengths
+## 20 #   - Tiny/Title string: 0-30 characters.
+## 21 #   - Short string: 20-40 characters.
+## 22 #   - Moderate string: 40-60 characters.
+## 23 #   - Long string: 60-250 characters.
+## 24 #   - Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_02.title=A szökés	###Tiny/Title string: 0-30 characters. Title, to release from prison
+lost_legend_02.marketplaceDescription=Mentsd meg a barátaidat, és győzd le a Megtörhetetlent, mielőtt túl késő lenne. Ha sikerrel jársz, tiéd a jutalom: A szökés Nagycsőrű hátasfelülete.	### Moderate string: 40-60 characters. This is a description for the marketplace. Player must create an army and defeat the Unbreakable before they are able to imprison others from the Overworld
+lost_legend_02.objective=Állítsd össze a csapatodat a portálok megsemmisítésével, és győzd le a Megtörhetetlent!	### Moderate string: 40-60 characters. This is the objective of the legend. The player must put together their army and defeat the Unbreakable.
+lost_legend_02.reward.title=A szökés: Nagycsőrű	###Tiny/Title string: 0-30 characters. The name of the reward (bird mount skin) for completing this Lost Legend.
+
+lost_legend_02.objectiveMessage=Ebben a legendában meg kell mentened megszállott barátaidat, és le kell győznöd a Megtörhetetlent, mielőtt lejár az idő. A térképed megmutatja, hogy melyik bázis melyik szövetségesedet tartalmazza, és soha nem felejted el az időkorlátot.	###Long string: 60-250 characters. Appears when the player first starts this Lost Legend.
+lost_legend_02.timerStart.title=Megkezdődött a visszaszámlálás	### Short string: 20-40 characters. Title of a UI element that informs the player that a clock has started on screen. This clock informs them of how much time they have left.
+
+lost_legend_02.timerAnnounceMins.title=Időzítőfrissítés	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceMins=%1$d perced van még, hogy legyőzd a Megtörhetetlent és megszerezd a jutalmat.	### Tiny String: 0-20 characters. Shows how many minutes remaining. %1$d will be replaced by a number
+
+lost_legend_02.timerAnnounceSecs.title=Időzítőfrissítés	###Tiny/Title string: 0-30 characters. The timer is a ui element that appears on screen. This title tells the player how much time remaining
+lost_legend_02.timerAnnounceSecs=%1$d másodperced van még, hogy legyőzd a Megtörhetetlent és megszerezd a jutalmat.	### Tiny String: 0-20 characters. Shows how many seconds remaining. %1$d will be replaced by a number
+
+lost_legend_02.bossBase.title=A Megtörhetetlen rád vár	###Tiny/Title string: 0-30 characters. The unbreakable is a named Piglin Boss character
+lost_legend_02.bossBase=Győzd le, mielőtt túl késő lenne.	### Short string: 20-40 characters. Message that appears when player is near the boss base. Reminds player to defeat the boss before time expires.
+
+lost_legend_02.timerAnnounceAttemptBoss.title=30 perc van hátra	### Tiny String: 0-20 characters. Title message showing 30 minutes left
+lost_legend_02.timerAnnounceAttemptBoss=Fogy az idő, hogy legyőzd a Megtörhetetlent.	### Short string: 20-40 characters. Reminder that time is running out to beat the boss
+
+lost_legend_02.timerAnnounceEnd.title=A Megtörhetetlen megszökött	###Tiny/Title string: 0-30 characters. The Unbreakable boss has escaped, player has lost
+lost_legend_02.timerAnnounceEnd=Kifutottál az időből, hogy legyőzd a Megtörhetetlent, de a legendákat újra el lehet mesélni. Próbáld újra!	### Long string: 60-250 characters. Informs the player that they did not earn the reward, but can continue playing because the boss is still alive.
+
+lost_legend_02.startAnnounce.title=Győzd le a Megtörhetetlent	###Tiny/Title string: 0-30 characters. Defeat the boss named Unbreakable
+lost_legend_02.startAnnounce=|[space]|A piglinek elfogták a barátaidat, és bebörtönözték őket a Felvilág különböző bázisain.|[space]|Mentsd meg őket, és állítsd össze a csapatodat, hogy legyőzd a Megtörhetetlent.|[space]|60 perced van.	### Long string: 60-250 characters. Objectives for the player to rescue frieds from around the map and defeat the Unbreakable within 60 minutes.{Placeholder="|[space]|","|[space]|","|[space]|"}
+
+lost_legend_02.creeper.title=A portál megsemmisült	###Tiny/Title string: 0-30 characters. Title: Portal Destroyed. Portals are a piglin structure key to piglin bases
+lost_legend_02.creeper=Feloldottad a képességet, hogy creepereket idézz.	### Moderate string: 40-60 characters. Informs the player they can create creepers
+lost_legend_02.creeper.cage.title=A creeperek megmenekültek, most…	### Short string: 20-40 characters. Title indicates that the player has unlocked creepers
+lost_legend_02.creeper.cage=Pusztítsd el a portált, hogy megszerezd a képességet, amivel szenet gyűjthetsz és újabb creepereket idézhetsz.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock creepers and coal gathering.
+
+lost_legend_02.zombie.title=A portál megsemmisült	###Tiny/Title string: 0-30 characters. Title string. Portal Destroyed
+lost_legend_02.zombie=Feloldottad a képességet, hogy zombikat idézz.	### Moderate string: 40-60 characters. Informs the player that they can create zombies
+lost_legend_02.zombie.cage.title=A zombik megmenekültek, most…	### Short string: 20-40 characters. Title string.
+lost_legend_02.zombie.cage=Pusztítsd el a portált, hogy megszerezd a képességet, amivel vöröskövet gyűjthetsz és újabb zombikat idézhetsz.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock zombies and redstone gathering.
+
+lost_legend_02.skeleton.title=A portál megsemmisült	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.skeleton=Feloldottad a képességet, hogy csontvázakat idézz.	### Moderate string: 40-60 characters. Informs the player that they can create skeletons
+lost_legend_02.skeleton.cage.title=A csontvázak megmenekültek, most…	### Short string: 20-40 characters. Title string.
+lost_legend_02.skeleton.cage=Pusztítsd el a portált, hogy megszerezd a képességet, amivel gyémántot gyűjthetsz és újabb csontvázakat idézhetsz.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock skeletons and diamond gathering.
+
+lost_legend_02.mossy.title=A portál megsemmisült	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.mossy=Feloldottad a képességet, hogy mohagólemeket idézz.	### Moderate string: 40-60 characters. Informs the player that they can create mossy golems
+lost_legend_02.mossy.cage.title=A mohagólemek megmenekültek, most…	### Short string: 20-40 characters. Title string.
+lost_legend_02.mossy.cage=Pusztítsd el a portált, hogy megszerezd a képességet, amivel vasat gyűjthetsz és újabb mohagólemeket idézhetsz.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock mossy golems and iron gathering.
+
+lost_legend_02.grindstone.title=A portál megsemmisült	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.grindstone=Feloldottad a képességet, hogy köszörükő gólemeket idézz.	### Moderate string: 40-60 characters Informs the player that they can create grindstone golems
+lost_legend_02.grindstone.cage.title=A köszörűkő gólemek megmenekültek, most…	### Short string: 20-40 characters. Title string.
+lost_legend_02.grindstone.cage=Pusztítsd el a portált, hogy megszerezd a képességet, amivel vasat gyűjthetsz és újabb köszörükő gólemeket idézhetsz.	### Moderate string: 40-60 characters. Reminder for the player to destroy the Portal in order to unlock grindstone golems and iron gathering.
+
+lost_legend_02.foBrick.title=A portál megsemmisült	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foBrick=Most már képes vagy előcsalogatni és irányítani az Ősi téglagólemet.	### Short string: 20-40 characters. Informs the player that they can now control the First of Brick
+lost_legend_02.foBrick.cage.title=Az ősi téglagólem kiszabadult, de…	### Short string: 20-40 characters. Title string.
+lost_legend_02.foBrick.cage=Termetes új barátod nem tud teljesen csatlakozni hozzád, amíg a közeli portál el nem pusztult. Ne felejts el visszatérni a Ősi kőgólemhez, ha a portál megszűnt.	### Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foOak.title=A portál megsemmisült	###Tiny/Title string: 0-30 characters.	Portal Destroyed. Title string.
+lost_legend_02.foOak=Most már képes vagy előcsalogatni és irányítani az Ősi tölgygólemet.	### Short string: 20-40 characters. Informs the player that they can now control the First of Oak
+lost_legend_02.foOak.cage.title=Az ősi tölgygólem kiszabadult, de…	### Short string: 20-40 characters. Title string.
+lost_legend_02.foOak.cage=Termetes új barátod nem tud teljesen csatlakozni hozzád, amíg a közeli portál el nem pusztult. Ne felejts el visszatérni a Ősi kőgólemhez, ha a portál megszűnt.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foDiorite.title=A portál megsemmisült	###Tiny/Title string: 0-30 characters. Portal Destroyed. Title string.
+lost_legend_02.foDiorite=Most már képes vagy előcsalogatni és irányítani az Ősi dioritgólemet.	### Short string: 20-40 characters. Informs the player that they can now control the First of Diorite
+lost_legend_02.foDiorite.cage.title=Az ősi dioritgólem kiszabadult, de…	### Short string: 20-40 characters. Title string.
+lost_legend_02.foDiorite.cage=Termetes új barátod nem tud teljesen csatlakozni hozzád, amíg a közeli portál el nem pusztult. Ne felejts el visszatérni a Ősi kőgólemhez, ha a portál megszűnt.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.foStone.title=A portál megsemmisült	###Tiny/Title string: 20-40 characters. Portal Destroyed. Title string.
+lost_legend_02.foStone=Most már képes vagy előcsalogatni és irányítani az Ősi kőgólemet.	### Short string: 20-40 characters. Informs the player that they can now control the First of Stone
+lost_legend_02.foStone.cage.title=Az ősi kőgólem kiszabadult, de…	### Short string: 20-40 characters. Title string.
+lost_legend_02.foStone.cage=Termetes új barátod nem tud teljesen csatlakozni hozzád, amíg a közeli portál el nem pusztult. Ne felejts el visszatérni a Ősi kőgólemhez, ha a portál megszűnt.	###Long string: 60-250 characters. Reminder for the player to destroy the Portal in order to fully control the First.
+
+lost_legend_02.creeperBase=Kis bázis|[divider]||[newline]||*[style.centered]||+[key.item.creeperSpawner]||*[style]||[divider]||[newline]|Ezen a bázison creepereket tartanak fogva. Szabadítsd ki őket, és pusztítsd el a portált, hogy még több barátot idézhess meg.	### Moderate string: 40-60 characters. Informs the player that the creeper is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.creeperSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.zombieBase=Kis bázis|[divider]||[newline]||*[style.centered]||+[key.item.zombieSpawner]||*[style]||[divider]||[newline]|Ezen a bázison zombikat tartanak fogva. Szabadítsd ki őket, és pusztítsd el a portált, hogy még több barátot idézhess meg.	### Moderate string: 40-60 characters. Informs the player that the zombie is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][]|","|*[style.centered]|","|+[key.item.zombieSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.skeletonBase=Kis bázis|[divider]||[newline]||*[style.centered]||+[key.item.skeletonSpawner]||*[style]||[divider]||[newline]|Ezen a bázison csontvázakat tartanak fogva. Szabadítsd ki őket, és pusztítsd el a portált, hogy még több barátot idézhess meg.	### Moderate string: 40-60 characters. Informs the player that the skeleton is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.skeletonSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.mossyBase=Közepes bázis|[divider]||[newline]||*[style.centered]||+[key.item.supportGolemSpawner]||*[style]||[divider]||[newline]|Ezen a bázison mohagólemeket tartanak fogva. Szabadítsd ki őket, és pusztítsd el a portált, hogy még több barátot idézhess meg.	### Moderate string: 40-60 characters. Informs the player that the mossy golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.supportGolemSpawner]|","|*[style]|","|[divider]|"}
+lost_legend_02.grindstoneBase=Közepes bázis|[divider]||[newline]||*[style.centered]||+[key.item.cavalryGolemSpawner]||*[style]||[divider]||[newline]|Ezen a bázison köszörűkőgólemeket tartanak fogva. Szabadítsd ki őket, és pusztítsd el a portált, hogy még több barátot idézhess meg.	### Moderate string: 40-60 characters. Informs the player that the grindstone golem is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.cavalryGolemSpawner]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foBrickBase.title=Bebörtönzött ősi	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foBrickBase.message=Ezen a bázison tartják fogva az Ősi téglagólemet. Szabadítsd ki, és pusztítsd el a portált, így ő is csatlakozhat hozzád a harcban.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foBrickBase=Nagy bázis|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstBrick]||*[style]||[divider]||[newline]|Ezen a bázison tartják fogva az Ősi téglagólemet. Szabadítsd ki, és pusztítsd el a portált, így ő is csatlakozhat hozzád a harcban.	### Moderate string: 40-60 characters. Informs the player that the First of Brick is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstBrick]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foOakBase.title=Bebörtönzött ősi	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foOakBase.message=Ezen a bázison tartják fogva az Ősi tölgygólemet. Szabadítsd ki, és pusztítsd el a portált, így ő is csatlakozhat hozzád a harcban.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foOakBase=Nagy bázis|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstOak]||*[style]||[divider]||[newline]|Ezen a bázison tartják fogva az Ősi tölgygólemet. Szabadítsd ki, és pusztítsd el a portált, így ő is csatlakozhat hozzád a harcban.	### Moderate string: 40-60 characters. Informs the player that the First of Oak is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstOak]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foDioriteBase.title=Bebörtönzött ősi	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foDioriteBase.message=Ezen a bázison tartják fogva az Ősi dioritgólemet. Szabadítsd ki, és pusztítsd el a portált, így ő is csatlakozhat hozzád a harcban.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foDioriteBase=Nagy bázis|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstDiorite]||*[style]||[divider]||[newline]|Ezen a bázison tartják fogva az Ősi dioritgólemet. Szabadítsd ki, és pusztítsd el a portált, így ő is csatlakozhat hozzád a harcban.	### Moderate string: 40-60 characters. Informs the player that the First of Diorite is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstDiorite]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.foStoneBase.title=Bebörtönzött ősi	###Tiny/Title string: 0-30 characters. Imprisoned First. Firsts are a Host created mob that the player can have come to their aid.
+lost_legend_02.foStoneBase.message=Ezen a bázison tartják fogva az Ősi kőgólemet. Szabadítsd ki, és pusztítsd el a portált, így ő is csatlakozhat hozzád a harcban.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.
+lost_legend_02.foStoneBase=Közepes bázis|[divider]||[newline]||*[style.centered]||+[key.item.spawnerFirstStone]||*[style]||[divider]||[newline]|Ezen a bázison tartják fogva az Ősi kőgólemet. Szabadítsd ki, és pusztítsd el a portált, így ő is csatlakozhat hozzád a harcban.	### Moderate string: 40-60 characters. Informs the player that the First of Stone is inside the base nearby and they must destroy the base to free it.{Placeholder="|[divider][newline]|","|*[style.centered]|","|+[key.item.spawnerFirstStone]|","|*[style]|","|[divider]|"}
+
+lost_legend_02.victory.title=Győzelem	###Tiny/Title string: 0-30 characters. Player wins
+lost_legend_02.victory=Legyőzted a Megtörthetetlent. Gratulálunk a jól megérdemelt jutalomhoz!	###Short string: 20-40 characters. Success message for beating Unbreakable, a piglin boss, congratulations for earning the reward
+
+lost_legend_02.village.chest.collect.title=Ládajutalmak	###Tiny/Title String: 0-30 characters Title of the message showing the resources after opening the chest. 
+lost_legend_02.village.chest.collect=|[newline]|Kaptál |*[style.bold]|%1$d lazuritot|+[key.item.lapis]||*[style]| .	###Tiny/Title String: 0-30 characters. Message showing the resources earned from opening a chest{Placeholder="|[newline]|","|*[style.bold]|","|+[key.item.lapis]|","|*[style]|"}
+
+
+tips.lost_legend_02.description=Győzd le a Megtörhetetlent legfeljebb 60 perc alatt, hogy megszerezd a jutalmadat.	##Description as seen from the loading screen. Long string: 60-250 characters

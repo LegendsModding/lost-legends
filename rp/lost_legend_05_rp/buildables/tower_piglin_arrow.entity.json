@@ -1,0 +1,19 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "badger:tower_piglin_arrow"
+    },
+    "components": {
+      "badger:template": {
+        "parent": "badger:tower_piglin_arrow",
+        "game_mode": "lost_legend_05"
+      },
+      "badger:presentation_event": {
+        "on_construction_start": {
+          "audio": "BAE_piglin_engineer_build_start"
+        }
+      }
+    }
+  }
+}

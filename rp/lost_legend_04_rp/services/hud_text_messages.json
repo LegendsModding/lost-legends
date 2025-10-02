@@ -1,0 +1,193 @@
+{ /* Priority values (see TextPacket::DisplayPriority in C++)
+-3 = CHAT (ie. message log -- middle left)
+-2 = HIDDEN
+0 = low (top left)
+1 = medium (top left)
+2 = high (center screen)
+3 = compass (ie. biome names - used only in C++)
+4 = tutorial (bottom right)
+5 = error (center screen)
+6 = onboarding (middle right)
+7 = songbook (attached to songbook icon top left)
+8 = map (attached to map icon top left)
+*/
+    /*
+==== REQUIRED ====
+"message",
+"priority",
+==== OPTIONAL ====
+"display_time",
+"title",
+"icon_path", ******** NEED TO SPECIFY .png or .gif ***********
+"looping",
+"is_alert",
+"is_celebratory",
+"persist"
+*/
+    /*
+==== Notification Sequences ====
+"name_of_sequence": [
+  {
+    "id": "name_of_hud_message",
+    "type": 0 (notification) / 1 (animation) / 2 (subtitle),
+    "duration": 10 (seconds)
+  },
+]
+*/
+    "badger:hud_text_messages": {
+        "badger:template": {
+            "parent": "badger:hud_text_messages",
+            "game_mode": "lost_legend_04"
+        },
+        "messages": {
+            "lost_legend_04_welcome_message": {
+                "message": "lost_legend_04.introMessage",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_04.introMessage.title"
+            },
+            "lost_legend_04_monster_spawned": {
+                "message": "lost_legend_04.monsterSighted",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_04.monsterSighted.title",
+                "icon_path": "messages/notif_piglin_boss_horderunners.gif",
+                "is_alert": true
+            },
+            "lost_legend_04_remaining_villages_nudge_4": {
+                "message": "lost_legend_04.objective.4_remaining_villages",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_04.objective.4_remaining_villages.title"
+            },
+            "lost_legend_04_remaining_villages_nudge_3": {
+                "message": "lost_legend_04.objective.3_remaining_villages",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_04.objective.3_remaining_villages.title"
+            },
+            "lost_legend_04_remaining_villages_nudge_2": {
+                "message": "lost_legend_04.objective.2_remaining_villages",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_04.objective.2_remaining_villages.title"
+            },
+            "lost_legend_04_remaining_villages_nudge_1": {
+                "message": "lost_legend_04.objective.1_remaining_villages",
+                "priority": 6,
+                "display_time": 10,
+                "title": "lost_legend_04.objective.1_remaining_villages.title"
+            },
+            "lost_legend_04_chest_open": {
+                "message": "lost_legend_04.chest.collect",
+                "priority": 6,
+                "display_time": 6.0,
+                "title": "lost_legend_04.chest.collect.title",
+                "icon_path": "resources/resource_unlock_journal_fate_bank.png",
+                "is_celebratory": true,
+                "audio_event": "BAE_ui_hud_big_banner_pos"
+            },
+            "poi_tower_01_resource": {
+                "message": "lost_legend_04.poi_tower_01_resource",
+                "priority": 2,
+                "display_time": 5.0,
+                "title": "lost_legend_04.poi_tower_01_title",
+                "icon_path": "messages/notif_poi_tower_01_unlock.gif",
+                "is_celebratory": true,
+                "audio_event": "BAE_ui_hud_biggest_banner_pos"
+            },
+            "poi_tower_02_resource": {
+                "message": "lost_legend_04.poi_tower_02_resource",
+                "priority": 2,
+                "display_time": 5.0,
+                "title": "lost_legend_04.poi_tower_02_title",
+                "icon_path": "messages/notif_poi_tower_02_unlock.gif",
+                "is_celebratory": true,
+                "audio_event": "BAE_ui_hud_biggest_banner_pos"
+            },
+            "poi_tower_04_resource": {
+                "message": "lost_legend_04.poi_tower_04_resource",
+                "priority": 2,
+                "display_time": 5.0,
+                "title": "lost_legend_04.poi_tower_04_title",
+                "icon_path": "messages/notif_poi_tower_04_unlock.gif",
+                "is_celebratory": true,
+                "audio_event": "BAE_ui_hud_biggest_banner_pos"
+            },
+            "lost_legend_04_village_destroyed": {
+                "message": "lost_legend_04.villageDestroyed",
+                "priority": 2,
+                "display_time": 10,
+                "title": "lost_legend_04.villageDestroyed.title",
+                "icon_path": "messages/notif_icon_problem.gif",
+                "is_alert": true
+            },
+            "lost_legend_04_failure": {
+                "message": "lost_legend_04.failure",
+                "priority": 2,
+                "persist": true,
+                "title": "lost_legend_04.failure.title",
+                "icon_path": "messages/notif_legends_fail.gif",
+                "is_alert": true
+            },
+            "lost_legend_04_victory": {
+                "message": "lost_legend_04.victory",
+                "priority": 2,
+                "title": "lost_legend_04.victory.title",
+                "icon_path": "messages/notif_legends_success.gif",
+                "persist": true,
+                "is_celebratory": true
+            },
+            "resource_discovered": {
+                "message": "messages.resource_discovered.description",
+                "title": "messages.resource_discovered.title",
+                "priority": -2,
+                "display_time": 0.0
+            },
+            "unlock_recipe": {
+                "message": "messages.recipe_unlocked.description",
+                "icon_path": "messages/notif_songbook.png",
+                "priority": -2,
+                "display_time": 0.0
+            },
+            // ======================= PIGLIN ==========================
+            "piglin_base_nonsmall_first_encounter": {
+                "message": "piglin.base_first_nonsmall_encounter",
+                "priority": -2,
+                "display_time": 0,
+                "icon_path": "messages/notif_piglin_alert_01.gif",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg"
+            },
+            "piglin_base_dbb_no_outpost": {
+                "message": "piglin.base.dbb.no.outpost",
+                "priority": -2,
+                "display_time": 0,
+                "icon_path": "messages/notif_piglin_alert_01.gif",
+                "audio_event": "BAE_ui_hud_biggest_banner_neg"
+            }
+        },
+        "hud_event_sequences": {
+            // id: If notification, must match message name from above data,
+            // type: 0 = notification, 1 = animation, 2 = subtitle
+            // duration: Time in seconds to display notif or play animation
+            // If no duration provided for notification, display_time from message data will be used
+            "resource_first_discovered": [
+                {
+                    "id": "resource_discovered",
+                    "type": 0,
+                    "duration": 0.1
+                },
+                {
+                    "id": "resource_reveal",
+                    "type": 1,
+                    "duration": 0.1
+                },
+                {
+                    "id": "unlock_recipe",
+                    "type": 0,
+                    "duration": 0.1
+                }
+            ]
+        }
+    }
+}

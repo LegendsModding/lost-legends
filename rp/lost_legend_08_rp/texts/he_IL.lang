@@ -1,0 +1,107 @@
+﻿##
+## 01 # When adding new loc strings, please:
+## 02 #		- add them in alphabetical order to minimize merge conflicts
+## 03 #		- use descending hierarchical categories (separated by .) for your key/ID (eg. resources.wood.name)
+## 04 #		- when possible, add a contextual comment / note at the end of the line with <TAB>###... For example:
+## 05 #			resources.wood.name=Wood	### The name of the Wood resource the player harvests from trees.
+## 06 #		- if a loc string is deprecated or unused, you can remove it, or append <TAB>### {Locked} Do-not-translate
+## 07 #		- if a loc string is only for internal/debug use, you can append <TAB>### {Locked} Dev-only
+## 08 #		- if a loc string is deliberately empty, use a single space; otherwise if it's pending a value, leave nothing after the =, or append <TAB>### (your comment here)
+## 09 # Note, trailing spaces will NOT be trimmed; use <TAB>s to separate your comments from the actual localization text.
+## 10 # 	Arguments:
+## 11 #		- %1$s will be replaced by arguments passed contextually by the system.
+## 12 #		- %1 will use the first argument, %2 will use the second argument, and so forth
+## 13 #		- $s will format the argument as a string. $d will format the argument as a number. Contact UI for more format specifiers.
+## 14 # In-Line Text Icons:
+## 15 #		-|$[key.value]|will be replaced by an buttonIcon image. For example|$[key.tutorial]|would show an icon of "ESC" on PC.
+## 16 #		-|+[key.item.value]|will be replaced by an item image. For example|+[key.item.iron]|would show a block of iron icon.
+## 17 #		- Is it possible to combine arguments and in-line icons. For example|+[key.item.%1$s]|if the icon value is dynamically passed in.
+## 18 #		- Always have three ### after strings. Also only use a 'TAB' not spaces.
+## 19 #		- String Lengths
+## 20 #		- Tiny/Title string: 0-30 characters.
+## 21 #		- Short string: 20-40 characters.
+## 22 #		- Moderate string: 40-60 characters.
+## 23 #		- Long string: 60-250 characters.
+## 24 #- Journal String: Up to 400 characters.
+
+## biome.*: these are biome names; make it a space character if you want it to be empty
+
+lost_legend_08.title=כשחזירים יצמיחו כנפיים	### Tiny/Title string: 0-30 characters. Title of the lost legend. When pigs fly, this is similar to being able to achieve the impossible.
+lost_legend_08.marketplaceDescription=באגדה זו יש להילחם בקולוסיאום נגד עשרה גלים של פיגלינים בחביות. אם מצליחים לשרוד עד הסוף, זוכים בסקין חיית רכיבה – ברדלס אזמרגד.	### Long string: 60-250 characters. Marketplace description describing battle against piglins that are thrown into an colosseum. The reward is called the Emerald Cheetah.
+lost_legend_08.objective=יש להביס עשרה גלים של פיגלינים כדי לברוח מהקולוסיאום.	### Moderate string: 40-60 characters. Playes must defeat wave 10 in order to win.
+lost_legend_08.reward.title=ברדלס אזמרגד	### Tiny/Title string: 0-30 characters.  Name of the reward, Emerald Cheetah
+lost_legend_08.objective.title=לשרוד את הקולוסיאום	### Tiny/Title string: 0-30 characters. Title text.
+lost_legend_08.objective.message=יש להביס עשרה גלים של פיגלינים כדי לברוח מהקולוסיאום.	### Moderate string: 40-60 characters. Playes must defeat wave 10 in order to win.
+lost_legend_08.victory.title=ניצחון הרואי	### Tiny/Title string: 0-30 characters. Title text for winning
+lost_legend_08.victory.message=הקולוסיאום קטן עליך! 	### Short string: 20-40 characters.  The colosseum is the location of battle. The player was able to defeat it.
+lost_legend_08.defeat.title=מאמץ הרואי, אבל...	### Tiny/Title string: 0-30 characters. Title string for failure message
+lost_legend_08.defeat.message=הקולוסיאום הכריע אותך, אבל אגדות אפשר לספר מחדש. מה דעתך לנסות שוב? 	### Long string: 60-250 characters. The player has been defeated, they can try again.
+lost_legend_08.soft_failure.title=מאמץ רציני	### Tiny/Title string: 0-30 characters. Title text. Means to have a good attempt.
+lost_legend_08.soft_failure.message=הצלחת לנפנף %1$d לפני שהקולוסיאום הכריע אותך.	### Moderate string: 40-60 characters. The players managed to survive up to a certain wave before being defeated. 
+lost_legend_08.completion.title=עשרה גלים התרסקו!	### Tiny/Title string: 0-30 characters. Title for success message, 10 waves defeated.
+lost_legend_08.completion.message=שרדת את כל עשרת הגלים! זה הזמן להמשיך להילחם ולראות כמה רחוק בכוחך להגיע. |[space]||[space]|יש לפתוח את התיבה שבמרכז הקולוסיאום כדי לצאת בכל שעה שמתחשק לך ולקבל את הפרס.	### Long string: 60-250 characters. 
+lost_legend_08.instructions.title=ברוכים הבאים לקולוסיאום	### Tiny/Title string: 0-30 characters. Title for welcome message upon entering the colosseum.
+lost_legend_08.instructions.message=צריך להילחם בגלי פיגלינים.|[space]||[space]|לאחר כל גל, בוחרים פרס. הגל הבא מתחיל אחרי בחירת הפרס.|[space]||[space]|אם שורדים את הגל העשירי, אפשר לבחור אם לצאת מהקולוסיאום, או להמשיך להילחם בגלים נוספים.	### Long string: 60-250 characters. Instructions and description of what the player is going to experience in the lost legend.
+lost_legend_08.chest.title=התקבלו תגבורים	### Tiny/Title string: 0-30 characters. Title for when player has selected a buff.
+lost_legend_08.chest.message=%1$s Lvl %2$s: %3$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.combatChestProximity.title=תיבת קרב	### Tiny/Title string: 0-30 characters. Title for when the player is beside the Combat Chest. The chest contains buffs that aid in offense.
+lost_legend_08.combatChestProximity.message=%1$s Lvl %2$s: %3$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.combatChestOpened.title=תיבת הקרב נפתחה	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Combat Chest.
+lost_legend_08.defenseChestProximity.title=תיבת הגנה	### Tiny/Title string: 0-30 characters.  Title for when the player is beside the Defense Chest. The chest contains buffs that aid in defense.
+lost_legend_08.defenseChestProximity.message=%1$s Lvl %2$s: %3$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.defenseChestOpened.title=תיבת ההגנה נפתחה	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Defense Chest.
+lost_legend_08.utilityChestProximity.title=תיבת שירות	### Tiny/Title string: 0-30 characters. Title for when the player is beside the Utility Chest. The chest contains useful buffs that cannot be categorized in either the defense or combat chests.
+lost_legend_08.utilityChestProximity.message=%1$s Lvl %2$s: %3$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.utilityChestOpened.title=תיבת השירות נפתחה	### Tiny/Title string: 0-30 characters. Title for when the player has opened the Utility Chest.
+lost_legend_08.wavecounter.title=ספירת גלים	### Tiny/Title string: 0-30 characters. Title message for which wave is currently active.
+lost_legend_08.wavecounter.message=%1$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.all_stats_output.title=תגבורים פעילים	### Tiny/Title string: 0-30 characters. Title message for window that shows active buffs.
+lost_legend_08.all_stats_output.message=%1$s %2$s %3$s |[newline]|%4$s %5$s %6$s |[newline]|%7$s %8$s %9$s |[newline]|%10$s %11$s %12$s |[newline]|%13$s %14$s %15$s |[newline]|%16$s %17$s %18$s |[newline]|%19$s %20$s %21$s |[newline]|%22$s %23$s %24$s |[newline]|%25$s %26$s %27$s |[newline]|%28$s %29$s %30$s |[space]|גלים שהובסו %31$s/10	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.all_stats_endless_output.message=%1$s %2$s %3$s |[newline]|%4$s %5$s %6$s |[newline]|%7$s %8$s %9$s |[newline]|%10$s %11$s %12$s |[newline]|%13$s %14$s %15$s |[newline]|%16$s %17$s %18$s |[newline]|%19$s %20$s %21$s |[newline]|%22$s %23$s %24$s |[newline]|%25$s %26$s %27$s |[newline]|%28$s %29$s %30$s |[space]|גלים שהובסו %31$s	### Tiny/Title string: 0-30 characters. Variables only string.
+lost_legend_08.victoryChestProximity.title=תיבת ניצחון	### Tiny/Title string: 0-30 characters. Title name for the Victory Chest
+lost_legend_08.victoryChestProximity.message=נפתחת אחרי שמביסים את הגל העשירי.	### Short string: 20-40 characters. Message that appears when the player is near the exit chest, but it's still locked.
+lost_legend_08.victoryChestUnlocked.message=ברכות! עליך ליצור אינטראקציה עם תיבה זו כדי לסיים את האגדה האבודה.	### Long string: 60-250 characters. Message that appears when the player can interact with the exit chest and can end the legend.
+lost_legend_08.marketplaceReward.title=כל הכבוד!	### Tiny/Title string: 0-30 characters. Victory message title.
+lost_legend_08.marketplaceReward.message=באפשרותך לדרוש את הפרס שלך בזירת המסחר.	### Moderate string: 40-60 characters. Victory message saying the player can get their reward from the marketplace.
+lost_legend_08.first_wave_defeated.title=הגל הובס	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_wave_defeated.message=יש לבחור תיבה אחת בתור פרס.	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.pick_first_buff.title=יש לבחור תגבור אחד	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.pick_first_buff.message=כל גל שיובס יזכה אותך בפרס אחד. יש לבחור תיבה אחת מתוך השלוש|[space]||+[key.item.chestAttack]| תיבת התקפה|[space]||+[key.item.chestDefend]| תיבת הגנה|[space]||+[key.item.chestUtility]| תיבת שירות	### Long string: 60-250 characters. 
+lost_legend_08.buff_level_count=Lvl	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_death.title=מות השחקן	### Tiny/Title string: 0-30 characters. 
+lost_legend_08.first_death.message=זהירות, אם מונה החיים מגיע לאפס, הפסדת!	### Moderate string: 40-60 characters. 
+
+tips.lost_legend_08.description=נגמר לך הלאפיס? כדאי להסיר חלק מהמייצרים בקולוסיאום!	### Long string: 60-250 characters. Loading message tooltip, appears while the lost legend is loading. Short tip about if they're short on resources, they can remove spawners and these will provide more resources.
+
+## Buffs
+
+lost_legend_08.buff.speed_level_player.name=זריז	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the player's movement speed.
+lost_legend_08.buff.speed_level_player.description=מהירות התנועה עלתה באופן משמעותי.	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This buff increases the player's movement speed.
+lost_legend_08.buff.damage_level_player.name=חרב על	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage the player's sword does.
+lost_legend_08.buff.damage_level_player.description=נזקי החרב גדלו משמעותית	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This buff increases the damage the player's sword does.
+lost_legend_08.buff.damage_level_unit.name=כוחו במספרים	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, but only for mobs that are already spawned.
+lost_legend_08.buff.damage_level_unit.description=הנזק גדל משמעותית עבור מובים שכבר נוצרו	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, but only for mobs that are already spawned.
+lost_legend_08.buff.damage_level_unit_all.name=קטן אבל אימתני	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, for all mobs already spawned and for any new mobs spawned.
+lost_legend_08.buff.damage_level_unit_all.description=נזקי כל המובים גדלו מעט	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff increases the damage that the player's mobs do, for all mobs already spawned and for any new mobs spawned.
+lost_legend_08.buff.arrow_tower.name=מגדל חיצים	### Tiny/Title string: 0-30 characters. Unused.
+lost_legend_08.buff.arrow_tower.description=מעניק לשחקן 5 מגדלי חצים פעם אחת, כדי להציב אותם בכל מקום שירצה.	### Long string: 60-250 characters. Unused.
+lost_legend_08.buff.spawn_cap.name=יותר להבות!	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the number of mobs players can spawn.
+lost_legend_08.buff.spawn_cap.description=מכסת להבות היצירה גדלה ב- +5	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This increases the number of mobs players can spawn.
+lost_legend_08.buff.rally_cap.name=הגדלת הגיוס	### Tiny/Title string: 0-30 characters. Unused.
+lost_legend_08.buff.rally_cap.description=מגדיל את מספר היחידות שהשחקן יכול לגייס בבת אחת ב- +10.	### Long string: 60-250 characters. Unused.
+lost_legend_08.buff.extra_life.name=תוספת חיים	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the maximum number of lives by 1
+lost_legend_08.buff.extra_life.description=מגדיל את מכסת החיים הכוללת שלך	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This increases the maximum number of lives by 1
+lost_legend_08.buff.resistance_player.name=סקין עבה	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This decreases the amount of damage the player takes from piglins by a small percentage.
+lost_legend_08.buff.resistance_player.description=הנזק שהשחקנים סופגים מהפיגלינים מצטמצם מעט	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This decreases the amount of damage the player takes from piglins by a small percentage.
+lost_legend_08.buff.max_health_player.name=לב חזק	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This increases the player's max health.
+lost_legend_08.buff.max_health_player.description=הבריאות המקסימלית עלתה מעט	### Tiny/Title string: 0-30 characters. The description of a buff that the player can choose and equip.  This increases the player's max health.
+lost_legend_08.buff.health_regen_player.name=שיקום מהיר	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This slightly increases the amount of health that regenerates.
+lost_legend_08.buff.health_regen_player.description=מגדיל מעט את סך השיקום הבריאותי	### Short string: 20-40 characters. The description of a buff that the player can choose and equip. This slightly increases the amount of health that regenerates.
+lost_legend_08.buff.thorns_damage_player.name=שיקוף נזק	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This damages piglins around any player when they get hit.
+lost_legend_08.buff.thorns_damage_player.description=פוגע בכל הפיגלינים שסביבך בזמן שהם גורמים לך נזק במתקפה שלהם	### Long string: 60-250 characters. The description of a buff that the player can choose and equip. This damages piglins around any player when they get hit.
+lost_legend_08.buff.thorns_damage_player.description_more=גורם יותר נזק לפיגלינים שסביבך בזמן שהם גורמים לך נזק במתקפה שלהם	### Long string: 60-250 characters. The description of a buff that the player can choose and equip, this description only shows up when the player has already taken this buff previously and wants to improve it. This damages piglins around any player when they get hit.
+lost_legend_08.buff.life_leech_player.name=עלוקת חיים	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This buff heals the player slightly when they defeat a piglin.
+lost_legend_08.buff.life_leech_player.description=בריאותך תשתפר במקצת בכל פעם שפיגלין יובס	### Moderate string: 40-60 characters. The description of a buff that the player can choose and equip. This buff heals the player slightly when they defeat a piglin.
+lost_legend_08.buff.knockback_aoe_player.name=הסתערות	### Tiny/Title string: 0-30 characters. The name of a buff that the player can choose and equip. This knocks piglins back
+lost_legend_08.buff.knockback_aoe_player.description=מאפשר להפיל את הפיגלינים מהרגליים תוך כדי הסתערות כמו גולם גרינדסטון	### Long string: 60-250 characters. The description of a buff that the player can choose and equip.
+lost_legend_08.buff.knockback_aoe_player.description_more=מאפשר להפיל יותר פיגלינים מהרגליים ולגרום להם יותר נזק תוך כדי הסתערות	### Long string: 60-250 characters. The description of a buff that the player can choose and equip, this description only shows up when the player has already taken this buff previously and wants to improve it.

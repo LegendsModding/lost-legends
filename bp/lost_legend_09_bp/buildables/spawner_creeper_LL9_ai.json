@@ -1,0 +1,52 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:spawner_creeper_ai_ll9",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Spawner",
+      "type": "Player"
+    },
+    "components": {
+      "badger:buildable_structure": {
+        "nbt_file": "spawner_creeper",
+        "build_time": 0,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end",
+        "buildable_placed_player_trigger": "on_building_spawner_creeper"
+      },
+      "badger:buildable_spawner": {
+        "types": [
+          {
+            "type": "badger:mob_creeper_practice_ai",
+            "percentage": 1
+          }
+        ],
+        "cap": 10,
+        "batch": 1,
+        "rate": 15
+      },
+      "badger:generate_ruins": {
+        "max": 4,
+        "min": -1
+      },
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "barracks",
+          "spawner",
+          "creeperspawner"
+        ]
+      },
+      "badger:template": [
+        "badger:template_spawner_practice_ai",
+        "badger:template_structure_player"
+      ]
+    }
+  }
+}

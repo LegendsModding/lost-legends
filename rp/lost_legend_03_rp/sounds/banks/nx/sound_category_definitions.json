@@ -1,0 +1,11 @@
+{
+  "format_version": "1.14.0",
+  "sound_category_definitions": {
+    "projectile_ll3_knockback": {
+      "contention_behaviour": "skip_newest",
+      "global_maximum": 5,
+      "global_minimum": 0,
+      "max_distance": 300
+    }
+  }
+}

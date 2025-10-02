@@ -1,0 +1,61 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "badger:status_effect_piglin_death_heal_07",
+            "runtime_identifier": "badger:status_effect"
+        },
+        "components": {
+            "badger:status": {
+                "applied_name": "piglin_death_heal_07",
+                "default_resistance": {
+                    "resisted": false,
+                    "time": 0.3,
+                    "resistance_persist_time": 1
+                }
+            },
+            "badger:granted_actions": {
+                "actions": [
+                    {
+                        "name": "death_heal",
+                        "self_trigger": true,
+                        "state_machine": {
+                            "wind_up": 0.0
+                        },
+                        "shape_area_damage": {
+                            "shape": {
+                                "type": "sphere",
+                                "radius": 1,
+                                "position": [
+                                    0.0,
+                                    1.0,
+                                    0.0
+                                ]
+                            },
+                            "count_limit": 1,
+                            "collision": {
+                                "include_tags": [ "player" ],
+                                "exclude_tags": [ "donotattack" ],
+                                "alliance_rule_filter": "friendly"
+                            },
+                            "damage": {
+                                "damage_amount": -0.5,
+                                "damage_types": [
+                                    "heal"
+                                ]
+                            }
+                        },
+                        "apply_status_to_owner": {
+                            "wet": {
+                                "strength": 1.0
+                            },
+                            "healing": {
+                                "strength": 1.0
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

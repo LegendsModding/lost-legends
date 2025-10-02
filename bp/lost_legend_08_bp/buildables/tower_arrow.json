@@ -1,0 +1,118 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:tower_arrow",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Military",
+      "type": "Player"
+    },
+    "components": {
+      "badger:buildable_presentation": {
+        "icon": "tower_arrow",
+        "tooltip_title": "structures.tower.arrow.name",
+        "tactical_description": "structures.tower.arrow.tactical_description",
+        "tooltip_description": "structures.tower.arrow.description",
+        "buildable_category": "utility",
+        "sort_order": 1300
+      },
+      "badger:buildable_structure": {
+        "nbt_file": "tower_arrow",
+        "build_time": 10,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end",
+        "buildable_placed_player_trigger": "on_building_tower_arrow"
+      },
+      "badger:buildable_requirement": {
+        "recipe": [
+          {
+            "item": "arrow_tower_resource",
+            "amount": 1
+          }
+        ],
+        "ticket_cost": [
+          {
+            "ticket": "build",
+            "amount": 1
+          }
+        ],
+        "invalid_blocks": [],
+        "invalid_block_tags": [
+          "water",
+          "lava",
+          "barrier",
+          "world_hazard"
+        ]
+      },
+      "badger:health": {
+        "max_health": 175
+      },
+      "badger:zone_visualization": {
+        "group": "towers_upgrade_structures"
+      },
+      "badger:reports_buildable_state": {
+        "reports_state": "building"
+      },
+      "badger:culture": {
+        "base_culture_a": 35
+      },
+      "badger:offline_traits": {
+        "offline_disabled_components": ["badger:culture"],
+        "construction_disabled_components": [
+          "badger:culture",
+          "badger:targeting"
+        ]
+      },
+      "badger:tags": {
+        "tags": [
+          "buffable-mason",
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "structure",
+          "tower",
+          "buffable-crows_nest",
+          "buffable-war_drums",
+          "buffable-kaboomery",
+          "defense-target",
+          "arrowTower",
+          "tier1PlayerStructure"
+        ]
+      },
+      "badger:buildable_destruction": {
+        "particle_effect": "badger:fx_destruction_mason_small"
+      },
+      "badger:invasion_defense_value": {
+        "defense_value": 250
+      },
+      "badger:buildable_snap_point": {},
+      "badger:interactable": {
+        "interactions": [
+          {
+            "name": "interaction_zone",
+            "range": 2.5,
+            "delay": 1,
+            "include_tags": ["player"],
+            "exclude_tags": [],
+            "alliance_rule_filter": "friendly",
+            "input_layout_override": "overlay_gameplay_interaction"
+          }
+        ]
+      },
+      "badger:telemetry_category": {
+        "category_name": "Player Structure"
+      },
+      "badger:village_influence": {
+        "amount": 5
+      },
+      "badger:template": [
+        "badger:template_tower_with_foundation",
+        "badger:component_generate_ruins_default",
+        "badger:template_structure_player"
+      ]
+    }
+  }
+}

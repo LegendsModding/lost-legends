@@ -1,0 +1,22 @@
+{
+  "render_controllers": {
+    "controller.render.entity_struct_pigcrateuti": {
+      "arrays": {
+        "materials": {
+          "Array.base": ["MetaMaterial.mat_entity_struct_pigcrateuti_closed","MetaMaterial.mat_entity_struct_pigcrateuti_open"]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials":  [
+        {
+          "mat_entity_struct_pigcrateuti_closed": "Array.base[variable.change_material]"
+        },
+        {
+          "mat_entity_struct_pigcrateuti_open": "MetaMaterial.mat_entity_struct_pigcrateuti_open"
+        }
+      ],
+      "textures": ["Texture.default"]
+    }
+  },
+  "format_version": "1.8.0"
+}

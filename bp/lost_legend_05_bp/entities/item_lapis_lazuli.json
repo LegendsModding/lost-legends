@@ -1,0 +1,27 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:item_lapis_lazuli",
+      "is_summonable": true,
+      "runtime_identifier": "badger:badger_mob"
+    },
+    "mushroom_data": {
+      "type": "LL5"
+    },
+    "components": {
+      "badger:template": "badger:template_item_orb",
+      "badger:aabb": {
+        "height": 0.625127258301,
+        "length": 0.0625,
+        "width": 0.3125
+      },
+      "badger:removal_time": {
+        "time": 0
+      },
+      "badger:tags": {
+        "tags": ["block"]
+      }
+    }
+  }
+}

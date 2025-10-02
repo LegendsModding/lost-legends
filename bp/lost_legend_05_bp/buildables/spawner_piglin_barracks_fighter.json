@@ -1,0 +1,77 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "badger:spawner_piglin_barracks_fighter",
+      "runtime_identifier": "badger:buildable",
+      "is_summonable": true
+    },
+    "mushroom_data": {
+      "function": "Spawner",
+      "type": "LL5"
+    },
+    "components": {
+      "badger:music_emitter_states": [
+        "default"
+      ],
+      "badger:buildable_structure": {
+        "nbt_file": "spawner_piglin_defend_barracks_fighter",
+        "build_time": 20,
+        "construction_start_trigger": "on_construction_start",
+        "construction_end_trigger": "on_construction_end",
+        "faction_variations": {
+          "faction.pig.defend": "spawner_piglin_defend_barracks_fighter",
+          "faction.pig.attack": "spawner_piglin_attack_barracks_fighter",
+          "faction.pig.dbb": "spawner_piglin_attack_barracks_fighter",
+          "faction.pig.obstacle": "spawner_piglin_obstacle_barracks_fighter"
+        }
+      },
+      "badger:buildable_spawner": {
+        "types": [
+          {
+            "type": "badger:piglin_runt",
+            "percentage": 1
+          }
+        ],
+        "spawn_delay": 1.5,
+        "cap": 40,
+        "rate": 5,
+        // "max_height_difference": 6,
+        "min_radius": 4, 
+        "max_radius": 6,
+        "offset": [
+          0.0,
+          2.0,
+          0.0
+        ],
+        "spawning_trigger": "on_barracks_spawn"
+      },
+      "badger:scriptable_buildable_spawner": {},
+      "badger:buildable_foundation": {
+        "nbt_file": "spawner_piglin_defend_barracks_fighter_foundation",
+        "offset": 5,
+        "faction_variations": {
+          "faction.pig.defend": "spawner_piglin_defend_barracks_fighter_foundation",
+          "faction.pig.attack": "spawner_piglin_attack_barracks_fighter_foundation",
+          "faction.pig.obstacle": "spawner_piglin_obstacle_barracks_fighter_foundation",
+          "faction.pig.dbb": "spawner_piglin_attack_barracks_fighter_foundation"
+        }
+      },
+      "badger:tags": {
+        "tags": [
+          "buildable",
+          "buildable_combat",
+          "buildable_structure",
+          "barracks",
+          "spawner_piglin_barracks_fighter",
+          "piglinStructure",
+          "piglin"
+        ]
+      },
+      "badger:template": [
+        "badger:template_barracks",
+        "badger:template_structure_piglin"
+      ]
+    }
+  }
+}

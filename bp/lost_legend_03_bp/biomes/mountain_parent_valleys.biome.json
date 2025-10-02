@@ -1,0 +1,156 @@
+{
+   "format_version" : "1.13.0",
+   "minecraft:biome" : {
+      "components" : {
+         "animal" : {},
+         "badger:overworld_height" : {
+            "frequency_scale" : 1.40,
+            
+            "height_params" : {
+               "average_height" : 25,
+               "geology_heights": [18, 255],
+               "texture_heights": [18, 25]
+            },
+            "noise_params" : [ 0.10, 0.150 ]
+         },
+         "badger:rivers" : {
+            "cell_range" : [ 0, 2 ],
+            "point_chance" : 0.40,
+            "river_biome" : "mountain_river",
+            "river_border_width" : 12,
+            "river_width" : 4
+         },
+         "badger:sub_biomes" : {
+            "borders" : [
+               {
+                  "allowlist" : [ "mountain_peaks" ],
+                  "biome" : "mountain_foothills",
+                  "width" : 24
+               },
+               {
+                  "allowlist" : [
+                     "brokenlands",
+                     "brokenlands_sanddune",
+                     "brokenlands_tarpits",
+                     "burnt_grass_hills"
+                  ],
+                  "biome" : "burnt_grass_hills",
+                  "width" : 16
+               },
+               {
+                  "allowlist" : [ "drylands", "drylands_enable_hoodoos" ],
+                  "biome" : "burnt_grass",
+                  "width" : 16
+               },
+               {
+                  "allowlist" : [ "frostlands_hills", "frosty_grass_hills" ],
+                  "biome" : "frosty_grass_hills",
+                  "width" : 16
+               },
+               {
+                  "allowlist" : [ "frostlands", "frostlands_springs" ],
+                  "biome" : "frosty_grass",
+                  "width" : 16
+               },
+               {
+                  "allowlist" : [ "jungle_hills", "sparse_jungle_hills" ],
+                  "biome" : "sparse_jungle_hills",
+                  "width" : 8
+               },
+               {
+                  "allowlist" : [ "jungle" ],
+                  "biome" : "sparse_jungle",
+                  "width" : 8
+               }
+            ]
+         },
+         "badger:visual_biome_attributes" : {
+            "grass" : {
+               "normal" : {
+                  "grass_noise_intensity" : 1.0,
+                  "grass_noise_scale" : 0.50,
+                  "grass_surface_color" : "#7CA023"
+               },
+               "overlay" : {
+                  "grass_overlay_noise_bias" : 0.0,
+                  "grass_overlay_noise_intensity" : 1.0,
+                  "grass_overlay_noise_scale" : 0.8000000119209290,
+                  "grass_overlay_surface_color" : "#A18139"
+               }
+            },
+            "map" : {
+               "biome_banner" : "map_screen/banners/legend_banner_biome_skylands.png",
+               "biome_display_name" : "mountain",
+               "common_resource_icon" : "/icons/resources/resource_diamond.png",
+               "map_color" : "#606060",
+               "map_color_odd" : "#606060",
+               "map_pattern_index" : 7
+            },
+            "particulates" : {
+               "nether_spores" : 0.0,
+               "sparkles" : 0.0
+            },
+            "rain" : {
+               "downfall" : 12.0,
+               "lower_limit" : 0.4000000059604645,
+               "rain_to_snow_height" : 40,
+               "rain_to_snow_transition_size" : 5,
+               "snow_to_rain_density_ratio" : 0.75,
+               "upper_limit" : 0.8000000119209290
+            },
+            "water" : {
+               "water_blur_distance" : 1.0,
+               "water_color_blend_distance" : 0.0,
+               "water_depths_color" : "#468BCC",
+               "water_surface_color" : "#468BCC",
+               "water_surface_transparency" : 0.0
+            }
+         },
+         "minecraft:surface_parameters" : {
+            "foundation_material" : "badger:block_stone",
+            "ordered_surface" : {
+               "stacks" : [
+                  {
+                     "height_range" : [ 0, 100 ],
+                     "layers" : [
+                        {
+                           "blocks_weighted" : [
+                              [ "minecraft:grass" ]
+                           ]
+                        },
+                        {
+                           "blocks_weighted" : [
+                              [ "badger:block_dirt_rock_var01" ]
+                           ]
+                        },
+                        {
+                           "blocks_weighted" : [
+                              [ "badger:block_dirt_rock_var02" ]
+                           ]
+                        },
+                        {
+                           "blocks_weighted" : [
+                              [ "badger:block_dirt_rock_var03" ]
+                           ],
+                           "depth_range" : [ 10, 15 ]
+                        }
+                     ],
+                     "top_down" : true
+                  }
+               ]
+            },
+            "sea_floor_depth" : 7,
+            "sea_floor_material" : "badger:block_gravel",
+            "sea_material" : "badger:block_water"
+         },
+         "monster" : {},
+         "mountain_parent_valleys" : {},
+         "mountain_valleys" : {},
+         "mountains" : {},
+         "overworld" : {}
+      },
+      "description" : {
+         "identifier" : "mountain_parent_valleys"
+      }
+   }
+}
