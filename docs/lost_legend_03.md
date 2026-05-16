@@ -13,7 +13,7 @@ the player in their quest. A secondary objective involves destroying Lava Coils 
 
 ### Time Limit
 
-The legend operates on a 45-minute timer, managed by `lost_legend_03_main.js`. The game provides announcements at key intervals (5 minutes remaining, 1 minute remaining, and a final 15-second countdown) to create a
+The legend operates on a 45-minute timer, managed by `lost_legend_03_main.js`. The `lost_legend_03_global_timer` timer counts down from 45 minutes, with audio stingers playing at key thresholds: 5 minutes, 1 minute, and every second from 15 down to 1. Failure to destroy all portals within this time limit results in defeat.
 sense of urgency. Failure to destroy all portals within this time limit results in defeat.
 
 ### The Llama Hero
@@ -37,7 +37,7 @@ compass objectives to navigate the world and find the piglin bases.
 ### Allies
 
 * **Llamas**: Found in cages within piglin bases. Initially, they are passive, using `behavior_llama_caged.json`. Once freed by the player, they switch to their standard `animal_llama.json` behavior, which
-    includes the `llama_enemy_attack` targeting priority, allowing them to attack piglins.
+  includes the `llama_enemy_attack` targeting priority, allowing them to attack piglins.
 * **Mounts**: The world contains spawners for Beetle, Bird, and Tiger mounts, which can be used by the player for faster traversal.
 
 ### Piglin Factions & Structures

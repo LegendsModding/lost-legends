@@ -8,7 +8,7 @@
 
 ### Objective
 
-The primary objective is to defeat "The Beast", a powerful Piglin Hammer Boss, before it destroys the fountains of all five villages on the map.
+The primary objective is to defeat "The Beast", a powerful Piglin Hammer Boss (`badger:piglin_hammer_boss`), before it destroys the fountains of all five villages on the map.
 
 * **Victory Condition**: Defeat The Beast.
 * **Failure Condition**: The Beast destroys the fountains of all five villages.
@@ -17,11 +17,9 @@ The primary objective is to defeat "The Beast", a powerful Piglin Hammer Boss, b
 
 The Beast is the central antagonist of this legend. It is a highly durable and powerful version of the Piglin Hammer Boss.
 
-* **Behavior**: The Beast spawns at the start of the legend and systematically moves from one village to the next, attempting to destroy its fountain. Once a fountain is destroyed, it moves on to the next
-closest village.
+* **Behavior**: The Beast spawns at the start of the legend and systematically moves from one village to the next, attempting to destroy its fountain. Once a fountain is destroyed, it moves on to the next closest village.
 * **Attacks**: The Beast uses a variety of powerful melee attacks, including smashes, swipes, and charges. It also has a special "puke attack" and an explosive attack.
-* **Spawning Piglins**: As The Beast takes damage, it will periodically spawn squads of various Piglin units to assist it in its assault. The composition of these squads becomes more challenging as The Beast's
-health decreases.
+* **Spawning Piglins**: As The Beast takes damage or changes targets, it will periodically spawn squads of various Piglin units to assist it in its assault. The `maxNumberOfSpawnedPiglins` parameter restricts this to a maximum of 60 active minions at a time. The composition of these squads scales with the number of fountains destroyed. For instance, after four fountains are destroyed, the mid-battle squad consists of 10 Runts and 1 Pigmadilo, while a siege squad consists of 20 Runts, 20 Grunters, 4 Medics, 2 Portal Guards, and 2 Lava Launchers.
 
 ### Villages
 
@@ -34,9 +32,9 @@ There are five villages on the map, each with a fountain that must be protected.
 
 ### Resources
 
-* **Starting Resources**: Players begin with a substantial amount of resources: 1000 Wood, 1000 Stone, 500 Iron, 400 Coal, 400 Redstone, 400 Diamond, 300 Gold, and 200 Lapis.
+* **Starting Resources**: Players begin with a substantial amount of resources: 1000 Wood, 1000 Stone, 500 Iron, 400 Coal, 400 Redstone, 400 Diamond, 300 Gold, and 200 Lapis (`emerald`). This is initialized in the `_LL4StarterResources()` block.
 * **World Resources**: The world contains standard resource veins (Iron, Coal, Redstone, Diamond) and trees for players to gather additional materials.
-* **Village Chests**: Each village contains a chest that provides 100 Lapis when opened.
+* **Village Chests**: Each village contains a chest that provides 100 Lapis when opened (`lapisGivenPerChest: 100`).
 
 ### Points of Interest (POIs)
 

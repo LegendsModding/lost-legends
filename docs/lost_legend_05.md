@@ -8,10 +8,10 @@
 
 ### Objective
 
-The primary objective is to battle through nine distinct chambers and defeat the Great Hog at the center of the Crucible before the 30-minute timer expires.
+The primary objective is to battle through nine distinct chambers and defeat the Great Hog at the center of the Crucible before the 30-minute timer expires (`timerConfig.totalTime`).
 
 * **Victory Condition**: Defeat the Great Hog.
-* **Failure Condition**: The 30-minute timer runs out.
+* **Failure Condition**: The 30-minute timer runs out. Timers for 20, 10, 5, and 1 minutes remaining notify the player.
 
 ### Chambers
 
@@ -24,10 +24,10 @@ The legend is structured as a linear progression through nine chambers, each pre
 
 ### The Great Hog
 
-The final boss of The Crucible, the Great Hog, is a massive and powerful piglin with a variety of devastating attacks.
+The final boss of The Crucible, the Great Hog, is a massive and powerful piglin (`badger:piglin_final_boss`) with a variety of devastating attacks.
 
 * **Attacks**: The Great Hog can perform melee attacks, a spinning charge attack, ranged spear throws, and can summon geysers to disrupt and damage player units.
-* **Spawning Allies**: Throughout the fight, The Great Hog will periodically spawn waves of piglin reinforcements.
+* **Spawning Allies**: Throughout the fight, The Great Hog will periodically spawn waves of piglin reinforcements. Every 30 seconds, it triggers `lt_l5_activate_boss_spawn` which spawns up to 20 units randomly selected from specific archetype pools.
 * **Arena**: The final encounter takes place in a dedicated boss chamber at the center of the map.
 
 ### Player and Resources
@@ -71,7 +71,7 @@ The `lost_legend_05_bp` directory contains the core gameplay logic for the legen
 * **`manifest.json`**: The manifest file for the behavior pack, with UUID `e8b95163-80c7-4c7d-827c-30cab6eb2aab`.
 * **`scripts_bsharp20/`**: Contains the core JavaScript logic.
   * `base_response/base_response_piglin_defend.js`: The main script for The Crucible. It manages the 30-minute timer, chamber progression, spawning of piglin waves for each chamber, resource rewards, and
-    the final boss encounter.
+  the final boss encounter.
   * `base_response/aaaa_barracks_config_defend.js`: Configures the piglin units that spawn from barracks in different base sizes and phases.
 * **`services/`**: Defines game services such as achievements, game resources (Lapis, Prismarine), UI elements, loot tables, and population caps.
 * **`structures/`**: Contains the `.mcstructure` files for various in-game structures, including cinematic stages and piglin buildings.

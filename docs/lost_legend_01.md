@@ -2,7 +2,7 @@
 
 ## Overview
 
-"The Portal Pile" is the first Lost Legend, challenging players to defend a village fountain from 20 escalating waves of Piglins. It serves as an introduction to wave-based defense mechanics within the Lost Legends series. Success in this challenge rewards players with the "Portal Buster Hero" skin. The narrative emphasizes the high number of Piglins attacking from multiple portals, requiring strategic defense and resource management.
+"The Portal Pile" is the first Lost Legend, challenging players to defend a village fountain from 20 escalating waves of Piglins. It serves as an introduction to wave-based defense mechanics within the Lost Legends series. Success in this challenge rewards players with the "Portal Buster Hero" skin (`f27f88a9-4be8-447c-92d1-004118b4fbf6`). The narrative emphasizes the high number of Piglins attacking from multiple portals, requiring strategic defense and resource management.
 
 ## Gameplay Mechanics
 
@@ -65,7 +65,7 @@ Piglins are the primary antagonists, attacking in waves from three portals posit
 * **Faction**: All Piglins in this legend belong to the **Horde of the Spore** (`faction.pig.defend`), which is configured in `base_response_piglin_defend.js`.
 * **AI**: The Piglin AI is driven by the `badger:ai_entity_waves` entity (`entities/ai_entity_waves.json`). This entity utilizes a `badger:influence_map_ai` component for pathfinding (`map_resolution: 15`, `map_decay: 0.02`, `perception_radius: 1000`) and a `badger:persistent_entity_influence_source` component. The `persistent_entity_influence_source` is configured to specifically target entities with the `fountain` tag (e.g., the village fountain) with a high `multiplier` of `500` and a `propagation_decay` of `0.75`, making the village fountain the primary objective for attacking Piglins. The AI entity is tagged with `scriptedAi`, `piglin`, `wavesAi`, and `wavesSiegeAi`.
 * **Archetypes**: A wide variety of Piglin archetypes are used throughout the 20 waves, including Runts, Grunters, Medics, Engineers, Seekers, Warboars, Bruisers, Grenadiers, Lava Launchers, Pigmadilos, and
-    Portal Guards.
+  Portal Guards.
 * **Difficulty Modifiers**: Piglin health, damage, and accuracy are scaled based on the game's difficulty setting (Peaceful, Easy, Normal, Hard), as defined in the entity files (e.g., `entities/piglin_runt.json`).
 
 ### Player Structures
@@ -79,7 +79,7 @@ Players can construct various structures to defend the village fountain. Key str
   * Vindicators
 * **Towers**: Standard defensive towers (Shotgun, Anti-Siege) and powerful POI towers (Blast, Stun, Frost) are unlocked progressively.
 * **Improvement Hubs (Zoners)**: Players can build structures that provide buffs to nearby buildings, such as the Mason (increased construction speed), Kaboomery (explosive projectiles), Crows Nest (increased
-    range), War Drums (rapid-fire), and Carpenter (health regeneration).
+  range), War Drums (rapid-fire), and Carpenter (health regeneration).
 * **Walls and Gates**: Standard defensive structures to protect the village.
 
 ### Resource Economy

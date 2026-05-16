@@ -2,7 +2,7 @@
 
 ## Overview
 
-"Creeper Clash" is the seventh Lost Legend, a fast-paced challenge that forces players to rely on a single, explosive unit: the Creeper. The objective is to destroy all piglin portals on the map before the timer runs out. Each destroyed portal grants a time extension, creating a frantic race against the clock. Success rewards players with the "Spooky Swathe" hero skin.
+"Creeper Clash" is the seventh Lost Legend, a fast-paced challenge that forces players to rely on a single, explosive unit: the Creeper. The objective is to destroy all piglin portals on the map before the timer runs out. Each destroyed portal grants a time extension, creating a frantic race against the clock. Success rewards players with the "Spooky Swathe Hero" skin (`7dba042d-9990-4c2b-bc1d-6a52ea402612`).
 
 ## Gameplay Mechanics
 
@@ -17,10 +17,10 @@ The primary objective is to destroy all piglin portals before the initial 5-minu
 
 This legend is heavily time-based. Players must strategically destroy bases to extend their time and reach the final objectives.
 
-* **Starting Time**: 5 minutes.
-* **Time Bonuses**: Destroying piglin bases adds time to the clock:
-  * **Small Outpost**: +2 minutes
-  * **Regular Outpost**: +3 minutes
+* **Starting Time**: 5 minutes (`5 * 60` seconds).
+* **Time Bonuses**: Destroying piglin bases adds time to the clock, as defined in `LL7_TIME_BONUS_TABLE`:
+  * **Vanguard**: +2 minutes
+  * **Frontline**: +3 minutes
   * **Small Base**: +5 minutes
   * **Medium Base**: +6 minutes
 

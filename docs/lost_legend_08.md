@@ -10,17 +10,16 @@
 
 The primary objective is to survive 10 waves of piglin attacks in the Colosseum.
 
-* **Victory Condition**: Survive 10 waves. After the 10th wave, an exit chest becomes available, allowing the player to leave victoriously.
-* **Endless Mode**: After wave 10, players can choose to continue fighting against progressively harder waves to set a high score.
-* **Failure Condition**: The player loses all three of their lives.
+* **Victory Condition**: Survive 10 waves (`WavesToCompleteToWin`). After the 10th wave, an exit chest becomes available, allowing the player to leave victoriously.
+* **Endless Mode**: After wave 10, players can choose to continue fighting against progressively harder waves to set a high score. The game transitions to the `BAE_mus_stinger_ll8_endless_mode_start` music track.
+* **Failure Condition**: The player loses all three of their lives (`StartingLives: 3`). Players have a brief `RespawnInvincibilityTime` of 12 seconds when they respawn.
 
 ### The Colosseum
 
 The battle takes place in a large, circular arena.
 
-* **Piglin Launchers**: Three large towers are positioned around the arena. Instead of traditional portals, these towers launch piglins into the arena in barrels, creating a chaotic and unpredictable battlefield.
-* **Bosses**: The three horde bosses (Hammer Boss, Magma Boss, Rotters Boss) are present on platforms around the arena from the start of the match, but they are invulnerable and do not participate in the fight.
-They serve as intimidating spectators to the player's trial.
+* **Piglin Launchers**: Three large towers are positioned around the arena. Instead of traditional portals, these towers launch piglins into the arena in barrels (`proj_piglin_barrel.json`), creating a chaotic and unpredictable battlefield. Piglin squads are directed to `NextWaveTarget` points via BSharp logic.
+* **Bosses**: The three horde bosses (Hammer Boss, Magma Boss, Rotters Boss) are present on platforms around the arena from the start of the match, but they are invulnerable and do not participate in the fight. They serve as intimidating spectators to the player's trial.
 * **Player Spawners**: Designated areas within the arena, marked by pillars of light, allow players to build their unit spawners.
 
 ### Waves & Buffs

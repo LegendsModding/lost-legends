@@ -2,7 +2,7 @@
 
 ## Overview
 
-"Snow Vs. Snouts" is the ninth and final Lost Legend, a unique challenge that places the player's focus entirely on the Redstone Launcher. The primary objective is to destroy the main Piglin portal, which is heavily defended by various Piglin structures and a formidable Hammer Boss. Players cannot build traditional spawners or rally mobs for assistance, emphasizing strategic use of the Redstone Launcher and careful resource management. Success in this challenge rewards players with the "Snow Guardian" hero skin.
+"Snow Vs. Snouts" is the ninth and final Lost Legend, a unique challenge that places the player's focus entirely on the Redstone Launcher. The primary objective is to destroy the main Piglin portal, which is heavily defended by various Piglin structures and a formidable Hammer Boss. Players cannot build traditional spawners or rally mobs for assistance, emphasizing strategic use of the Redstone Launcher and careful resource management. Success in this challenge rewards players with the "Snow Guardian Hero" skin (`8a8efcd9-5d2f-4b11-a95e-f0c9efea8875`).
 
 ## Gameplay Mechanics
 
@@ -19,7 +19,8 @@ This legend significantly alters core gameplay by restricting player options.
 
 * **Redstone Launcher Focus**: The Redstone Launcher is the primary offensive tool. Players start with one Redstone Launcher and can build more.
 * **No Mob Rallying**: Players cannot build traditional mob spawners or rally mobs for assistance, forcing a reliance on the Redstone Launcher and strategic placement of defensive structures.
-* **Denethering**: Players can use "denether" structures to clear Netherrack and transform the terrain into slag, potentially creating strategic advantages or clearing paths.
+* **Spawners in AI Mode**: Players can build spawners for Cavalry Golems, Creepers, Skeletons, Stone Golems, Support Golems, Vindicators, Wood Golems, and Zombies. However, these spawners are set to AI practice mode (`template_spawner_practice_ai`), meaning the mobs act autonomously and cannot be rallied by the player.
+* **Denethering**: Players can use "denether" structures (`terraform_gather_surface_denether.json`) to clear Netherrack and transform the terrain into slag, potentially creating strategic advantages or clearing paths.
 
 ### Piglin Factions & Structures
 
@@ -38,17 +39,16 @@ triggers various Piglin responses, including spawning new pits, upgrading the ba
 
 Resource management is crucial, especially for the Redstone Launcher.
 
-* **Starting Resources**: Players start with 1 Redstone.
-* **Redstone Replenishment**: If the Redstone Launcher is destroyed, players can gather more Redstone from the village chest.
+* **Starting Resources**: Players start with 1 Redstone, ensuring they can build their first launcher.
+* **Redstone Replenishment**: If the Redstone Launcher is destroyed, players can gather more Redstone from the village chest. A tutorial nudge will trigger after 3 minutes if the village chest has not been interacted with (`lt_ll9_pending_village_chest`).
 * **Lapis Lazuli & Prismarine**: These are item entities that can be found or dropped.
-* **Resource Caps**: The Redstone cap is dynamic and scales with the number of players.
+* **Resource Caps**: The Redstone cap is dynamic and scales with the number of players. Traditional resource gathering (wood/stone/iron) is disabled via custom game rules setting densities to 0.
 
 ### Player Structures
 
 Players can build a limited set of structures to aid their defense and offense.
 
 * **Redstone Launcher**: The core offensive structure. It can be buffed with increased range.
-* **Spawners**: Players can build spawners for Cavalry Golems, Creepers, Skeletons, Stone Golems, Support Golems, Vindicators, Wood Golems, and Zombies. These spawners are initially set to AI practice mode.
 * **Village Fountain**: The central objective to protect. It can heal nearby friendly units.
 * **Terraform Gather Surface (Denether, Stone, Wood)**: Structures for gathering resources and denethering terrain.
 * **Buff Zoners**: `zoner_piglin_increased_range_missiles` (Crows Nest) can buff structures with increased range.
@@ -91,7 +91,7 @@ item entities (`item_lapis_lazuli`, `item_prismarine`), mob entities (`mob_creep
 * **`proj_redstone_launcher_impact_aoe.json`**: Defines the area-of-effect impact of the Redstone Launcher projectile.
 * **`scripts_bsharp20/`**: Contains the core JavaScript logic for the legend, including:
   * `lost_legend_9_main.js`: Manages the overall game state, victory/defeat conditions, cinematic triggers, Redstone Launcher mechanics, and tutorial nudges. It also handles the dynamic spawning of
-    AI entities for both player mobs and Piglins.
+  AI entities for both player mobs and Piglins.
   * `aaaa_ai_helpers.js`: Provides helper functions for AI setup, control group management, and unit assignment.
   * `base_response/base_response_piglin_attack.js`: Handles the generation and behavior of Piglin bases, including the placement of structures and the response to player actions.
   * `invasion_attacks_v2_occupation.js`: Contains logic for village occupation, including spawning occupying Piglins, managing reinforcements, and handling player presence.
