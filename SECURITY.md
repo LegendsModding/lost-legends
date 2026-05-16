@@ -1,6 +1,5 @@
 # Security Policy
 
-[TODO: Refine this document.]
 
 ## Reporting a Vulnerability
 

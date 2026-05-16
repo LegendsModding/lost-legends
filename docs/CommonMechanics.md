@@ -3,8 +3,6 @@
 This document outlines gameplay mechanics, design patterns, and shared elements that are frequently encountered across multiple Minecraft Legends: Lost Legends challenges. Understanding these common components is
 crucial for both playing and modding the Lost Legends, as they form the foundational building blocks of each unique scenario.
 
-[TODO: Verify everything for accuracy, further cross-reference all of the Lost Legends for additional common mechanics.]
-
 ## 1. Objective Types
 
 While each legend has a unique narrative, the primary victory conditions generally fall into one of these categories:

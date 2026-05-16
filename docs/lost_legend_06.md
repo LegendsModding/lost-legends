@@ -1,12 +1,8 @@
-# Lost Legend 06: The Treetop... OF DOOM
-
-[TODO: Verify everything for accuracy, add any additional missing information.]
+# Lost Legend 06: The Treetop... OF DOOM!
 
 ## Overview
 
-"The Treetop... OF DOOM!" is the sixth Lost Legend, a unique challenge that takes the battle to the dizzying heights of a jungle canopy. Players must navigate a treacherous, vertically-oriented world,
-using special bounce pads to ascend and destroy three heavily fortified piglin bases. This legend emphasizes verticality, aerial maneuverability, and strategic base assaults from above. Success rewards
-players with the "Obsidian Beetle" mount skin.
+"The Treetop... OF DOOM!" is the sixth Lost Legend, a unique challenge that takes the battle to the dizzying heights of a jungle canopy. Players must navigate a treacherous, vertically-oriented world, using special bounce pads to ascend and destroy three heavily fortified piglin bases. This legend emphasizes verticality, aerial maneuverability, and strategic base assaults from above. Success rewards players with the "Obsidian Beetle" mount skin.
 
 ## Gameplay Mechanics
 

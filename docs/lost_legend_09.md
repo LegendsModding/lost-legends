@@ -1,12 +1,8 @@
 # Lost Legend 09: Snow Vs. Snouts
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"Snow Vs. Snouts" is the ninth and final Lost Legend, a unique challenge that places the player's focus entirely on the Redstone Launcher. The primary objective is to destroy the main Piglin portal, which is heavily
-defended by various Piglin structures and a formidable Hammer Boss. Players cannot build traditional spawners or rally mobs for assistance, emphasizing strategic use of the Redstone Launcher and careful resource
-management. Success in this challenge rewards players with the "Snow Guardian" hero skin.
+"Snow Vs. Snouts" is the ninth and final Lost Legend, a unique challenge that places the player's focus entirely on the Redstone Launcher. The primary objective is to destroy the main Piglin portal, which is heavily defended by various Piglin structures and a formidable Hammer Boss. Players cannot build traditional spawners or rally mobs for assistance, emphasizing strategic use of the Redstone Launcher and careful resource management. Success in this challenge rewards players with the "Snow Guardian" hero skin.
 
 ## Gameplay Mechanics
 

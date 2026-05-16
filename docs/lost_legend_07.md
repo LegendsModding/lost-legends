@@ -1,11 +1,8 @@
 # Lost Legend 07: Creeper Clash
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"Creeper Clash" is the seventh Lost Legend, a fast-paced challenge that forces players to rely on a single, explosive unit: the Creeper. The objective is to destroy all piglin portals on the map before the
-timer runs out. Each destroyed portal grants a time extension, creating a frantic race against the clock. Success rewards players with the "Spooky Swathe" hero skin.
+"Creeper Clash" is the seventh Lost Legend, a fast-paced challenge that forces players to rely on a single, explosive unit: the Creeper. The objective is to destroy all piglin portals on the map before the timer runs out. Each destroyed portal grants a time extension, creating a frantic race against the clock. Success rewards players with the "Spooky Swathe" hero skin.
 
 ## Gameplay Mechanics
 

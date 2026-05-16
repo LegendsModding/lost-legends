@@ -1,8 +1,6 @@
 # Minecraft Legends: Lost Legends Repository
 
-Welcome to the official local repository for the Minecraft Legends: Lost Legends challenges! This repository is maintained by the Legends Modding organization and serves as a comprehensive archive and development hub for all past monthly Lost Legends challenges that were originally released for Minecraft Legends.
-
-[TODO: Refine this document.]
+Welcome to the official local repository for the Minecraft Legends: Lost Legends challenges. This repository is maintained by the Legends Modding organization and serves as a comprehensive archive and development hub for all past monthly Lost Legends challenges originally released for Minecraft Legends.
 
 ## 🌟 Project Overview
 
@@ -28,6 +26,22 @@ This repository contains the raw behavior packs (BP) and resource packs (RP) for
 
     * `bp/`: Contains the behavior packs, defining game logic, entities, and behaviors.
     * `rp/`: Contains the resource packs, defining textures, models, sounds, and UI elements.
+
+## 🕵️ Analyzing the Lost Legends
+
+To accurately verify and understand the mechanics of a specific Lost Legend, follow these analysis steps:
+
+1. **Review the Documentation:** Start by reading the specific `lost_legend_XX.md` file in the `docs/` directory to understand the intended gameplay, mechanics, and objectives.
+2. **Inspect the Behavior Pack (`bp/`):**
+    * Examine `manifest.json` for dependencies and basic information.
+    * Analyze `scripts_bsharp20/lost_legend_XX_main.js` and related scripts to understand the core logic, timers, and wave progression.
+    * Review `entities/` for custom mob behaviors, stats, and boss mechanics.
+    * Check `buildables/` for player and enemy structure definitions and costs.
+3. **Inspect the Resource Pack (`rp/`):**
+    * Examine `services/hud_text_messages.json` to understand the flow of information to the player.
+    * Review `texts/en_US.lang` for localized strings and narrative elements.
+    * Analyze `game_rules/` and `custom_game_rules/` to identify any specific gameplay modifications.
+4. **Cross-Reference:** Compare the findings from the codebase against the documentation to ensure technical accuracy and identify any discrepancies.
 
 ## 🗺️ Repository Structure
 

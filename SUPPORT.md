@@ -2,7 +2,6 @@
 
 We're here to help! If you have questions, encounter issues, or need assistance with the Minecraft Legends: Lost Legends project, please refer to the following guidelines.
 
-[TODO: Refine this document.]
 
 ## ❓ General Questions and Discussions
 

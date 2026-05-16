@@ -1,12 +1,8 @@
 # Lost Legend 05: The Crucible
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"The Crucible" is the fifth Lost Legend, a demanding combat trial set within the fiery depths of the Nether. Players must battle through a gauntlet of nine increasingly difficult chambers, each with unique
-piglin compositions and environmental hazards. The ultimate goal is to defeat the formidable Great Hog, a powerful boss, waiting in the final chamber, all within a 30-minute time limit. Success rewards players
-with the "Crucible Champion" hero skin. This legend tests the player's combat prowess, strategic unit composition, and ability to manage resources under pressure.
+"The Crucible" is the fifth Lost Legend, a demanding combat trial set within the fiery depths of the Nether. Players must battle through a gauntlet of nine increasingly difficult chambers, each with unique piglin compositions and environmental hazards. The ultimate goal is to defeat the formidable Great Hog, a powerful boss, waiting in the final chamber, all within a 30-minute time limit. Success rewards players with the "Crucible Champion" hero skin. This legend tests the player's combat prowess, strategic unit composition, and ability to manage resources under pressure.
 
 ## Gameplay Mechanics
 

@@ -1,12 +1,8 @@
 # Lost Legend 01: The Portal Pile
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"The Portal Pile" is the first Lost Legend, challenging players to defend a village fountain from 20 escalating waves of Piglins. It serves as an introduction to wave-based defense mechanics within the Lost
-Legends series. Success in this challenge rewards players with the "Portal Buster Hero" skin. The narrative emphasizes the high number of Piglins attacking from multiple portals, requiring strategic defense and
-resource management.
+"The Portal Pile" is the first Lost Legend, challenging players to defend a village fountain from 20 escalating waves of Piglins. It serves as an introduction to wave-based defense mechanics within the Lost Legends series. Success in this challenge rewards players with the "Portal Buster Hero" skin. The narrative emphasizes the high number of Piglins attacking from multiple portals, requiring strategic defense and resource management.
 
 ## Gameplay Mechanics
 

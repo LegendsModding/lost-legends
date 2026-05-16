@@ -1,11 +1,8 @@
 # Lost Legend 03: Legend of the Llama
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"Legend of the Llama" is the third Lost Legend, where players take on the role of a heroic Llama. The mission is to rescue fellow llamas from the clutches of the piglin hordes and destroy their portals. This
-legend emphasizes stealth, ranged combat, and strategic use of unique llama abilities. Success rewards players with the "Honorary Camelid Horse" mount skin.
+"Legend of the Llama" is the third Lost Legend, where players take on the role of a heroic Llama. The mission is to rescue fellow llamas from the clutches of the piglin hordes and destroy their portals. This legend emphasizes stealth, ranged combat, and strategic use of unique llama abilities. Success rewards players with the "Honorary Camelid Horse" mount skin.
 
 ## Gameplay Mechanics
 

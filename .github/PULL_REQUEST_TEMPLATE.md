@@ -6,7 +6,6 @@ labels: ['enhancement']
 assignees: []
 ---
 
-[TODO: Improve this template.]
 
 ## Description
 

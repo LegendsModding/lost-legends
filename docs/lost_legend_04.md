@@ -1,12 +1,8 @@
 # Lost Legend 04: The Hunting Season
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"The Hunting Season" is the fourth Lost Legend, a survival challenge where the player must defend a series of five villages from a powerful, relentless boss known as "The Beast". The objective is to defeat
-The Beast before it can destroy all five village fountains. This legend emphasizes strategic defense, resource management, and adapting to a constantly moving threat.
-Success rewards players with the "Piglin Pursuer Hero" skin.
+"The Hunting Season" is the fourth Lost Legend, a survival challenge where the player must defend a series of five villages from a powerful, relentless boss known as "The Beast". The objective is to defeat The Beast before it can destroy all five village fountains. This legend emphasizes strategic defense, resource management, and adapting to a constantly moving threat. Success rewards players with the "Piglin Pursuer Hero" skin.
 
 ## Gameplay Mechanics
 

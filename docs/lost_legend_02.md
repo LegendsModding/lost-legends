@@ -1,11 +1,8 @@
 # Lost Legend 02: The Breakout
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"The Breakout" is the second Lost Legend, challenging players to rescue imprisoned allies from Piglin bases and defeat the Unbreakable within a 60-minute time limit. Success in this challenge rewards players with
-the "Prison Break Big Beak" mount skin. The narrative emphasizes strategic rescue operations and efficient combat against various Piglin factions.
+"The Breakout" is the second Lost Legend, challenging players to rescue imprisoned allies from Piglin bases and defeat the Unbreakable within a 60-minute time limit. Success in this challenge rewards players with the "Prison Break Big Beak" mount skin. The narrative emphasizes strategic rescue operations and efficient combat against various Piglin factions.
 
 ## Gameplay Mechanics
 

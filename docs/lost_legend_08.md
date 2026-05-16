@@ -1,12 +1,8 @@
 # Lost Legend 08: When Pigs Fly
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"When Pigs Fly" is the eighth Lost Legend, an intense, wave-based survival challenge set within a grand Colosseum. Players must fend off ten increasingly difficult waves of piglins, who are dramatically
-launched into the arena from surrounding towers. After each wave, players choose a powerful, permanent buff to aid them in their continued fight. The ultimate goal is to survive ten waves to earn the
-right to exit, though true legends can continue fighting indefinitely to see how long they can last. Success in this challenge rewards players with the "Emerald Cheetah" mount skin.
+"When Pigs Fly" is the eighth Lost Legend, an intense, wave-based survival challenge set within a grand Colosseum. Players must fend off ten increasingly difficult waves of piglins, who are dramatically launched into the arena from surrounding towers. After each wave, players choose a powerful, permanent buff to aid them in their continued fight. The ultimate goal is to survive ten waves to earn the right to exit, though true legends can continue fighting indefinitely to see how long they can last. Success in this challenge rewards players with the "Emerald Cheetah" mount skin.
 
 ## Gameplay Mechanics
 

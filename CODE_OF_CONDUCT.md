@@ -1,6 +1,5 @@
 # Contributor Covenant Code of Conduct
 
-[TODO: Refine this document.]
 
 ## Our Pledge
 

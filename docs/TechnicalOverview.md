@@ -3,8 +3,6 @@
 This document provides a detailed technical overview of the structure, data flow, and key systems within the Behavior Packs (BP) and Resource Packs (RP) of Minecraft Legends: Lost Legends. A deep understanding of
 this architecture is crucial for modding, analysis, or extending these challenges.
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## 1. Core Architecture: BP and RP
 
 Each Lost Legend is a self-contained experience composed of two interdependent packs.
