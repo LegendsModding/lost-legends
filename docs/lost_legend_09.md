@@ -31,7 +31,7 @@ The Piglins are a formidable force in this legend, employing various defensive a
 triggers various Piglin responses, including spawning new pits, upgrading the base, and eventually summoning the Hammer Boss.
 * **Shield Towers**: Armored towers (`pigShieldTower`) provide defense. Destroying these towers grants permanent buffs to the player's spawners and Redstone Launcher.
 * **Piglin Super Nether Spreader**: A powerful Piglin upgrade structure that spreads Netherrack.
-* **Hammer Boss**: A powerful Piglin Hammer Boss (`piglin_hammer_boss`) is present and will become active after a certain number of Lava Coils are destroyed.
+* **Hammer Boss**: A powerful Piglin Hammer Boss (`piglin_hammer_boss`) is present and will become active after 3 Lava Coils are destroyed (triggering `ll9_lava_coil_destroyed_3`). This boss has `max_health: 10000`, a massive `knockback_resistance`, and its heavy attacks deal up to 50 `crush` damage in an AoE with a 45 second `cooldown_time`.
 * **Units**: Piglin units include Warboars (`piglin_piggo_warboar`) and Pigmadilos (`piglin_pigmadilo`), among others.
 * **AI**: Piglin AI is managed by `ai_entity_horderunners_attack`, `ai_entity_horderunners_defend`, and `ai_entity_horderunners_siege`, which use influence maps for targeting.
 
@@ -48,7 +48,7 @@ Resource management is crucial, especially for the Redstone Launcher.
 
 Players can build a limited set of structures to aid their defense and offense.
 
-* **Redstone Launcher**: The core offensive structure. It can be buffed with increased range.
+* **Redstone Launcher**: The core offensive structure (`redstone_launcher.json`). It uses the `badger:aimable` component with a `min_range` of 10 and a `max_range` of 115.0. It shoots `proj_redstone_launcher` projectiles which explode in a massive 200 radius wedge (`proj_redstone_launcher_impact_aoe.json`), dealing 50 explosion damage and immense knockback (`force: 50000`). It has a 0.5 second `shot_cooldown_time`.
 * **Village Fountain**: The central objective to protect. It can heal nearby friendly units.
 * **Terraform Gather Surface (Denether, Stone, Wood)**: Structures for gathering resources and denethering terrain.
 * **Buff Zoners**: `zoner_piglin_increased_range_missiles` (Crows Nest) can buff structures with increased range.
@@ -180,3 +180,19 @@ The `.lang` files provide localized text for all in-game messages, titles, descr
 ## Rewards
 
 Upon successfully destroying the main Piglin portal, players are rewarded with the **Snow Guardian hero skin**.
+
+## Exhaustive Data Tables
+
+### Redstone Launcher & Boss Stats
+| Component | Value / Definition | Impact |
+|---|---|---|
+| `badger:aimable` | Min Range: 10, Max: 115, Aim Speed: 1.5 | Dictates exactly how the player controls the `redstone_launcher.json`. |
+| `badger:auto_fire` | Cooldown: 0.5s | Rapid fire capability for the Redstone Launcher. |
+| `proj_redstone_launcher_impact_aoe` | Damage: 50 | Explosion type, Massive knockback (`force: 50000`) in a 120-degree wedge (radius 200). |
+| `badger:piglin_hammer_boss` | `max_health`: 10000 | The boss has massive knockback resistance and deals 50 crush damage on a 45s cooldown. |
+
+### BSharp Execution Flow
+1. `_BeginLL9()` triggers `lt_ll9_intro_timer_message_buffer`.
+2. As players build and place their first Redstone Launcher, `GV_LL9_RSL_HAS_BEEN_PLACED` is flagged, clearing the `lt_ll9_tutorial_nudge`.
+3. Destroying Lava Coils updates the BSharp state (`ll9_lava_coil_destroyed_3`), eventually spawning the Hammer Boss and triggering `BAE_mus_stinger_ll9_boss_arrives`.
+4. Defeating the Hammer Boss and Portal triggers `cf_ll9_victory_cine`, ending the match.

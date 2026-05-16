@@ -2,7 +2,7 @@
 
 ## Overview
 
-"When Pigs Fly" is the eighth Lost Legend, an intense, wave-based survival challenge set within a grand Colosseum. Players must fend off ten increasingly difficult waves of piglins, who are dramatically launched into the arena from surrounding towers. After each wave, players choose a powerful, permanent buff to aid them in their continued fight. The ultimate goal is to survive ten waves to earn the right to exit, though true legends can continue fighting indefinitely to see how long they can last. Success in this challenge rewards players with the "Emerald Cheetah" mount skin.
+"When Pigs Fly" is the eighth Lost Legend, an intense, wave-based survival challenge set within a grand Colosseum. Players must fend off ten increasingly difficult waves of piglins, who are dramatically launched into the arena from surrounding towers. After each wave, players choose a powerful, permanent buff to aid them in their continued fight. The ultimate goal is to survive ten waves to earn the right to exit, though true legends can continue fighting indefinitely to see how long they can last. Success in this challenge rewards players with the "Emerald Cheetah" mount skin (`f3e8eb95-ffbc-4ac4-afac-1edb00a12eb2`).
 
 ## Gameplay Mechanics
 
@@ -24,15 +24,14 @@ The battle takes place in a large, circular arena.
 
 ### Waves & Buffs
 
-This legend is structured around a wave-and-reward cycle.
+This legend is structured around a wave-and-reward cycle defined in `legend_wave_mgr_settings.js` and `legend_stats_system_settings.js`.
 
-* **Wave Progression**: Players face 10 core waves of piglins. The composition and difficulty of the piglin squads increase with each wave.
-* **Reward Chests**: After successfully defending against a wave, three chests appear in the center of the arena: a Combat Chest (red), a Defense Chest (blue), and a Utility Chest (yellow).
-* **Player Buffs**: The player must choose **one** of the three chests. Each chest offers a unique, permanent upgrade that persists for the rest of the run. These buffs can stack and are crucial for surviving
-later waves. Examples include:
+* **Wave Progression**: Players face 10 core waves of piglins. The composition (`unitComps`) and difficulty of the piglin squads increase with each wave. There is a `costIncrease: 25` limit parameter that culls units from the composition if the cumulative cost exceeds the wave's maximum allowed cost.
+* **Reward Chests**: After successfully defending against a wave, three chests appear in the center of the arena: a Combat Chest (`ll8_chest_combat.json`, red beam), a Defense Chest (`ll8_chest_defense.json`, blue beam), and a Utility Chest (`ll8_chest_utility.json`, yellow beam).
+* **Player Buffs**: The player must choose **one** of the three chests. Each chest offers a unique, permanent upgrade (`STAT_TYPES.BUFF`, `STAT_TYPES.RESOURCE`) that persists for the rest of the run. These buffs can stack (e.g. `speed_level_player` stacks up to `maxLevel: 10`) and are crucial for surviving later waves. Examples include:
   * **Combat**: Increased sword damage, mob damage, or a knockback area-of-effect attack.
   * **Defense**: Increased player health, damage resistance, or a thorns-like damage reflection effect.
-  * **Utility**: Increased movement speed, additional lives, or a higher mob spawn cap.
+  * **Utility**: Increased movement speed, additional lives (`GV_LL8_CURRENT_LIVES`), or a higher mob spawn cap.
 
 ### Player & Resources
 
@@ -96,3 +95,20 @@ The `lost_legend_08_rp` directory contains all the client-side assets.
 ## Rewards
 
 Upon successfully surviving ten waves and choosing to exit the Colosseum, players are rewarded with the **Emerald Cheetah** mount skin.
+
+## Exhaustive Data Tables
+
+### Wave Configuration & Limits
+| Parameter | Value | Description |
+|---|---|---|
+| `StartingLives` | 3 | Set in `GV_LL8_CURRENT_LIVES`. Dropping to 0 triggers `lt_lg8_fail`. |
+| `costIncrease` | 25 | The cost limit increment applied per wave to cull units from `unitComps`. |
+| `RespawnInvincibilityTime` | 12 | Seconds of `badger:health` immunity granted upon player death. |
+| Buff Chests | `ll8_chest_combat`, `ll8_chest_defense`, `ll8_chest_utility` | Tied to `STAT_TYPES.BUFF` providing persistent, stacking rules. |
+
+### BSharp Execution Flow
+1. `cf_start_waves` fires after the introductory cinematic (`ll08_c01`), calling `FirstWave()`.
+2. `lt_lg8_wave_start` selects target points (e.g., `NorthPiglins`) and instructs the Launcher Towers to fire barrels.
+3. `PiglinWaveSpawned` assigns the spawned units to the `arenaAi` control group.
+4. When `lwms_wave_piglin_counter` detects 0 remaining piglins, `_onWaveFinished` spawns the 3 Buff Chests and pauses the combat cycle.
+5. Picking a buff (`GV_LL8_BUFF_PICKED`) triggers `StartNextWave()`, looping the cycle or transitioning to Endless Mode after wave 10.

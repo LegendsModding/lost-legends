@@ -86,3 +86,19 @@ The `lost_legend_06_rp` directory contains all the client-side assets.
 ## Rewards
 
 Upon successfully destroying all three piglin portals within the 60-minute time limit, players are rewarded with the **Obsidian Beetle** mount skin.
+
+## Exhaustive Data Tables
+
+### Tower & Hazard Stats
+| Component | Value / Detail | Explanation |
+|---|---|---|
+| `tower_piglin_thrower.json` | Projectile Launcher | Fires `proj_piglin_barrel.json` which bursts into Piglins upon impact. |
+| Time Limit | 60 Minutes | `LL6Settings.TimeLimitMinutes * 60`. Announcements at 30, 15, and 5 minutes. |
+| Base Configuration | Small, Medium, Large | Horde of the Spore bases are heavily customized with height variation rules in `costs_legend6.json`. |
+
+### BSharp Execution Flow
+1. `SNIPPET_InheritsFromGameMode` initializes `LL6countdownTimer`.
+2. As players approach a base (`spe_obstacle_base_player_entered`), `t_remind_player_build_spawner` and `t_remind_player_build_bridge` queue up tutorials.
+3. Building a bridge (`bc_reminder_bridge_built`) immediately cancels the tutorial reminder via `OUTPUT_DeleteNamedTimer`.
+4. Players must destroy `Lava Coils` (`hc_player_damaged_lava_coil`) to strip the main portal's invulnerability.
+5. `vd_piglin_portal` triggers `CheckLL6WinCondition()`. If `destroyedBaseCount >= 3`, `_Victory()` is called.

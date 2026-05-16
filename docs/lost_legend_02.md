@@ -2,7 +2,7 @@
 
 ## Overview
 
-"The Breakout" is the second Lost Legend, challenging players to rescue imprisoned allies from Piglin bases and defeat the Unbreakable within a 60-minute time limit. Success in this challenge rewards players with the "Prison Break Big Beak" mount skin (`bc742574-f7bc-4631-9a9b-1c9790f477de`). The narrative emphasizes strategic rescue operations and efficient combat against various Piglin factions.
+"The Breakout" is the second Lost Legend, challenging players to rescue imprisoned allies from Piglin bases and defeat the Unbreakable within a 60-minute time limit. Success in this challenge rewards players with the "Prison Break Big Beak" mount skin (`bc742574-f7bc-4631-9a9b-1c9790f477de`). The narrative emphasizes strategic rescue operations and efficient combat against various Piglin factions, with custom game rules like `custom_stone_density: 5` encouraging rapid scaling.
 
 ## Gameplay Mechanics
 
@@ -122,3 +122,19 @@ The `lost_legend_02_rp` directory contains the resource pack for Lost Legend 02.
 ## Rewards
 
 Upon successfully completing "The Breakout" within the 60-minute time limit, players are rewarded with the "Prison Break Big Beak" mount skin, which can be claimed from the marketplace.
+
+## Exhaustive Data Tables
+
+### Detailed Boss & Structure Stats
+| Unit / Structure | File / ID | Max Health | Key Mechanics |
+|---|---|---|---|
+| The Unbreakable | `badger:piglin_defend_boss` | Variable | High knockback resistance, massive `crush` damage |
+| Player Creepers | `mob_creeper.json` | 55 | `badger:spawn_costs` (coal, emerald), Explosion resistance 0.5 |
+| Shield Golem | `mob_golem_shield.json` | 600 | Unlocked via `unlock_poi_golem_resource_shield` |
+
+### BSharp Execution Flow
+1. `SNIPPET_InheritsFromGameMode` initializes `timerConfig.totalTime` to `60*60` (3600 seconds).
+2. `SNIPPET_Timer` listeners are attached for 45m, 30m, 20m, 10m, 5m, and final 10 seconds.
+3. Bases are procedurally placed via `placements_lost_legend_02_overworld_assemble.json` using `chunk_distance_from_parent`.
+4. Portal destruction triggers `a_lost_legend_02_rewards_list.js` data mapping to grant immediate unlocks (e.g. `gather_coal`).
+5. Defeating the boss invokes `cf_lg2_boss_dead` which fires `OUTPUT_SendGlobalEventToAll("BAE_mus_stinger_ll2_win")`.

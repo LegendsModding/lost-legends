@@ -45,10 +45,8 @@ Each Lost Legend is a self-contained experience composed of two interdependent p
 The majority of a legend's unique logic resides in JavaScript files executed by the game's BSharp engine. Several common patterns and files appear across the legends.
 
 * **Main Logic & Config Files**: A common pattern is to have a pair of scripts for the core logic:
-  * `lost_legend_XX_main.js`: Serves as the central orchestrator. It initializes the game state, manages the primary objective (timers, wave counts), triggers unlocks, and calls victory or defeat
-    conditions.
-  * `lost_legend_XX_config.js` or `a_lost_legend_XX_rewards_list.js`: Acts as a data file for the main script, defining large data structures like wave compositions, resource rewards, and starting
-    conditions. This separation of logic and data is a key design principle.
+  * `lost_legend_XX_main.js`: Serves as the central orchestrator. It initializes the game state via `SNIPPET_InheritsFromGameMode`, manages the primary objective (using `LISTENFOR_Timer`), triggers unlocks (`OUTPUT_AddOrRemoveTeamResource`), and calls victory or defeat conditions (`OUTPUT_EndMatch`).
+  * `lost_legend_XX_config.js` or `a_lost_legend_XX_rewards_list.js`: Acts as a data file for the main script, defining large data structures like wave compositions (`archetype`, `quantity`), resource rewards, and starting conditions. This separation of logic and data is a key design principle.
 
 * **Base & AI Logic (`base_response/`)**: This sub-directory is fundamental to Piglin behavior.
   * `base_response_piglin_[faction].js`: Defines the AI, unit composition, structure layout, and escalation logic for a specific Piglin faction (Attack, Defend, Obstacle).
@@ -70,11 +68,9 @@ The majority of a legend's unique logic resides in JavaScript files executed by 
 
 Minecraft Legends is heavily data-driven. This means most gameplay elements are defined in JSON files, not hardcoded, making them highly accessible for modding.
 
-* **Entity Component System (ECS)**: Entities are defined by a collection of components in their JSON files. For example, in `zoner_village_center_fountain.json`, the `badger:health` component sets the
-  fountain's max health to 600, while the `badger:targeting` component and its `healing` action define its healing aura.
-* **Game Rules**: The `game_rules/game_rules_ll1.json` file is a prime example. Simple boolean flags in this file disable invasions (`invasionenabled: false`), stop the day/night cycle (`dodaylightcycle: false`),
-  and enable the BSharp scripts (`bsharpenabled: true`).
-* **Buildable Costs**: The `costs_*.json` files in the BP's `gamelayer` directory define which structures and units are available to be built and what they cost, effectively controlling the tech tree for each faction.
+* **Entity Component System (ECS)**: Entities are defined by a collection of components using the `badger:` namespace in their JSON files. For example, in `zoner_village_center_fountain.json`, the `badger:health` component sets the fountain's `max_health` to 600, `badger:disable_by_health` controls block state transitions when destroyed, and `badger:fast_travel_point` flags it for the player. The `badger:influence_map_ai` component (used heavily in AI entities) sets up pathfinding properties like `map_resolution` and `perception_radius`.
+* **Game Rules**: The `game_rules/game_rules_llX.json` and `custom_game_rules_llX.json` files modify the base game engine. Simple boolean flags in these files disable random invasions (`invasionenabled: false`), stop the day/night cycle (`dodaylightcycle: false`), and enable the BSharp scripts (`bsharpenabled: true`).
+* **Buildable Costs**: The `costs_*.json` files in the BP's `gamelayer` directory define which structures and units are available to be built and what they cost, effectively controlling the tech tree for each faction by defining `ticket_cost`.
 * **HUD Messages**: The `services/hud_text_messages.json` file in the RP is a central registry for all on-screen text alerts. A BP script can trigger any message by referencing its key (e.g., `OUTPUT_Announce("reward_creeper", ...)`
   in *LL02*), and the RP handles the localization, display time, and associated sound.
 
@@ -93,3 +89,22 @@ Minecraft Legends is heavily data-driven. This means most gameplay elements are 
 
 By understanding these technical foundations, modders and developers can effectively navigate the Lost Legends content, diagnose issues, implement new features, and contribute to the ongoing preservation and evolution
 of these unique challenges.
+
+## 5. Detailed BSharp Hook Reference
+
+The BSharp scripting system heavily relies on specific event hooks (SNIPPETs and LISTENFORs). Some of the most critical include:
+
+* **Initialization**: `SNIPPET_InheritsFromGameMode` is the entry point for most legend-specific setup. `SNIPPET_PlayersReady` is used to trigger events once all players are spawned and have control.
+* **Timers**: `LISTENFOR_LocalTimer` and `SNIPPET_LocalTimer` are used extensively for delays (e.g., waiting 5 seconds before playing a stinger). `LISTENFOR_Timer` and `SNIPPET_Timer` manage named, global game timers (e.g., the 60-minute countdown in LL02).
+* **Entities**: `SNIPPET_EntitySpawned`, `SNIPPET_EntityDisabled`, and `SNIPPET_NonPopCappedEntityDestroyed` track the lifecycle of mobs, bosses, and players.
+* **Building**: `SNIPPET_BuildingComplete` triggers when a player finishes constructing a spawner or tower, often used to unlock resources or spawn specific interactions (like the POI Allay interactions in LL04).
+* **Cinematics**: `LISTENFOR_CinematicFinished` and `SNIPPET_CinematicFinished` are critical for resuming gameplay logic, starting timers, or making entities vulnerable after a cutscene concludes.
+* **Spatial Triggers**: `SNIPPET_SpatialPartitionEntered` and `SNIPPET_PresenceEntered` are used to detect when a player enters a specific area (like a Piglin base or a POI zone), triggering AI escalation or HUD messages.
+
+## 6. Key ECS Components
+
+* **`badger:health`**: Defines `max_health`.
+* **`badger:damage_receiver`**: Maps incoming damage types (e.g., `crush`, `melee`, `ranged`) to specific damage multipliers.
+* **`badger:targeting`**: Array of targeting priorities with custom shapes (boxes, wedges, spheres) and filters (e.g., `alliance_rule_filter: enemy`).
+* **`badger:target_actions`**: Links targeting priorities to actual behaviors, such as applying damage amounts, calculating knockback angles and forces, and applying status effects (like `stunned` or `feared`).
+* **`badger:buildable_structure`**: Defines `build_time` and interaction components.

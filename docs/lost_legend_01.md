@@ -8,15 +8,15 @@
 
 ### Objective
 
-The primary objective is to protect the central village fountain from 20 waves of attacking Piglins. The fountain must survive all waves to earn the reward.
+The primary objective is to protect the central village fountain (`badger:zoner_village_center_fountain`) from 20 waves of attacking Piglins. The fountain must survive all waves to earn the reward.
 
-* **Victory Condition**: Survive all 20 waves and defeat all remaining Piglins.
-* **Failure Condition**: The village fountain is destroyed. This triggers the `ll01_c02` cinematic and ends the match.
+* **Victory Condition**: Survive all 20 waves (`Legend1GeneralConfig.numberOfWavesBeforeReward: 20`) and defeat all remaining Piglins. This triggers the `VICTORY_GAME_STATE_VALUE_LG1` BSharp state.
+* **Failure Condition**: The village fountain is destroyed (reaches 0 `badger:health`). This triggers the `ll01_c02` cinematic and ends the match, entering `DEFEAT_GAME_STATE_VALUE_LG1`.
 
 ### Starting Conditions
 
-* **Initial Timer**: The challenge begins with a `20`-second preparation timer, defined as `Legend1GeneralConfig.introTimer` in `lost_legend_01_config.js`, before the first wave. This is announced by the HUD message "20 seconds until first wave."
-* **Starting Resources**: Players begin with `250` Wood, `250` Stone, and `50` Lapis (referred to as `emerald` in game files). These values are explicitly defined in the `StartingResources` object within `lost_legend_01_config.js`.
+* **Initial Timer**: The challenge begins with a `20`-second preparation timer, defined as `Legend1GeneralConfig.introTimer` in `lost_legend_01_config.js`, before the first wave. This is announced by the HUD message `lost_legend_01_welcome_message`.
+* **Starting Resources**: Players begin with `250` Wood, `250` Stone, and `50` Lapis (referred to as `emerald` in game files). These values are explicitly defined in the `StartingResources` object within `lost_legend_01_config.js`. The initial hotbar configuration is set in `in_game_ui.json`.
 
 ### Waves
 
@@ -162,3 +162,21 @@ The `lost_legend_01_rp` directory contains the resource pack for Lost Legend 01.
 ## Rewards
 
 Upon successfully completing all 20 waves of Lost Legend 01, players are rewarded with the **"Portal Buster Hero"** skin, which can be claimed from the marketplace.
+
+## Exhaustive Data Tables
+
+### Detailed Unit Stats
+| Unit | File | Max Health | Key Components |
+|---|---|---|---|
+| Runt | `piglin_runt.json` | 15 (Base) | Scales via `badger:component_difficulty_modifiers_piglin` |
+| Grunter | `piglin_grunter.json` | 25 (Base) | Scales via `badger:component_difficulty_modifiers_piglin` |
+| Bruiser | `piglin_bruiser.json` | 80 (Base) | High melee damage multiplier |
+| Village Fountain | `zoner_village_center_fountain.json` | 600 | `badger:disable_by_health`, `healing` aura (-0.05 dmg) |
+| AI Controller | `ai_entity_waves.json` | N/A | Targets `fountain` with 500x multiplier |
+
+### BSharp Execution Flow
+1. `SNIPPET_InheritsFromGameMode` fires, bootstrapping the legend.
+2. `SNIPPET_PlayersReady` starts the sequence `lt_lg1_intro_timer_message_buffer`.
+3. The 20 second timer triggers `lt_lg1_intro_timer`, starting `waveCountdownTimer`.
+4. `lt_begin_wave` parses `HandcraftedWavesConfig` and calls `_WaveBuilder()`.
+5. Wave loop repeats until `deo_lg1_piglin_counter` hits 0 remaining Piglins.

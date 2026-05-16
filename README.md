@@ -90,3 +90,11 @@ Special thanks to Mojang Studios and Blackbird Interactive for creating Minecraf
 ---
 
 *This repository is maintained by the Legends Modding organization.*
+
+### Detailed Analysis Workflow
+
+1. **Locate the Game Rules:** Check `rp/lost_legend_XX_rp/game_rules/game_rules_llX.json` and `custom_game_rules_llX.json`. These dictate fundamental deviations from the base game (e.g., is the map disabled? Are roaming mobs turned off?).
+2. **Find the Entry Point:** Open `bp/lost_legend_XX_bp/scripts_bsharp20/lost_legend_XX_main.js`. Look for `SNIPPET_InheritsFromGameMode`. This is the bootstrap function.
+3. **Trace Timers and State:** Follow `LISTENFOR_Timer` and `LISTENFOR_LocalTimer` blocks to map out the exact sequence of events, win/loss triggers, and audio stingers.
+4. **Examine JSON Entities:** If a boss or unique unit is mentioned, locate its file in `bp/lost_legend_XX_bp/entities/`. Examine `badger:health`, `badger:targeting`, and `badger:damage_receiver` to understand exact numerical stats.
+5. **Review Localization:** Use `rp/lost_legend_XX_rp/texts/en_US.lang` to match internal identifiers (like HUD message keys) with the actual text the player sees, confirming objective goals and reward names.

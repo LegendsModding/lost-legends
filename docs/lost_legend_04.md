@@ -17,8 +17,8 @@ The primary objective is to defeat "The Beast", a powerful Piglin Hammer Boss (`
 
 The Beast is the central antagonist of this legend. It is a highly durable and powerful version of the Piglin Hammer Boss.
 
-* **Behavior**: The Beast spawns at the start of the legend and systematically moves from one village to the next, attempting to destroy its fountain. Once a fountain is destroyed, it moves on to the next closest village.
-* **Attacks**: The Beast uses a variety of powerful melee attacks, including smashes, swipes, and charges. It also has a special "puke attack" and an explosive attack.
+* **Behavior**: The Beast spawns at the start of the legend and systematically moves from one village to the next, attempting to destroy its fountain. Once a fountain is destroyed, it moves on to the next closest village. It possesses a massive `max_health` of 20,000.
+* **Attacks**: The Beast utilizes a massive `shape_area_damage` wedge sweep that deals 50 crush damage and knocks enemies back, alongside a 360-degree sphere smash dealing 50 crush damage. It also features a roar that applies the `stunned` status effect to enemies in a 10-block radius.
 * **Spawning Piglins**: As The Beast takes damage or changes targets, it will periodically spawn squads of various Piglin units to assist it in its assault. The `maxNumberOfSpawnedPiglins` parameter restricts this to a maximum of 60 active minions at a time. The composition of these squads scales with the number of fountains destroyed. For instance, after four fountains are destroyed, the mid-battle squad consists of 10 Runts and 1 Pigmadilo, while a siege squad consists of 20 Runts, 20 Grunters, 4 Medics, 2 Portal Guards, and 2 Lava Launchers.
 
 ### Villages
@@ -90,3 +90,20 @@ The `lost_legend_04_rp` directory contains all the client-side assets.
 ## Rewards
 
 Upon successfully defeating The Beast before it can destroy all five villages, players are rewarded with the **Piglin Pursuer Hero** skin.
+
+## Exhaustive Data Tables
+
+### The Beast (Hammer Boss) Stats
+| Component | Value / Detail | Explanation |
+|---|---|---|
+| `badger:health` | 20,000 | The Beast has a massive health pool, requiring sustained damage. |
+| `badger:damage_receiver` | Fire: 0.5, Ranged: 0.25 | Highly resistant to ranged and fire damage. |
+| `shape_area_damage` | 50 `crush` damage | Primary 360-degree sphere smash (radius 5) and 70-degree wedge sweep (radius 6). |
+| `apply_status` | `stunned` | The roar attack stuns units in a 10-block radius with a 1.0 chance. |
+
+### BSharp Execution Flow
+1. `SNIPPET_InheritsFromGameMode` kicks off `_LL4StarterResources()` granting 1000 Wood/Stone and 200 Emeralds.
+2. The boss is spawned and targeted towards the closest `fountain` tag.
+3. As the boss takes damage, `hc_powerful_enemy_damaged` triggers `_PowerfulEnemySpawnEnemies`, looking up `piglinSquadCompositionsMidBattle` or `Siege`.
+4. The BSharp `maxNumberOfSpawnedPiglins` variable strictly caps these spawned reinforcements at 60.
+5. If a fountain reaches 0 health, `_PlayLegend4FountainDestroyed` plays the `ll04_c02` cinematic and re-routes the boss to `_SetupNextTarget()`.

@@ -89,3 +89,19 @@ The `lost_legend_07_rp` directory contains all the client-side assets.
 ## Rewards
 
 Upon successfully destroying all piglin portals before the timer expires, players are rewarded with the **Spooky Swathe Hero** skin.
+
+## Exhaustive Data Tables
+
+### Time Extension Bonuses
+| Base Type | BSharp Key | Time Bonus Added |
+|---|---|---|
+| Vanguard | `vanguardA` | 120 Seconds (+2 mins) |
+| Frontline | `frontlineA` | 180 Seconds (+3 mins) |
+| Small Base | `small` | 300 Seconds (+5 mins) |
+| Medium Base | `medium` | 360 Seconds (+6 mins) |
+
+### BSharp Execution Flow
+1. `lost_legend_07_pr_starting_time_limit` initializes `LL7_GLOBAL_TIMER_NAME` to exactly 300 seconds (5 minutes).
+2. The script listens for `lost_legend_07_base_destroyed`.
+3. When a base is destroyed, BSharp pauses the timer, waits 5 seconds via `lost_legend_07_deferred_time_extension`, and then injects the time bonus from `LL7_TIME_BONUS_TABLE`.
+4. `LL7_TIMER_COUNTDOWN_BAES` array iterates to hook audio stingers (`BAE_ll7_time_low`) precisely at 59 seconds and other critical countdown marks.

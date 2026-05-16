@@ -20,7 +20,7 @@ sense of urgency. Failure to destroy all portals within this time limit results 
 
 The player controls a special Llama hero defined in `player_llama_ll3_gameplay.json`, which grants a unique set of abilities and movement physics, replacing the standard hero.
 
-* **Spit Attack**: The primary ranged attack, defined by the `llama_ranged_attack` action. It does not damage structures.
+* **Spit Attack**: The primary ranged attack, defined by the `llama_ranged_attack` action. It deals `damage_amount: 20` to entities tagged with `ll3_player` and does not damage structures.
   * **Damage**: 20
   * **Range**: 50 blocks
 * **Lure**: Players can lure freed llamas to follow them using the `lure_instant_all_trigger` action, creating a powerful spitting army.
@@ -28,6 +28,7 @@ The player controls a special Llama hero defined in `player_llama_ll3_gameplay.j
   * **Move Speed**: `10.15` (defined in `badger:movement` component).
   * **Sprint**: A powerful sprint ability is available via the `badger:sprint` component.
   * **Jump**: A high-powered jump defined in the `badger:jump` component allows for greater vertical movement.
+* **Health & Resistance**: The hero has `max_health: 50`, but resists specific debuffs (like `spore_healed` for 5 seconds).
 
 ### Game Rules
 
@@ -96,3 +97,20 @@ The `lost_legend_03_rp` directory contains all the client-side assets.
 ## Rewards
 
 Upon successfully destroying all piglin portals within the 45-minute time limit, players are rewarded with the **"Honorary" Camelid Horse** mount skin.
+
+## Exhaustive Data Tables
+
+### Detailed Llama Hero Stats
+| Component | Value / Definition | Description |
+|---|---|---|
+| `badger:health` | 50 | Base health of the Llama hero. |
+| `badger:movement` | 10.15 | Extremely high base movement speed. |
+| `badger:jump` | High | Custom jump multiplier allowing for vertical traversal. |
+| `llama_ranged_attack` | 20 `damage_amount` | Primary spit attack; 50 block range; does not damage structures. |
+
+### BSharp Execution Flow
+1. `SNIPPET_InheritsFromGameMode` sets up the initial environment.
+2. `custom_game_rules_ll3.json` overrides `mapenabled: false` to force exploration.
+3. The timer `lost_legend_03_global_timer` is instantiated for 45 minutes.
+4. As players approach cages (`behavior_llama_caged.json`), the llamas remain passive until the localized Piglin base portal is destroyed.
+5. Once freed, llamas transition to `animal_llama.json` behavior, engaging enemies automatically via `llama_enemy_attack` priority.

@@ -40,9 +40,8 @@ Some legends are structured as a linear progression through distinct chambers or
 Many legends feature a strict time limit to create urgency and a clear failure condition.
 
 * **Fixed Timers**: A set amount of time is given to complete the primary objective. If the timer expires, the player loses. (e.g., *LL02: The Breakout*, *LL05: The Crucible*)
-* **Dynamic Timers**: The player starts with a short amount of time, but can earn time extensions by completing intermediate objectives, such as destroying smaller Piglin bases. (e.g., *LL07: Creeper Clash*)
-* **Timer Announcements**: Critical time intervals (e.g., 45, 30, 20, 10, 5 minutes remaining, final seconds) are almost always announced via HUD messages and audio cues to alert the player. Some legends
-  feature specific announcements for critical windows, such as the `timer_announcement_attempt_boss` message in *LL02*.
+* **Dynamic Timers**: The player starts with a short amount of time, but can earn time extensions by completing intermediate objectives, such as destroying smaller Piglin bases. (e.g., *LL07: Creeper Clash* utilizes a `LL7_TIME_BONUS_TABLE` array that grants `LL7_ONE_MINUTE_IN_SECONDS` extensions).
+* **Timer Announcements**: Critical time intervals (e.g., 45, 30, 20, 10, 5 minutes remaining, final seconds) are almost always announced via HUD messages and audio cues to alert the player. These are managed via BSharp `LISTENFOR_Timer` and `SNIPPET_Timer` pairs. Some legends feature specific announcements for critical windows, such as the `timer_announcement_attempt_boss` message in *LL02*.
 
 ## 6. Piglin Hordes: Factions and Units
 
@@ -228,3 +227,18 @@ Lost Legends frequently utilize cinematics and dynamic audio cues to enhance nar
   * Player/Fountain events: `BAE_mus_stinger_ll1_hero_death` (hero death/fountain destroyed).
   * UI/Feedback: `BAE_ui_ig_ll1_wave_start_countdown` (pre-wave countdown), `BAE_ui_spawn_cost_required` (low resources), bonus successes, timer announcements, mob rescues, freeing allies, destroying portals, or boss sightings.
   * **Emitter States**: Audio emitters can change states based on game events (e.g., `incoming`, `ending`, `initial_attack`, `phase1_attack`, `phase2_attack`, `phase3_attack`, `phase4_attack`) to provide contextual soundscapes.
+
+## 13. Deep Dive: Faction AI Logic
+
+The AI for Piglin bases is heavily scripted in the `base_response` directory for each legend.
+
+* **Escalation Levels**: Bases track "escalation," which dictates how aggressively they spawn defenders. When a player triggers a spatial partition (e.g., `spe_act1_camp_initial_escalation`), the base's internal escalation value increases.
+* **Barracks Configurations**: Scripts like `base_response_piglin_defend.js` contain complex arrays for barracks spawning (e.g., `FighterBarracksConfig_DefendFaction`). These arrays dictate exactly how many units, and of which archetype, spawn based on the current escalation level and base size.
+* **Control Groups**: Piglins are often assigned to BSharp Control Groups (CGs) like `DEFEND_SIEGE_AI.CG_0`. This allows the script to coordinate group movements and targeting across the map, rather than relying solely on individual mob AI.
+
+## 14. Deep Dive: The POI Network
+
+Points of Interest (POIs) such as the Firsts (Fallen Warrior, Shield, Carrier, Sniper) and powerful towers (Blast, Stun, Frost) operate via a dedicated BSharp framework.
+
+* **Trigger Volumes**: When a POI is built (`SNIPPET_BuildingComplete("bc_poi_tower")`), BSharp spawns invisible spatial trigger volumes (`badger:spatial_trigger_poi_ally_proximity`) around the structure.
+* **Interaction**: Players entering these volumes trigger BSharp snippets (`spe_poi_ally_question_mark_icon_conditional`) that reveal icons on the map or trigger "investigation" cinematics. Interacting with the POI spawns the actual allied unit or makes the tower functional.

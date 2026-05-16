@@ -2,32 +2,32 @@
 
 ## Overview
 
-"The Crucible" is the fifth Lost Legend, a demanding combat trial set within the fiery depths of the Nether. Players must battle through a gauntlet of nine increasingly difficult chambers, each with unique piglin compositions and environmental hazards. The ultimate goal is to defeat the formidable Great Hog, a powerful boss, waiting in the final chamber, all within a 30-minute time limit. Success rewards players with the "Crucible Champion" hero skin. This legend tests the player's combat prowess, strategic unit composition, and ability to manage resources under pressure.
+"The Crucible" is the fifth Lost Legend, a demanding combat trial set within the fiery depths of the Nether. Players must battle through a gauntlet of nine increasingly difficult chambers, each with unique piglin compositions and environmental hazards. The ultimate goal is to defeat the formidable Great Hog, a powerful boss, waiting in the final chamber, all within a 30-minute time limit. Success rewards players with the "Crucible Champion" hero skin (`4ef89bb0-b54d-4c87-964f-f9c635cc223c`). This legend tests the player's combat prowess, strategic unit composition, and ability to manage resources under pressure.
 
 ## Gameplay Mechanics
 
 ### Objective
 
-The primary objective is to battle through nine distinct chambers and defeat the Great Hog at the center of the Crucible before the 30-minute timer expires (`timerConfig.totalTime`).
+The primary objective is to battle through nine distinct chambers (`legend5ChamberData`) and defeat the Great Hog at the center of the Crucible before the 30-minute timer expires (`timerConfig.totalTime: 30 * 60`).
 
 * **Victory Condition**: Defeat the Great Hog.
 * **Failure Condition**: The 30-minute timer runs out. Timers for 20, 10, 5, and 1 minutes remaining notify the player.
 
 ### Chambers
 
-The legend is structured as a linear progression through nine chambers, each presenting a unique challenge.
+The legend is structured as a linear progression through nine chambers (`[0]` to `[8]` in `legend5ChamberData`), each presenting a unique challenge.
 
-* **Progression**: Players must defeat all piglins in a chamber to unlock the gate to the next one.
-* **Themes**: Each chamber has a specific theme, determining the types of enemies and structures within it (e.g., "Swarm", "Burning", "Smash N' Slice", "Elites").
-* **Piglin Spawning**: Piglins spawn from pits within each chamber, controlled by barracks structures. Defeating all spawned piglins in a chamber is required to advance.
-* **Resources**: After clearing a chamber, players are rewarded with Lapis and Prismarine, essential for spawning units and building spawners.
+* **Progression**: Players must defeat all piglins in a chamber to unlock the gate (`pigGateInner`) to the next one. This logic is driven by the BSharp `_DestroyNextGates` function that triggers 5 seconds after clearing the room (or 11 seconds for chamber 1).
+* **Themes**: Each chamber has a specific theme, determining the types of enemies and structures within it. Enemy wave batches are managed by parameters like `numSpawnBatches` and `rate`.
+* **Piglin Spawning**: Piglins spawn from pits within each chamber, controlled by barracks structures (`BARRACKS_NAME_FIGHTER`, `BARRACKS_NAME_SIEGER`). Defeating all spawned piglins in a chamber (`deo_lg5_piglin_counter`) is required to advance.
+* **Resources**: After clearing a chamber, players are rewarded with Lapis and Prismarine, essential for spawning units and building spawners. This is triggered by `_GrantChamberResources()` and accompanied by `BAE_mus_stinger_ll5_chamber_cleared`.
 
 ### The Great Hog
 
 The final boss of The Crucible, the Great Hog, is a massive and powerful piglin (`badger:piglin_final_boss`) with a variety of devastating attacks.
 
 * **Attacks**: The Great Hog can perform melee attacks, a spinning charge attack, ranged spear throws, and can summon geysers to disrupt and damage player units.
-* **Spawning Allies**: Throughout the fight, The Great Hog will periodically spawn waves of piglin reinforcements. Every 30 seconds, it triggers `lt_l5_activate_boss_spawn` which spawns up to 20 units randomly selected from specific archetype pools.
+* **Spawning Allies**: Throughout the fight, The Great Hog will periodically spawn waves of piglin reinforcements. Every 30 seconds, it triggers `lt_l5_activate_boss_spawn` which spawns up to 20 units randomly selected from specific archetype pools (`bossSpawnGroup1`, `bossSpawnGroup2`, `bossSpawnGroup3` in `base_response_piglin_defend.js`). These minions are tagged with `axeSpawns`.
 * **Arena**: The final encounter takes place in a dedicated boss chamber at the center of the map.
 
 ### Player and Resources
@@ -95,3 +95,20 @@ The `lost_legend_05_rp` directory contains all the client-side assets for The Cr
 ## Rewards
 
 Upon successfully defeating the Great Hog and conquering The Crucible, players are rewarded with the **Crucible Champion Hero** skin.
+
+## Exhaustive Data Tables
+
+### The Great Hog Stats
+| Component | Value / Detail | Explanation |
+|---|---|---|
+| `badger:health` | 20,000 | Massive health pool requiring heavy sustained damage. |
+| `badger:damage_receiver` | Lava: 12.0 | Extremely vulnerable to Lava damage, though resistant to fire and ranged. |
+| Minion Spawning | `lt_l5_activate_boss_spawn` | Fires every 30 seconds, spawning up to 20 `axeSpawns` tagged minions. |
+| Chamber Configuration | `legend5ChamberData` | Maps out `gate1Tag`, `units`, and `numSpawnBatches` for each of the 9 chambers. |
+
+### BSharp Execution Flow
+1. `lt_l5_timer_display` starts the 30-minute `LL5countdownTimer`.
+2. As players clear chambers, `lt_chamber_cleared_stinger_delay` fires, granting Lapis and Prismarine (`_GrantChamberResources`).
+3. `lt_destroy_gates` runs 5 seconds after clearance (11s for Chamber 1), opening the path forward.
+4. When players reach the center, `lt_l5_activate_boss_spawn` begins its 30-second repeating loop to pull from `bossSpawnGroup1-3`.
+5. Boss death triggers `ed_l5_boss_death` -> `_Victory()`, ending the match and prompting the reward sequence.
