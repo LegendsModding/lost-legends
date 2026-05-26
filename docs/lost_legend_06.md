@@ -1,12 +1,8 @@
-# Lost Legend 06: The Treetop... OF DOOM
-
-[TODO: Verify everything for accuracy, add any additional missing information.]
+# Lost Legend 06: The Treetop... OF DOOM!
 
 ## Overview
 
-"The Treetop... OF DOOM!" is the sixth Lost Legend, a unique challenge that takes the battle to the dizzying heights of a jungle canopy. Players must navigate a treacherous, vertically-oriented world,
-using special bounce pads to ascend and destroy three heavily fortified piglin bases. This legend emphasizes verticality, aerial maneuverability, and strategic base assaults from above. Success rewards
-players with the "Obsidian Beetle" mount skin.
+"The Treetop... OF DOOM!" is the sixth Lost Legend, a unique challenge that takes the battle to the dizzying heights of a jungle canopy. Players must navigate a treacherous, vertically-oriented world, using special bounce pads to ascend and destroy three heavily fortified piglin bases. This legend emphasizes verticality, aerial maneuverability, and strategic base assaults from above. Success rewards players with the "Obsidian Beetle Skin" mount skin.
 
 ## Gameplay Mechanics
 
@@ -15,7 +11,7 @@ players with the "Obsidian Beetle" mount skin.
 The primary objective is to destroy all three piglin portals belonging to the Horde of the Spore before the 60-minute timer runs out.
 
 * **Victory Condition**: Destroy all three piglin portals.
-* **Failure Condition**: The 60-minute timer expires.
+* **Failure Condition**: The 60-minute timer expires (`LL6Settings.TimeLimitMinutes * 60`). The game announces updates at 30, 15, and 5 minutes remaining.
 
 ### Vertical Gameplay & Traversal
 
@@ -29,9 +25,9 @@ This legend is defined by its verticality. The entire map is a towering jungle, 
 
 The sole antagonists in this legend are the Horde of the Spore, who have adapted their bases to the treetop environment.
 
-* **Base Structure**: The piglin bases are multi-layered fortresses built high in the jungle canopy. They consist of a series of platforms and spires connected by bridges.
+* **Base Structure**: The piglin bases are multi-layered fortresses built high in the jungle canopy. They consist of a series of platforms and spires connected by bridges. There is a small, medium, and large base to conquer.
 * **Lava Coils**: Each portal is protected by an invulnerability shield. To disable the shield, players must first destroy several Lava Coils scattered throughout the base.
-* **Piglin Throwers**: A key threat in this legend is the Piglin Thrower, a unique tower that launches barrels filled with piglins directly at the player's location, creating constant pressure.
+* **Piglin Throwers**: A key threat in this legend is the Piglin Thrower (`tower_piglin_thrower.json`), a unique tower borrowed from the Horde of the Hunt that launches barrels (`proj_piglin_barrel.json`) filled with piglins directly at the player's location, creating constant pressure.
 * **Unit Composition**: The horde primarily uses Grunters, Seekers, and Grenadiers.
 
 ### Resources & Structures
@@ -67,7 +63,7 @@ projectiles used by piglin towers (`proj_piglin_barrel.json`).
 * **`scripts_bsharp20/`**: Contains the core JavaScript logic.
   * `lost_legend_06_main.js`: The main script that manages the game state, the 60-minute timer, victory/defeat conditions, and tutorial-like suggestions.
   * `base_response/base_response_piglin_obstacle.js`: Contains the detailed logic for how the Horde of the Spore bases are generated, including the placement of platforms, spires, bridges, and
-    objective structures like Lava Coils and the main portal.
+  objective structures like Lava Coils and the main portal.
   * `poi/poi_well_of_fate.js`: Manages the functionality of the Well of Fate and its upgrades.
 * **`services/`**: Defines game services such as achievements, game resources, UI elements, and population caps.
 * **`structures/`**: Contains the `.mcstructure` files for various in-game structures.
@@ -90,3 +86,19 @@ The `lost_legend_06_rp` directory contains all the client-side assets.
 ## Rewards
 
 Upon successfully destroying all three piglin portals within the 60-minute time limit, players are rewarded with the **Obsidian Beetle** mount skin.
+
+## Exhaustive Data Tables
+
+### Tower & Hazard Stats
+| Component | Value / Detail | Explanation |
+|---|---|---|
+| `tower_piglin_thrower.json` | Projectile Launcher | Fires `proj_piglin_barrel.json` which bursts into Piglins upon impact. |
+| Time Limit | 60 Minutes | `LL6Settings.TimeLimitMinutes * 60`. Announcements at 30, 15, and 5 minutes. |
+| Base Configuration | Small, Medium, Large | Horde of the Spore bases are heavily customized with height variation rules in `costs_legend6.json`. |
+
+### BSharp Execution Flow
+1. `SNIPPET_InheritsFromGameMode` initializes `LL6countdownTimer`.
+2. As players approach a base (`spe_obstacle_base_player_entered`), `t_remind_player_build_spawner` and `t_remind_player_build_bridge` queue up tutorials.
+3. Building a bridge (`bc_reminder_bridge_built`) immediately cancels the tutorial reminder via `OUTPUT_DeleteNamedTimer`.
+4. Players must destroy `Lava Coils` (`hc_player_damaged_lava_coil`) to strip the main portal's invulnerability.
+5. `vd_piglin_portal` triggers `CheckLL6WinCondition()`. If `destroyedBaseCount >= 3`, `_Victory()` is called.

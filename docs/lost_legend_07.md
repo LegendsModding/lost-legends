@@ -1,11 +1,8 @@
 # Lost Legend 07: Creeper Clash
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"Creeper Clash" is the seventh Lost Legend, a fast-paced challenge that forces players to rely on a single, explosive unit: the Creeper. The objective is to destroy all piglin portals on the map before the
-timer runs out. Each destroyed portal grants a time extension, creating a frantic race against the clock. Success rewards players with the "Spooky Swathe" hero skin.
+"Creeper Clash" is the seventh Lost Legend, a fast-paced challenge that forces players to rely on a single, explosive unit: the Creeper. The objective is to destroy all piglin portals on the map before the timer runs out. Each destroyed portal grants a time extension, creating a frantic race against the clock. Success rewards players with the "Spooky Swathe Hero" skin (`7dba042d-9990-4c2b-bc1d-6a52ea402612`).
 
 ## Gameplay Mechanics
 
@@ -20,10 +17,10 @@ The primary objective is to destroy all piglin portals before the initial 5-minu
 
 This legend is heavily time-based. Players must strategically destroy bases to extend their time and reach the final objectives.
 
-* **Starting Time**: 5 minutes.
-* **Time Bonuses**: Destroying piglin bases adds time to the clock:
-  * **Small Outpost**: +2 minutes
-  * **Regular Outpost**: +3 minutes
+* **Starting Time**: 5 minutes (`5 * 60` seconds).
+* **Time Bonuses**: Destroying piglin bases adds time to the clock, as defined in `LL7_TIME_BONUS_TABLE`:
+  * **Vanguard**: +2 minutes
+  * **Frontline**: +3 minutes
   * **Small Base**: +5 minutes
   * **Medium Base**: +6 minutes
 
@@ -92,3 +89,19 @@ The `lost_legend_07_rp` directory contains all the client-side assets.
 ## Rewards
 
 Upon successfully destroying all piglin portals before the timer expires, players are rewarded with the **Spooky Swathe Hero** skin.
+
+## Exhaustive Data Tables
+
+### Time Extension Bonuses
+| Base Type | BSharp Key | Time Bonus Added |
+|---|---|---|
+| Vanguard | `vanguardA` | 120 Seconds (+2 mins) |
+| Frontline | `frontlineA` | 180 Seconds (+3 mins) |
+| Small Base | `small` | 300 Seconds (+5 mins) |
+| Medium Base | `medium` | 360 Seconds (+6 mins) |
+
+### BSharp Execution Flow
+1. `lost_legend_07_pr_starting_time_limit` initializes `LL7_GLOBAL_TIMER_NAME` to exactly 300 seconds (5 minutes).
+2. The script listens for `lost_legend_07_base_destroyed`.
+3. When a base is destroyed, BSharp pauses the timer, waits 5 seconds via `lost_legend_07_deferred_time_extension`, and then injects the time bonus from `LL7_TIME_BONUS_TABLE`.
+4. `LL7_TIMER_COUNTDOWN_BAES` array iterates to hook audio stingers (`BAE_ll7_time_low`) precisely at 59 seconds and other critical countdown marks.

@@ -6,7 +6,6 @@ labels: ['bug']
 assignees: []
 ---
 
-[TODO: Improve this template.]
 
 ## Describe the bug
 

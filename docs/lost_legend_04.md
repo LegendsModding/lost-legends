@@ -1,18 +1,14 @@
 # Lost Legend 04: The Hunting Season
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"The Hunting Season" is the fourth Lost Legend, a survival challenge where the player must defend a series of five villages from a powerful, relentless boss known as "The Beast". The objective is to defeat
-The Beast before it can destroy all five village fountains. This legend emphasizes strategic defense, resource management, and adapting to a constantly moving threat.
-Success rewards players with the "Piglin Pursuer Hero" skin.
+"The Hunting Season" is the fourth Lost Legend, a survival challenge where the player must defend a series of five villages from a powerful, relentless boss known as "The Beast". The objective is to defeat The Beast before it can destroy all five village fountains. This legend emphasizes strategic defense, resource management, and adapting to a constantly moving threat. Success rewards players with the "Piglin Pursuer Hero" skin.
 
 ## Gameplay Mechanics
 
 ### Objective
 
-The primary objective is to defeat "The Beast", a powerful Piglin Hammer Boss, before it destroys the fountains of all five villages on the map.
+The primary objective is to defeat "The Beast", a powerful Piglin Hammer Boss (`badger:piglin_hammer_boss`), before it destroys the fountains of all five villages on the map.
 
 * **Victory Condition**: Defeat The Beast.
 * **Failure Condition**: The Beast destroys the fountains of all five villages.
@@ -21,11 +17,9 @@ The primary objective is to defeat "The Beast", a powerful Piglin Hammer Boss, b
 
 The Beast is the central antagonist of this legend. It is a highly durable and powerful version of the Piglin Hammer Boss.
 
-* **Behavior**: The Beast spawns at the start of the legend and systematically moves from one village to the next, attempting to destroy its fountain. Once a fountain is destroyed, it moves on to the next
-closest village.
-* **Attacks**: The Beast uses a variety of powerful melee attacks, including smashes, swipes, and charges. It also has a special "puke attack" and an explosive attack.
-* **Spawning Piglins**: As The Beast takes damage, it will periodically spawn squads of various Piglin units to assist it in its assault. The composition of these squads becomes more challenging as The Beast's
-health decreases.
+* **Behavior**: The Beast spawns at the start of the legend and systematically moves from one village to the next, attempting to destroy its fountain. Once a fountain is destroyed, it moves on to the next closest village. It possesses a massive `max_health` of 20,000.
+* **Attacks**: The Beast utilizes a massive `shape_area_damage` wedge sweep that deals 50 crush damage and knocks enemies back, alongside a 360-degree sphere smash dealing 50 crush damage. It also features a roar that applies the `stunned` status effect to enemies in a 10-block radius.
+* **Spawning Piglins**: As The Beast takes damage or changes targets, it will periodically spawn squads of various Piglin units to assist it in its assault. The `maxNumberOfSpawnedPiglins` parameter restricts this to a maximum of 60 active minions at a time. The composition of these squads scales with the number of fountains destroyed. For instance, after four fountains are destroyed, the mid-battle squad consists of 10 Runts and 1 Pigmadilo, while a siege squad consists of 20 Runts, 20 Grunters, 4 Medics, 2 Portal Guards, and 2 Lava Launchers.
 
 ### Villages
 
@@ -38,9 +32,9 @@ There are five villages on the map, each with a fountain that must be protected.
 
 ### Resources
 
-* **Starting Resources**: Players begin with a substantial amount of resources: 1000 Wood, 1000 Stone, 500 Iron, 400 Coal, 400 Redstone, 400 Diamond, 300 Gold, and 200 Lapis.
+* **Starting Resources**: Players begin with a substantial amount of resources: 1000 Wood, 1000 Stone, 500 Iron, 400 Coal, 400 Redstone, 400 Diamond, 300 Gold, and 200 Lapis (`emerald`). This is initialized in the `_LL4StarterResources()` block.
 * **World Resources**: The world contains standard resource veins (Iron, Coal, Redstone, Diamond) and trees for players to gather additional materials.
-* **Village Chests**: Each village contains a chest that provides 100 Lapis when opened.
+* **Village Chests**: Each village contains a chest that provides 100 Lapis when opened (`lapisGivenPerChest: 100`).
 
 ### Points of Interest (POIs)
 
@@ -96,3 +90,20 @@ The `lost_legend_04_rp` directory contains all the client-side assets.
 ## Rewards
 
 Upon successfully defeating The Beast before it can destroy all five villages, players are rewarded with the **Piglin Pursuer Hero** skin.
+
+## Exhaustive Data Tables
+
+### The Beast (Hammer Boss) Stats
+| Component | Value / Detail | Explanation |
+|---|---|---|
+| `badger:health` | 20,000 | The Beast has a massive health pool, requiring sustained damage. |
+| `badger:damage_receiver` | Fire: 0.5, Ranged: 0.25 | Highly resistant to ranged and fire damage. |
+| `shape_area_damage` | 50 `crush` damage | Primary 360-degree sphere smash (radius 5) and 70-degree wedge sweep (radius 6). |
+| `apply_status` | `stunned` | The roar attack stuns units in a 10-block radius with a 1.0 chance. |
+
+### BSharp Execution Flow
+1. `SNIPPET_InheritsFromGameMode` kicks off `_LL4StarterResources()` granting 1000 Wood/Stone and 200 Emeralds.
+2. The boss is spawned and targeted towards the closest `fountain` tag.
+3. As the boss takes damage, `hc_powerful_enemy_damaged` triggers `_PowerfulEnemySpawnEnemies`, looking up `piglinSquadCompositionsMidBattle` or `Siege`.
+4. The BSharp `maxNumberOfSpawnedPiglins` variable strictly caps these spawned reinforcements at 60.
+5. If a fountain reaches 0 health, `_PlayLegend4FountainDestroyed` plays the `ll04_c02` cinematic and re-routes the boss to `_SetupNextTarget()`.

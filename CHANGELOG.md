@@ -1,6 +1,5 @@
 # Changelog
 
-[TODO: Refine this document.]
 
 All notable changes to this project will be documented in this file.
 

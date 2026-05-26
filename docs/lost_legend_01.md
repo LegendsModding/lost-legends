@@ -1,26 +1,22 @@
 # Lost Legend 01: The Portal Pile
 
-[TODO: Verify everything for accuracy, add any additional missing information.]
-
 ## Overview
 
-"The Portal Pile" is the first Lost Legend, challenging players to defend a village fountain from 20 escalating waves of Piglins. It serves as an introduction to wave-based defense mechanics within the Lost
-Legends series. Success in this challenge rewards players with the "Portal Buster Hero" skin. The narrative emphasizes the high number of Piglins attacking from multiple portals, requiring strategic defense and
-resource management.
+"The Portal Pile" is the first Lost Legend, challenging players to defend a village fountain from 20 escalating waves of Piglins. It serves as an introduction to wave-based defense mechanics within the Lost Legends series. Success in this challenge rewards players with the "Portal Buster Hero" skin (`f27f88a9-4be8-447c-92d1-004118b4fbf6`). The narrative emphasizes the high number of Piglins attacking from multiple portals, requiring strategic defense and resource management.
 
 ## Gameplay Mechanics
 
 ### Objective
 
-The primary objective is to protect the central village fountain from 20 waves of attacking Piglins. The fountain must survive all waves to earn the reward.
+The primary objective is to protect the central village fountain (`badger:zoner_village_center_fountain`) from 20 waves of attacking Piglins. The fountain must survive all waves to earn the reward.
 
-* **Victory Condition**: Survive all 20 waves and defeat all remaining Piglins.
-* **Failure Condition**: The village fountain is destroyed. This triggers the `ll01_c02` cinematic and ends the match.
+* **Victory Condition**: Survive all 20 waves (`Legend1GeneralConfig.numberOfWavesBeforeReward: 20`) and defeat all remaining Piglins. This triggers the `VICTORY_GAME_STATE_VALUE_LG1` BSharp state.
+* **Failure Condition**: The village fountain is destroyed (reaches 0 `badger:health`). This triggers the `ll01_c02` cinematic and ends the match, entering `DEFEAT_GAME_STATE_VALUE_LG1`.
 
 ### Starting Conditions
 
-* **Initial Timer**: The challenge begins with a `20`-second preparation timer, defined as `Legend1GeneralConfig.introTimer` in `lost_legend_01_config.js`, before the first wave. This is announced by the HUD message "20 seconds until first wave."
-* **Starting Resources**: Players begin with `250` Wood, `250` Stone, and `50` Lapis (referred to as `emerald` in game files). These values are explicitly defined in the `StartingResources` object within `lost_legend_01_config.js`.
+* **Initial Timer**: The challenge begins with a `20`-second preparation timer, defined as `Legend1GeneralConfig.introTimer` in `lost_legend_01_config.js`, before the first wave. This is announced by the HUD message `lost_legend_01_welcome_message`.
+* **Starting Resources**: Players begin with `250` Wood, `250` Stone, and `50` Lapis (referred to as `emerald` in game files). These values are explicitly defined in the `StartingResources` object within `lost_legend_01_config.js`. The initial hotbar configuration is set in `in_game_ui.json`.
 
 ### Waves
 
@@ -69,7 +65,7 @@ Piglins are the primary antagonists, attacking in waves from three portals posit
 * **Faction**: All Piglins in this legend belong to the **Horde of the Spore** (`faction.pig.defend`), which is configured in `base_response_piglin_defend.js`.
 * **AI**: The Piglin AI is driven by the `badger:ai_entity_waves` entity (`entities/ai_entity_waves.json`). This entity utilizes a `badger:influence_map_ai` component for pathfinding (`map_resolution: 15`, `map_decay: 0.02`, `perception_radius: 1000`) and a `badger:persistent_entity_influence_source` component. The `persistent_entity_influence_source` is configured to specifically target entities with the `fountain` tag (e.g., the village fountain) with a high `multiplier` of `500` and a `propagation_decay` of `0.75`, making the village fountain the primary objective for attacking Piglins. The AI entity is tagged with `scriptedAi`, `piglin`, `wavesAi`, and `wavesSiegeAi`.
 * **Archetypes**: A wide variety of Piglin archetypes are used throughout the 20 waves, including Runts, Grunters, Medics, Engineers, Seekers, Warboars, Bruisers, Grenadiers, Lava Launchers, Pigmadilos, and
-    Portal Guards.
+  Portal Guards.
 * **Difficulty Modifiers**: Piglin health, damage, and accuracy are scaled based on the game's difficulty setting (Peaceful, Easy, Normal, Hard), as defined in the entity files (e.g., `entities/piglin_runt.json`).
 
 ### Player Structures
@@ -83,7 +79,7 @@ Players can construct various structures to defend the village fountain. Key str
   * Vindicators
 * **Towers**: Standard defensive towers (Shotgun, Anti-Siege) and powerful POI towers (Blast, Stun, Frost) are unlocked progressively.
 * **Improvement Hubs (Zoners)**: Players can build structures that provide buffs to nearby buildings, such as the Mason (increased construction speed), Kaboomery (explosive projectiles), Crows Nest (increased
-    range), War Drums (rapid-fire), and Carpenter (health regeneration).
+  range), War Drums (rapid-fire), and Carpenter (health regeneration).
 * **Walls and Gates**: Standard defensive structures to protect the village.
 
 ### Resource Economy
@@ -166,3 +162,21 @@ The `lost_legend_01_rp` directory contains the resource pack for Lost Legend 01.
 ## Rewards
 
 Upon successfully completing all 20 waves of Lost Legend 01, players are rewarded with the **"Portal Buster Hero"** skin, which can be claimed from the marketplace.
+
+## Exhaustive Data Tables
+
+### Detailed Unit Stats
+| Unit | File | Max Health | Key Components |
+|---|---|---|---|
+| Runt | `piglin_runt.json` | 15 (Base) | Scales via `badger:component_difficulty_modifiers_piglin` |
+| Grunter | `piglin_grunter.json` | 25 (Base) | Scales via `badger:component_difficulty_modifiers_piglin` |
+| Bruiser | `piglin_bruiser.json` | 80 (Base) | High melee damage multiplier |
+| Village Fountain | `zoner_village_center_fountain.json` | 600 | `badger:disable_by_health`, `healing` aura (-0.05 dmg) |
+| AI Controller | `ai_entity_waves.json` | N/A | Targets `fountain` with 500x multiplier |
+
+### BSharp Execution Flow
+1. `SNIPPET_InheritsFromGameMode` fires, bootstrapping the legend.
+2. `SNIPPET_PlayersReady` starts the sequence `lt_lg1_intro_timer_message_buffer`.
+3. The 20 second timer triggers `lt_lg1_intro_timer`, starting `waveCountdownTimer`.
+4. `lt_begin_wave` parses `HandcraftedWavesConfig` and calls `_WaveBuilder()`.
+5. Wave loop repeats until `deo_lg1_piglin_counter` hits 0 remaining Piglins.

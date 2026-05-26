@@ -1,7 +1,5 @@
 # Contributing to Minecraft Legends: Lost Legends
 
-[TODO: Refine this document.]
-
 We welcome contributions to this project! By participating, you agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## How to Contribute
